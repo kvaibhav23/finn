@@ -1,31 +1,25 @@
 {
  "symbol": "BAJFINANCE",
- "generated_at": "2026-11-28T02:07:21Z",
+ "generated_at": "2026-11-30T14:17:26Z",
  "errors": {},
  "price": {
-  "as_of": "2026-11-27",
-  "close": 1080.0,
-  "change": -17.84999999999991,
-  "change_pct": -1.6259051783030443,
+  "as_of": "2026-11-30",
+  "close": 1097.45,
+  "change": 17.450000000000045,
+  "change_pct": 1.6157407407407343,
   "high_52w": 1176.4,
   "low_52w": 787.9,
-  "range_position": 0.7518661518661517,
-  "return_1y": 4.468949506674402,
-  "nifty_return_1y": -2.3205692804461386,
-  "delivery_20d": 62.169,
-  "delivery_avg": 62.466,
+  "range_position": 0.7967824967824967,
+  "return_1y": 5.778313253012057,
+  "nifty_return_1y": -0.19997748345129684,
+  "delivery_20d": 62.575,
+  "delivery_avg": 62.416666666666664,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-21",
-    1004.1,
-    6304584,
-    null
-   ],
    [
     "2025-11-24",
     994.0,
@@ -1164,7 +1158,7 @@
     "2026-08-31",
     1057.0,
     7002192,
-    71.37
+    null
    ],
    [
     "2026-09-01",
@@ -1519,14 +1513,16 @@
     1080.0,
     6877133,
     68.49
+   ],
+   [
+    "2026-11-30",
+    1097.45,
+    9687074,
+    68.41
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-21",
-   26068.15
-  ],
   [
    "2025-11-24",
    25959.5
@@ -2522,6 +2518,10 @@
   [
    "2026-11-27",
    25607.2
+  ],
+  [
+   "2026-11-30",
+   26150.55
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 22066.48,
   "ttm_margin_pct": 24.37436693305645,
   "ttm_eps": 34.790000000000006,
-  "pe": 31.043403276803673,
+  "pe": 31.544984190859438,
   "pe_note": null,
-  "market_cap_cr": 672181.2,
+  "market_cap_cr": 683041.9055,
   "revenue_yoy_pct": 21.643746685894683,
   "pat_yoy_pct": 28.67580480864067,
   "net_npa_pct": null,
@@ -2636,6 +2636,36 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-11-30",
+   "filed_at": "2026-11-30T18:17:00+05:30",
+   "tag": "Appointment",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "Appointment",
+   "subject": "Bajaj Finance Limited has informed the Exchange regarding Appointment of Mathan Babu Kasilingam as Group Chief Resilience and Information Security Officer w.e.f. November 30, 2026.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_30112026181642_Change_in_SMT_Appoitment_Mathan_Babu_Kasilingam.pdf",
+   "profile": {
+    "page": 2,
+    "excerpt": "Shri Mathan Babu Kasilingam is a seasoned cybersecurity leader with 25+ years of experience across financial services, payments, telecommunications and technology. He is joining us from Vodafone Idea Limited where he was appointed as the Chief Technology Security Officer & Data Privacy Officer. Previously he has held senior cybersecurity leadership roles at NPCI and HDFC Bank. At NPCI, he led cybersecurity and data privacy across the payments ecosystem, including security requirements covering UPI, IMPS and a network of ~1,100 member banks.",
+    "name": "Shri Mathan Babu Kasilingam",
+    "role": "Group Chief Resilience and Information Security Officer",
+    "effective": "30 November 2026",
+    "previous": [
+     "senior cybersecurity leadership roles at NPCI"
+    ]
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "filed_at": "2026-11-28T18:04:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "Bajaj Finance Limited has informed the Exchange about establishment of Euro Medium Term Note Programme (\"MTN Programme\")",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_28112026180421_BSENSEIntimationMTNCommittee_Approval_for_program_establishment.pdf"
+  },
   {
    "date": "2026-11-25",
    "filed_at": "2026-11-25T18:41:00+05:30",
@@ -2895,23 +2925,12 @@
    "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "subject": "Bajaj Finance Limited has informed the Exchange about Schedule of meet",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_15092026183500_BSENSE_Intimation_Investor_meet.pdf"
-  },
-  {
-   "date": "2026-09-01",
-   "filed_at": "2026-09-01T18:49:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Address Change",
-   "subject": "Bajaj Finance Limited has informed the Exchange regarding change in Registered Office of the company.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_01092026184900_3167_001.pdf"
   }
  ],
  "routine": [
   "2026-11-25T12:55:00+05:30",
   "2026-11-17T08:25:00+05:30",
-  "2026-11-10T12:58:00+05:30",
-  "2026-10-30T14:53:00+05:30"
+  "2026-11-10T12:58:00+05:30"
  ],
  "calls": [
   {
@@ -2951,9 +2970,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": 4.468949506674402,
-    "nifty_return_1y": -2.3205692804461386,
-    "close": 1080.0,
+    "return_1y": 5.778313253012057,
+    "nifty_return_1y": -0.19997748345129684,
+    "close": 1097.45,
     "low_52w": 787.9,
     "high_52w": 1176.4
    }
@@ -2962,8 +2981,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 62.169,
-    "usual": 62.466,
+    "recent": 62.575,
+    "usual": 62.416666666666664,
     "months": 3
    }
   },

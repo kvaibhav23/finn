@@ -1,31 +1,25 @@
 {
  "symbol": "ICICIBANK",
- "generated_at": "2026-11-28T02:07:22Z",
+ "generated_at": "2026-11-30T14:18:46Z",
  "errors": {},
  "price": {
-  "as_of": "2026-11-27",
-  "close": 1593.4,
-  "change": -17.59999999999991,
-  "change_pct": -1.0924891371818735,
-  "high_52w": 1652.0,
+  "as_of": "2026-11-30",
+  "close": 1685.1,
+  "change": 91.69999999999982,
+  "change_pct": 5.754989330990323,
+  "high_52w": 1685.1,
   "low_52w": 1187.6,
-  "range_position": 0.8738156761412578,
-  "return_1y": 14.451946559402383,
-  "nifty_return_1y": -2.3205692804461386,
-  "delivery_20d": 64.763,
-  "delivery_avg": 63.05616666666666,
+  "range_position": 1.0,
+  "return_1y": 21.33496543778801,
+  "nifty_return_1y": -0.19997748345129684,
+  "delivery_20d": 65.3965,
+  "delivery_avg": 62.86516666666667,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-21",
-    1369.5,
-    11483595,
-    null
-   ],
    [
     "2025-11-24",
     1368.4,
@@ -1164,7 +1158,7 @@
     "2026-08-31",
     1454.0,
     15331697,
-    78.23
+    null
    ],
    [
     "2026-09-01",
@@ -1519,14 +1513,16 @@
     1593.4,
     8937833,
     62.53
+   ],
+   [
+    "2026-11-30",
+    1685.1,
+    20966837,
+    66.77
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-21",
-   26068.15
-  ],
   [
    "2025-11-24",
    25959.5
@@ -2522,6 +2518,10 @@
   [
    "2026-11-27",
    25607.2
+  ],
+  [
+   "2026-11-30",
+   26150.55
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 62544.81,
   "ttm_margin_pct": 18.99636849197382,
   "ttm_eps": 81.42999999999999,
-  "pe": 19.56772688198453,
+  "pe": 20.693847476360066,
   "pe_note": null,
-  "market_cap_cr": 1144029.332,
+  "market_cap_cr": 1209868.098,
   "revenue_yoy_pct": 15.778237738551383,
   "pat_yoy_pct": 21.432269016020868,
   "net_npa_pct": 0.0032,
@@ -2636,6 +2636,16 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-11-30",
+   "filed_at": "2026-11-30T17:25:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Updates",
+   "subject": "ICICI Bank Limited has informed the Exchange regarding 'Intimation regarding shifting of Corporate Office of the RTA of the Bank'.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_30112026172135_NSEBSE_30112026.pdf"
+  },
   {
    "date": "2026-11-27",
    "filed_at": "2026-11-27T21:41:00+05:30",
@@ -3105,36 +3115,6 @@
    "category": "General Updates",
    "subject": "ICICI Bank Limited has informed the Exchange about Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_02092026081249_NSEBSE_02092026.pdf"
-  },
-  {
-   "date": "2026-09-01",
-   "filed_at": "2026-09-01T18:53:00+05:30",
-   "tag": "Credit rating",
-   "priority": 1,
-   "worth_a_look": true,
-   "category": "Credit Rating",
-   "subject": "ICICI Bank Limited has informed the Exchange about Credit Rating",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_01092026185213_NSEBSE_01092026.pdf"
-  },
-  {
-   "date": "2026-09-01",
-   "filed_at": "2026-09-01T11:05:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "ESOP/ESOS/ESPS",
-   "subject": "ICICI Bank Limited has informed the Exchange regarding Allotment of 598493 Shares.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_01092026110445_Letter_to_exchange.pdf"
-  },
-  {
-   "date": "2026-08-31",
-   "filed_at": "2026-08-31T16:04:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "ICICI Bank Limited has informed the Exchange about disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 -This is to inform you that ICICI Bank Limited (Bank), acting through its IFSC Banking Unit, has, today at 9:55 a.m. I",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_31082026160131_NSEBSE_31082026.pdf"
   }
  ],
  "routine": [
@@ -3162,8 +3142,73 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_23102026175603_NSEBSE23102026.pdf"
   }
  ],
- "move": null,
+ "move": {
+  "date": "2026-11-30",
+  "change_pct": 5.754989330990323,
+  "typical_pct": 0.8227152144191896,
+  "times": 6.995117180436684,
+  "volume_x": 1.5208751202769724,
+  "biggest_in_year": true,
+  "nifty_change_pct": 2.1218641632041013,
+  "filings": [
+   {
+    "date": "2026-11-30",
+    "tag": "Other",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_30112026172135_NSEBSE_30112026.pdf"
+   },
+   {
+    "date": "2026-11-27",
+    "tag": "Credit rating",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_27112026213908_NSEBSE27112026.pdf"
+   },
+   {
+    "date": "2026-11-27",
+    "tag": "Other",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_27112026124048_BSENSE27112026.pdf"
+   },
+   {
+    "date": "2026-11-27",
+    "tag": "Other",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_27112026103857_Lettertoexchange.pdf"
+   }
+  ]
+ },
  "signals": [
+  {
+   "key": "move",
+   "state": "up",
+   "facts": {
+    "date": "2026-11-30",
+    "change_pct": 5.754989330990323,
+    "typical_pct": 0.8227152144191896,
+    "times": 6.995117180436684,
+    "volume_x": 1.5208751202769724,
+    "biggest_in_year": true,
+    "nifty_change_pct": 2.1218641632041013
+   },
+   "items": [
+    {
+     "date": "2026-11-30",
+     "tag": "Other",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_30112026172135_NSEBSE_30112026.pdf"
+    },
+    {
+     "date": "2026-11-27",
+     "tag": "Credit rating",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_27112026213908_NSEBSE27112026.pdf"
+    },
+    {
+     "date": "2026-11-27",
+     "tag": "Other",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_27112026124048_BSENSE27112026.pdf"
+    },
+    {
+     "date": "2026-11-27",
+     "tag": "Other",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_27112026103857_Lettertoexchange.pdf"
+    }
+   ]
+  },
   {
    "key": "track",
    "state": "none",
@@ -3173,19 +3218,19 @@
    "key": "price",
    "state": "high",
    "facts": {
-    "return_1y": 14.451946559402383,
-    "nifty_return_1y": -2.3205692804461386,
-    "close": 1593.4,
+    "return_1y": 21.33496543778801,
+    "nifty_return_1y": -0.19997748345129684,
+    "close": 1685.1,
     "low_52w": 1187.6,
-    "high_52w": 1652.0
+    "high_52w": 1685.1
    }
   },
   {
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 64.763,
-    "usual": 63.05616666666666,
+    "recent": 65.3965,
+    "usual": 62.86516666666667,
     "months": 3
    }
   },
@@ -3193,7 +3238,7 @@
    "key": "filings",
    "state": "flagged",
    "facts": {
-    "count": 4,
+    "count": 3,
     "days": 90,
     "tags": [
      "Credit rating"
@@ -3214,11 +3259,6 @@
      "date": "2026-10-24",
      "tag": "Credit rating",
      "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_24102026134600_NSEBSE24102026.pdf"
-    },
-    {
-     "date": "2026-09-01",
-     "tag": "Credit rating",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_01092026185213_NSEBSE_01092026.pdf"
     }
    ]
   }
@@ -3226,5 +3266,17 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": []
+ "events": [
+  {
+   "id": "382c558367cf1265",
+   "symbol": "ICICIBANK",
+   "kind": "move",
+   "date": "2026-11-30",
+   "facts": {
+    "change_pct": 5.754989330990323,
+    "times": 6.995117180436684,
+    "biggest_in_year": true
+   }
+  }
+ ]
 }

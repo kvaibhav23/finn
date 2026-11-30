@@ -1,31 +1,25 @@
 {
  "symbol": "ETERNAL",
- "generated_at": "2026-11-28T02:07:22Z",
+ "generated_at": "2026-11-30T14:18:37Z",
  "errors": {},
  "price": {
-  "as_of": "2026-11-27",
-  "close": 363.0,
-  "change": -4.699999999999989,
-  "change_pct": -1.2782159369050805,
-  "high_52w": 378.0,
+  "as_of": "2026-11-30",
+  "close": 381.8,
+  "change": 18.80000000000001,
+  "change_pct": 5.179063360881542,
+  "high_52w": 381.8,
   "low_52w": 212.6,
-  "range_position": 0.909310761789601,
-  "return_1y": 19.900908340214695,
-  "nifty_return_1y": -2.3205692804461386,
-  "delivery_20d": 56.39149999999999,
-  "delivery_avg": 57.26266666666666,
+  "range_position": 1.0,
+  "return_1y": 27.22425858047317,
+  "nifty_return_1y": -0.19997748345129684,
+  "delivery_20d": 56.964999999999996,
+  "delivery_avg": 56.974666666666664,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-21",
-    301.95,
-    13729185,
-    null
-   ],
    [
     "2025-11-24",
     301.0,
@@ -1164,7 +1158,7 @@
     "2026-08-31",
     328.1,
     272151922,
-    86.76
+    null
    ],
    [
     "2026-09-01",
@@ -1519,14 +1513,16 @@
     363.0,
     18960033,
     56.09
+   ],
+   [
+    "2026-11-30",
+    381.8,
+    32427270,
+    69.48
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-21",
-   26068.15
-  ],
   [
    "2025-11-24",
    25959.5
@@ -2522,6 +2518,10 @@
   [
    "2026-11-27",
    25607.2
+  ],
+  [
+   "2026-11-30",
+   26150.55
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 493.0,
   "ttm_margin_pct": 0.632408025039766,
   "ttm_eps": 0.53,
-  "pe": 684.9056603773585,
+  "pe": 720.377358490566,
   "pe_note": null,
-  "market_cap_cr": 334323.0,
+  "market_cap_cr": 351637.8,
   "revenue_yoy_pct": 77.6158940397351,
   "pat_yoy_pct": 92.3076923076923,
   "net_npa_pct": null,
@@ -2760,8 +2760,31 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_27102026165119_Transcript_of_the_earnings_conference_call_September_2026signed.pdf"
   }
  ],
- "move": null,
+ "move": {
+  "date": "2026-11-30",
+  "change_pct": 5.179063360881542,
+  "typical_pct": 1.344431571306215,
+  "times": 3.852232773624691,
+  "volume_x": 1.3315717525280324,
+  "biggest_in_year": false,
+  "nifty_change_pct": 2.1218641632041013,
+  "filings": []
+ },
  "signals": [
+  {
+   "key": "move",
+   "state": "up",
+   "facts": {
+    "date": "2026-11-30",
+    "change_pct": 5.179063360881542,
+    "typical_pct": 1.344431571306215,
+    "times": 3.852232773624691,
+    "volume_x": 1.3315717525280324,
+    "biggest_in_year": false,
+    "nifty_change_pct": 2.1218641632041013
+   },
+   "items": []
+  },
   {
    "key": "track",
    "state": "none",
@@ -2771,19 +2794,19 @@
    "key": "price",
    "state": "high",
    "facts": {
-    "return_1y": 19.900908340214695,
-    "nifty_return_1y": -2.3205692804461386,
-    "close": 363.0,
+    "return_1y": 27.22425858047317,
+    "nifty_return_1y": -0.19997748345129684,
+    "close": 381.8,
     "low_52w": 212.6,
-    "high_52w": 378.0
+    "high_52w": 381.8
    }
   },
   {
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 56.39149999999999,
-    "usual": 57.26266666666666,
+    "recent": 56.964999999999996,
+    "usual": 56.974666666666664,
     "months": 3
    }
   },
@@ -2809,5 +2832,17 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": []
+ "events": [
+  {
+   "id": "cdc3ddab132ee473",
+   "symbol": "ETERNAL",
+   "kind": "move",
+   "date": "2026-11-30",
+   "facts": {
+    "change_pct": 5.179063360881542,
+    "times": 3.852232773624691,
+    "biggest_in_year": false
+   }
+  }
+ ]
 }

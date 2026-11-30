@@ -1,31 +1,25 @@
 {
  "symbol": "DMART",
- "generated_at": "2026-11-28T02:07:22Z",
+ "generated_at": "2026-11-30T14:18:33Z",
  "errors": {},
  "price": {
-  "as_of": "2026-11-27",
-  "close": 3541.3,
-  "change": 8.300000000000182,
-  "change_pct": 0.23492782337957152,
+  "as_of": "2026-11-30",
+  "close": 3614.8,
+  "change": 73.5,
+  "change_pct": 2.0755089938722993,
   "high_52w": 4644.0,
   "low_52w": 3102.3,
-  "range_position": 0.28475059998702734,
-  "return_1y": -11.624366749020487,
-  "nifty_return_1y": -2.3205692804461386,
-  "delivery_20d": 52.35699999999999,
-  "delivery_avg": 53.95466666666666,
+  "range_position": 0.33242524485957065,
+  "return_1y": -9.55085699987489,
+  "nifty_return_1y": -0.19997748345129684,
+  "delivery_20d": 52.211,
+  "delivery_avg": 54.14433333333333,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-21",
-    4038.0,
-    330945,
-    null
-   ],
    [
     "2025-11-24",
     3987.5,
@@ -1164,7 +1158,7 @@
     "2026-08-31",
     3900.0,
     546671,
-    60.83
+    null
    ],
    [
     "2026-09-01",
@@ -1519,14 +1513,16 @@
     3541.3,
     456239,
     58.92
+   ],
+   [
+    "2026-11-30",
+    3614.8,
+    954492,
+    72.21
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-21",
-   26068.15
-  ],
   [
    "2025-11-24",
    25959.5
@@ -2522,6 +2518,10 @@
   [
    "2026-11-27",
    25607.2
+  ],
+  [
+   "2026-11-30",
+   26150.55
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 3115.62,
   "ttm_margin_pct": 4.197631794229519,
   "ttm_eps": 47.82,
-  "pe": 74.05478879130071,
+  "pe": 75.5918025930573,
   "pe_note": null,
-  "market_cap_cr": 230981.2925,
+  "market_cap_cr": 235775.33,
   "revenue_yoy_pct": 17.79597392707015,
   "pat_yoy_pct": 8.48799007081842,
   "net_npa_pct": null,
@@ -2847,26 +2847,6 @@
    "category": "Updates",
    "subject": "Avenue Supermarts Limited has informed the Exchange regarding 'Store Opening '.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_07092026180406_ASLInitmationStoreOpening07092026.pdf"
-  },
-  {
-   "date": "2026-09-01",
-   "filed_at": "2026-09-01T18:46:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Options to purchase securities",
-   "subject": "Avenue Supermarts Limited has informed the Exchange about Vesting of stock options under Avenue Supermarts Limited Employee Stock Option Scheme 2023",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_01092026184504_ASLVestingofESOP202301092026.pdf"
-  },
-  {
-   "date": "2026-08-31",
-   "filed_at": "2026-08-31T19:01:00+05:30",
-   "tag": "Credit rating",
-   "priority": 1,
-   "worth_a_look": true,
-   "category": "Credit Rating- New",
-   "subject": "Avenue Supermarts Limited has informed the Exchange about Credit Rating by Crisil Ratings Limited for Non-Convertible Debentures",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_31082026190013_ASLCRISILNCDCreditRatingIntimation31082026.pdf"
   }
  ],
  "routine": [
@@ -2892,9 +2872,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -11.624366749020487,
-    "nifty_return_1y": -2.3205692804461386,
-    "close": 3541.3,
+    "return_1y": -9.55085699987489,
+    "nifty_return_1y": -0.19997748345129684,
+    "close": 3614.8,
     "low_52w": 3102.3,
     "high_52w": 4644.0
    }
@@ -2903,8 +2883,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 52.35699999999999,
-    "usual": 53.95466666666666,
+    "recent": 52.211,
+    "usual": 54.14433333333333,
     "months": 3
    }
   },
@@ -2912,7 +2892,7 @@
    "key": "filings",
    "state": "flagged",
    "facts": {
-    "count": 4,
+    "count": 3,
     "days": 90,
     "tags": [
      "Credit rating",
@@ -2934,11 +2914,6 @@
      "date": "2026-10-09",
      "tag": "Credit rating",
      "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_09102026183437_ASLICRACreditRatingIntimation09102026.pdf"
-    },
-    {
-     "date": "2026-08-31",
-     "tag": "Credit rating",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_31082026190013_ASLCRISILNCDCreditRatingIntimation31082026.pdf"
     }
    ]
   }

@@ -1,31 +1,25 @@
 {
  "symbol": "LT",
- "generated_at": "2026-11-28T02:07:23Z",
+ "generated_at": "2026-11-30T14:19:04Z",
  "errors": {},
  "price": {
-  "as_of": "2026-11-27",
-  "close": 4108.5,
-  "change": -23.600000000000364,
-  "change_pct": -0.571138162193563,
+  "as_of": "2026-11-30",
+  "close": 4200.0,
+  "change": 91.5,
+  "change_pct": 2.2270901788974173,
   "high_52w": 4440.0,
   "low_52w": 3288.1,
-  "range_position": 0.7122146019619758,
-  "return_1y": 0.6664543160267433,
-  "nifty_return_1y": -2.3205692804461386,
-  "delivery_20d": 57.221500000000006,
-  "delivery_avg": 57.983666666666664,
+  "range_position": 0.7916485806059554,
+  "return_1y": 3.2042461175545434,
+  "nifty_return_1y": -0.19997748345129684,
+  "delivery_20d": 58.011,
+  "delivery_avg": 57.894,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-21",
-    4024.9,
-    1241149,
-    null
-   ],
    [
     "2025-11-24",
     4013.3,
@@ -1164,7 +1158,7 @@
     "2026-08-31",
     4044.9,
     1553171,
-    68.47
+    null
    ],
    [
     "2026-09-01",
@@ -1519,14 +1513,16 @@
     4108.5,
     998067,
     51.84
+   ],
+   [
+    "2026-11-30",
+    4200.0,
+    1928378,
+    63.09
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-21",
-   26068.15
-  ],
   [
    "2025-11-24",
    25959.5
@@ -2522,6 +2518,10 @@
   [
    "2026-11-27",
    25607.2
+  ],
+  [
+   "2026-11-30",
+   26150.55
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 20894.89,
   "ttm_margin_pct": 6.944049245814789,
   "ttm_eps": 129.82,
-  "pe": 31.647665999075645,
+  "pe": 32.352488060391316,
   "pe_note": null,
-  "market_cap_cr": 565288.515,
+  "market_cap_cr": 577878.0,
   "revenue_yoy_pct": 15.836791646447313,
   "pat_yoy_pct": 27.172665299988672,
   "net_npa_pct": null,
@@ -2905,26 +2905,6 @@
    "category": "Credit Rating",
    "subject": "Larsen & Toubro Limited has informed the Exchange about Credit Rating",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_04092026173240_SE_Intimation_Credit_Rating_CRISIL_0409.pdf"
-  },
-  {
-   "date": "2026-09-01",
-   "filed_at": "2026-09-01T19:13:00+05:30",
-   "tag": "Credit rating",
-   "priority": 1,
-   "worth_a_look": true,
-   "category": "Credit Rating",
-   "subject": "Larsen & Toubro Limited has informed the Exchange about Credit Rating",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_01092026191301_SE_Intimation_CreditRating_IndiaRatings_010926.pdf"
-  },
-  {
-   "date": "2026-09-01",
-   "filed_at": "2026-09-01T18:47:00+05:30",
-   "tag": "Expansion",
-   "priority": 1,
-   "worth_a_look": false,
-   "category": "Scheme of Arrangement",
-   "subject": "Larsen & Toubro Limited has informed the Exchange about Scheme of Arrangement",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_01092026184703_Reg30192026.pdf"
   }
  ],
  "routine": [],
@@ -2961,9 +2941,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": 0.6664543160267433,
-    "nifty_return_1y": -2.3205692804461386,
-    "close": 4108.5,
+    "return_1y": 3.2042461175545434,
+    "nifty_return_1y": -0.19997748345129684,
+    "close": 4200.0,
     "low_52w": 3288.1,
     "high_52w": 4440.0
    }
@@ -2972,8 +2952,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 57.221500000000006,
-    "usual": 57.983666666666664,
+    "recent": 58.011,
+    "usual": 57.894,
     "months": 3
    }
   },
@@ -2981,7 +2961,7 @@
    "key": "filings",
    "state": "flagged",
    "facts": {
-    "count": 3,
+    "count": 2,
     "days": 90,
     "tags": [
      "Credit rating"
@@ -2997,11 +2977,6 @@
      "date": "2026-09-04",
      "tag": "Credit rating",
      "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_04092026173240_SE_Intimation_Credit_Rating_CRISIL_0409.pdf"
-    },
-    {
-     "date": "2026-09-01",
-     "tag": "Credit rating",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_01092026191301_SE_Intimation_CreditRating_IndiaRatings_010926.pdf"
     }
    ]
   }

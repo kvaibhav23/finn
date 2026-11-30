@@ -1,31 +1,25 @@
 {
  "symbol": "KPITTECH",
- "generated_at": "2026-11-28T02:07:22Z",
+ "generated_at": "2026-11-30T14:18:59Z",
  "errors": {},
  "price": {
-  "as_of": "2026-11-27",
-  "close": 520.0,
-  "change": -2.2000000000000455,
-  "change_pct": -0.42129452317121174,
+  "as_of": "2026-11-30",
+  "close": 529.85,
+  "change": 9.850000000000023,
+  "change_pct": 1.8942307692307647,
   "high_52w": 1284.9,
   "low_52w": 470.1,
-  "range_position": 0.06124202258222874,
-  "return_1y": -57.33858396915252,
-  "nifty_return_1y": -2.3205692804461386,
-  "delivery_20d": 33.0095,
-  "delivery_avg": 33.798,
+  "range_position": 0.07333087874324987,
+  "return_1y": -56.65494109947644,
+  "nifty_return_1y": -0.19997748345129684,
+  "delivery_20d": 32.978500000000004,
+  "delivery_avg": 33.6005,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-21",
-    1168.9,
-    386138,
-    null
-   ],
    [
     "2025-11-24",
     1198.2,
@@ -1164,7 +1158,7 @@
     "2026-08-31",
     585.0,
     2324629,
-    44.79
+    null
    ],
    [
     "2026-09-01",
@@ -1519,14 +1513,16 @@
     520.0,
     753274,
     40.63
+   ],
+   [
+    "2026-11-30",
+    529.85,
+    823619,
+    32.94
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-21",
-   26068.15
-  ],
   [
    "2025-11-24",
    25959.5
@@ -2522,6 +2518,10 @@
   [
    "2026-11-27",
    25607.2
+  ],
+  [
+   "2026-11-30",
+   26150.55
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 533.453,
   "ttm_margin_pct": 7.968622818500007,
   "ttm_eps": 19.5,
-  "pe": 26.666666666666668,
+  "pe": 27.171794871794873,
   "pe_note": null,
-  "market_cap_cr": 14172.808,
+  "market_cap_cr": 14441.27369,
   "revenue_yoy_pct": 6.50338758124116,
   "pat_yoy_pct": -28.64206000461301,
   "net_npa_pct": null,
@@ -2747,22 +2747,22 @@
   {
    "date": "2026-10-28",
    "filed_at": "2026-10-28T13:28:00+05:30",
-   "tag": "Expansion",
-   "priority": 1,
-   "worth_a_look": false,
-   "category": "Acquisition",
-   "subject": "KPIT Technologies Limited has informed the Exchange that the Board of Directors of the Company approved the proposal of incorporation of a wholly owned subsidiary of the Company in Vietnam.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_28102026132356_1_Outcome.pdf"
-  },
-  {
-   "date": "2026-10-28",
-   "filed_at": "2026-10-28T13:28:00+05:30",
    "tag": "Appointment",
    "priority": 1,
    "worth_a_look": false,
    "category": "Appointment",
    "subject": "KPIT Technologies Limited has informed the Exchange regarding Appointment of Independent Director, Mr. Anant Talaulicar - Chairman of the Board, on the Board of KPIT Technologies Inc., material subsidiary of the Company w.e.f. October 28, 2026.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_28102026132119_1_Outcome.pdf"
+  },
+  {
+   "date": "2026-10-28",
+   "filed_at": "2026-10-28T13:28:00+05:30",
+   "tag": "Expansion",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "Acquisition",
+   "subject": "KPIT Technologies Limited has informed the Exchange that the Board of Directors of the Company approved the proposal of incorporation of a wholly owned subsidiary of the Company in Vietnam.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_28102026132356_1_Outcome.pdf"
   },
   {
    "date": "2026-10-28",
@@ -2863,26 +2863,6 @@
    "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "subject": "KPIT Technologies Limited has informed the Exchange about Schedule of Investors/Analyst Conference to be held on Monday, September 21, 2026.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_11092026161950_KPIT_Investor_Conference_Anand_Rathi_and_JP_Morgan_2026_signed.pdf"
-  },
-  {
-   "date": "2026-09-01",
-   "filed_at": "2026-09-01T11:49:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Shareholders meeting",
-   "subject": "Please find attached Scrutinizers report and voting results of 9th Annual General Meeting held on August 31, 2026.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_01092026114850_Voting_Results_Covering_signed.pdf"
-  },
-  {
-   "date": "2026-08-31",
-   "filed_at": "2026-08-31T15:30:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Shareholders meeting",
-   "subject": "KPIT Technologies Limited has informed the Exchange regarding Proceedings of the 9th Annual General Meeting held on August 31, 2026",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_31082026152943_CovLet9AGMproceedings_signed.pdf"
   }
  ],
  "routine": [],
@@ -2924,9 +2904,9 @@
    "key": "price",
    "state": "low",
    "facts": {
-    "return_1y": -57.33858396915252,
-    "nifty_return_1y": -2.3205692804461386,
-    "close": 520.0,
+    "return_1y": -56.65494109947644,
+    "nifty_return_1y": -0.19997748345129684,
+    "close": 529.85,
     "low_52w": 470.1,
     "high_52w": 1284.9
    }
@@ -2935,8 +2915,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 33.0095,
-    "usual": 33.798,
+    "recent": 32.978500000000004,
+    "usual": 33.6005,
     "months": 3
    }
   },

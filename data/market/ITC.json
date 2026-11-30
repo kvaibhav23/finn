@@ -1,31 +1,25 @@
 {
  "symbol": "ITC",
- "generated_at": "2026-11-28T02:07:22Z",
+ "generated_at": "2026-11-30T14:18:55Z",
  "errors": {},
  "price": {
-  "as_of": "2026-11-27",
-  "close": 304.7,
-  "change": -2.3000000000000114,
-  "change_pct": -0.74918566775245,
+  "as_of": "2026-11-30",
+  "close": 310.55,
+  "change": 5.850000000000023,
+  "change_pct": 1.9199212340006655,
   "high_52w": 409.5,
   "low_52w": 252.8,
-  "range_position": 0.3312061263560943,
-  "return_1y": -24.63517190205293,
-  "nifty_return_1y": -2.3205692804461386,
-  "delivery_20d": 50.567,
-  "delivery_avg": 54.75383333333333,
+  "range_position": 0.3685386088066369,
+  "return_1y": -23.17872603586889,
+  "nifty_return_1y": -0.19997748345129684,
+  "delivery_20d": 51.364999999999995,
+  "delivery_avg": 54.559,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-21",
-    407.85,
-    5808131,
-    null
-   ],
    [
     "2025-11-24",
     403.55,
@@ -1164,7 +1158,7 @@
     "2026-08-31",
     255.5,
     24575845,
-    76.62
+    null
    ],
    [
     "2026-09-01",
@@ -1519,14 +1513,16 @@
     304.7,
     12535532,
     48.25
+   ],
+   [
+    "2026-11-30",
+    310.55,
+    23824870,
+    64.93
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-21",
-   26068.15
-  ],
   [
    "2025-11-24",
    25959.5
@@ -2522,6 +2518,10 @@
   [
    "2026-11-27",
    25607.2
+  ],
+  [
+   "2026-11-30",
+   26150.55
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 19226.31,
   "ttm_margin_pct": 18.20159307286522,
   "ttm_eps": 15.07,
-  "pe": 20.21897810218978,
+  "pe": 20.607166556071665,
   "pe_note": null,
-  "market_cap_cr": 381804.335,
+  "market_cap_cr": 389134.6775,
   "revenue_yoy_pct": 43.85868179410291,
   "pat_yoy_pct": -18.455813594778803,
   "net_npa_pct": null,
@@ -2735,26 +2735,6 @@
    "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "subject": "ITC Limited has informed the Exchange about Schedule of meet",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ITC_09092026110937_SE.pdf"
-  },
-  {
-   "date": "2026-09-01",
-   "filed_at": "2026-09-01T16:43:00+05:30",
-   "tag": "Expansion",
-   "priority": 1,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "ITC Limited has informed the Exchange about Amalgamation of Blazeclan Technologies Private Limited and Cloudlytics Technologies Private Limited with ITC Infotech India Limited",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ITC_01092026164254_SE_NCLT_.pdf"
-  },
-  {
-   "date": "2026-08-31",
-   "filed_at": "2026-08-31T19:16:00+05:30",
-   "tag": "Expansion",
-   "priority": 1,
-   "worth_a_look": false,
-   "category": "Acquisition",
-   "subject": "ITC Limited has informed the Exchange about Strategic combination of ITC Infotech India Limited and Happiest Minds Technologies Limited",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ITC_31082026191614_SE.pdf"
   }
  ],
  "routine": [],
@@ -2770,9 +2750,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -24.63517190205293,
-    "nifty_return_1y": -2.3205692804461386,
-    "close": 304.7,
+    "return_1y": -23.17872603586889,
+    "nifty_return_1y": -0.19997748345129684,
+    "close": 310.55,
     "low_52w": 252.8,
     "high_52w": 409.5
    }
@@ -2781,8 +2761,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 50.567,
-    "usual": 54.75383333333333,
+    "recent": 51.364999999999995,
+    "usual": 54.559,
     "months": 3
    }
   },

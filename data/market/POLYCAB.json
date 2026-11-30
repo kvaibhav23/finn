@@ -1,31 +1,25 @@
 {
  "symbol": "POLYCAB",
- "generated_at": "2026-11-28T02:07:23Z",
+ "generated_at": "2026-11-30T14:19:13Z",
  "errors": {},
  "price": {
-  "as_of": "2026-11-27",
-  "close": 7429.0,
-  "change": 79.0,
-  "change_pct": 1.0748299319727872,
+  "as_of": "2026-11-30",
+  "close": 7591.0,
+  "change": 162.0,
+  "change_pct": 2.1806434244178163,
   "high_52w": 10126.0,
   "low_52w": 6663.0,
-  "range_position": 0.22119549523534507,
-  "return_1y": -0.6685385746757588,
-  "nifty_return_1y": -2.3205692804461386,
-  "delivery_20d": 49.738,
-  "delivery_avg": 51.75683333333333,
+  "range_position": 0.26797574357493503,
+  "return_1y": 1.6198125836680122,
+  "nifty_return_1y": -0.19997748345129684,
+  "delivery_20d": 50.372,
+  "delivery_avg": 51.834500000000006,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-21",
-    7521.0,
-    169885,
-    null
-   ],
    [
     "2025-11-24",
     7427.0,
@@ -1164,7 +1158,7 @@
     "2026-08-31",
     9445.0,
     387155,
-    59.71
+    null
    ],
    [
     "2026-09-01",
@@ -1519,14 +1513,16 @@
     7429.0,
     507320,
     55.76
+   ],
+   [
+    "2026-11-30",
+    7591.0,
+    320409,
+    64.37
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-21",
-   26068.15
-  ],
   [
    "2025-11-24",
    25959.5
@@ -2522,6 +2518,10 @@
   [
    "2026-11-27",
    25607.2
+  ],
+  [
+   "2026-11-30",
+   26150.55
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 3202.423,
   "ttm_margin_pct": 9.253087282649794,
   "ttm_eps": 209.91,
-  "pe": 35.39135820113382,
+  "pe": 36.163117526559,
   "pe_note": null,
-  "market_cap_cr": 111949.0868,
+  "market_cap_cr": 114390.2972,
   "revenue_yoy_pct": 52.82659465624941,
   "pat_yoy_pct": 42.86516229675925,
   "net_npa_pct": null,
@@ -2945,26 +2945,6 @@
    "category": "General Updates",
    "subject": "Polycab India Limited has informed the Exchange about Analyst(s)/Investor(s) meet.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_03092026172249_Intimationtostockexchange.pdf"
-  },
-  {
-   "date": "2026-09-01",
-   "filed_at": "2026-09-01T18:09:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "ESOP/ESOS/ESPS",
-   "subject": "Polycab India Limited has informed the Exchange regarding Allotment of 14970 Shares.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_01092026180854_Intimationtostockexchange.pdf"
-  },
-  {
-   "date": "2026-09-01",
-   "filed_at": "2026-09-01T17:56:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "Polycab India Limited has informed the Exchange about Analyst(s)/Investor(s) meet.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_01092026175610_Intimationtostockexchange.pdf"
   }
  ],
  "routine": [],
@@ -3001,9 +2981,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -0.6685385746757588,
-    "nifty_return_1y": -2.3205692804461386,
-    "close": 7429.0,
+    "return_1y": 1.6198125836680122,
+    "nifty_return_1y": -0.19997748345129684,
+    "close": 7591.0,
     "low_52w": 6663.0,
     "high_52w": 10126.0
    }
@@ -3012,8 +2992,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 49.738,
-    "usual": 51.75683333333333,
+    "recent": 50.372,
+    "usual": 51.834500000000006,
     "months": 3
    }
   },
