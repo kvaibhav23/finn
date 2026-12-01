@@ -1,6 +1,6 @@
 {
  "symbol": "MARUTI",
- "generated_at": "2026-11-30T14:19:09Z",
+ "generated_at": "2026-12-01T06:03:17Z",
  "errors": {},
  "price": {
   "as_of": "2026-11-30",
@@ -13,8 +13,8 @@
   "return_1y": -12.704402515723267,
   "nifty_return_1y": -0.19997748345129684,
   "delivery_20d": 53.893499999999996,
-  "delivery_avg": 53.8135,
-  "delivery_sessions": 60
+  "delivery_avg": 53.82389830508475,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1164,7 +1164,7 @@
     "2026-09-01",
     12950.0,
     915975,
-    53.2
+    null
    ],
    [
     "2026-09-02",
@@ -2965,26 +2965,6 @@
    "category": "Press Release",
    "subject": "Maruti Suzuki India Limited has informed the Exchange regarding a press release dated September 05, 2026, titled \" Dare to go Glam with the Stunning New Baleno: Designed for Dynamic Achievers\".",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_05092026205736_STxIntimation_Baleno_5Sep2026.pdf"
-  },
-  {
-   "date": "2026-09-02",
-   "filed_at": "2026-09-02T17:11:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Shareholders meeting",
-   "subject": "Maruti Suzuki India Limited has submitted the Exchange a copy Srutinizers report of Annual General Meeting held on August 31, 2026. Further, the company has informed the Exchange regarding voting results.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTI_02092026170250_ScrutinizerReport_Votingresults_AGM2026.pdf"
-  },
-  {
-   "date": "2026-09-02",
-   "filed_at": "2026-09-02T10:12:00+05:30",
-   "tag": "Press release",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Press Release",
-   "subject": "Maruti Suzuki India Limited has informed the Exchange regarding a press release dated September 02, 2026, titled \"India s Partner in Progress: Maruti Suzuki Eeco crosses 15 lakh sales milestone\".",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTI_02092026101106_STxIntimation_Eeco_2Sep2026.pdf"
   }
  ],
  "routine": [],
@@ -3033,7 +3013,7 @@
    "state": "usual",
    "facts": {
     "recent": 53.893499999999996,
-    "usual": 53.8135,
+    "usual": 53.82389830508475,
     "months": 3
    }
   },

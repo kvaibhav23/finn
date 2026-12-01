@@ -1,6 +1,6 @@
 {
  "symbol": "DIXON",
- "generated_at": "2026-11-30T14:18:28Z",
+ "generated_at": "2026-12-01T06:02:35Z",
  "errors": {},
  "price": {
   "as_of": "2026-11-30",
@@ -13,8 +13,8 @@
   "return_1y": -10.629408944592832,
   "nifty_return_1y": -0.19997748345129684,
   "delivery_20d": 33.332,
-  "delivery_avg": 36.9275,
-  "delivery_sessions": 60
+  "delivery_avg": 37.0135593220339,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1164,7 +1164,7 @@
     "2026-09-01",
     14461.0,
     229903,
-    31.85
+    null
    ],
    [
     "2026-09-02",
@@ -3078,26 +3078,6 @@
    "category": "Shareholders meeting",
    "subject": "Shareholder Meeting- 33rd Annual General Meeting of Dixon Technologies (India) Limited on 28th September, 2026",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_03092026214218_DTILCombinedAnnualReport2026_upload.pdf"
-  },
-  {
-   "date": "2026-09-02",
-   "filed_at": "2026-09-02T19:07:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "ESOP/ESOS/ESPS",
-   "subject": "Dixon Technologies (India) Limited has informed the Exchange regarding Allotment of 28455 Shares.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_02092026190650_Reg_30_ESOP_Allotment_Sept.pdf"
-  },
-  {
-   "date": "2026-09-02",
-   "filed_at": "2026-09-02T10:28:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst or Institutional Investor Meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_02092026102758_InvestorMeetOutcome02092026.pdf"
   }
  ],
  "routine": [
@@ -3153,7 +3133,7 @@
    "state": "usual",
    "facts": {
     "recent": 33.332,
-    "usual": 36.9275,
+    "usual": 37.0135593220339,
     "months": 3
    }
   },

@@ -1,6 +1,6 @@
 {
  "symbol": "SUPREMEIND",
- "generated_at": "2026-11-30T14:19:27Z",
+ "generated_at": "2026-12-01T06:03:35Z",
  "errors": {},
  "price": {
   "as_of": "2026-11-30",
@@ -13,8 +13,8 @@
   "return_1y": -1.2766835711758406,
   "nifty_return_1y": -0.19997748345129684,
   "delivery_20d": 52.9095,
-  "delivery_avg": 49.70316666666667,
-  "delivery_sessions": 60
+  "delivery_avg": 49.93084745762712,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1164,7 +1164,7 @@
     "2026-09-01",
     3605.0,
     169663,
-    36.27
+    null
    ],
    [
     "2026-09-02",
@@ -2823,7 +2823,7 @@
    "state": "usual",
    "facts": {
     "recent": 52.9095,
-    "usual": 49.70316666666667,
+    "usual": 49.93084745762712,
     "months": 3
    }
   },
@@ -2848,17 +2848,5 @@
   "Pending": 26,
   "On track": 2
  },
- "events": [
-  {
-   "id": "48cadeab877a1889",
-   "symbol": "SUPREMEIND",
-   "kind": "move",
-   "date": "2026-11-30",
-   "facts": {
-    "change_pct": 4.634375000000013,
-    "times": 3.9832818945596844,
-    "biggest_in_year": false
-   }
-  }
- ]
+ "events": []
 }

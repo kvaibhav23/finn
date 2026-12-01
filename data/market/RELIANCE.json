@@ -1,6 +1,6 @@
 {
  "symbol": "RELIANCE",
- "generated_at": "2026-11-30T14:19:18Z",
+ "generated_at": "2026-12-01T06:03:26Z",
  "errors": {},
  "price": {
   "as_of": "2026-11-30",
@@ -13,8 +13,8 @@
   "return_1y": -11.744816586921846,
   "nifty_return_1y": -0.19997748345129684,
   "delivery_20d": 52.732000000000006,
-  "delivery_avg": 55.606833333333334,
-  "delivery_sessions": 60
+  "delivery_avg": 55.547627118644066,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1164,7 +1164,7 @@
     "2026-09-01",
     1309.0,
     12617528,
-    59.1
+    null
    ],
    [
     "2026-09-02",
@@ -2637,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-11-30",
+   "filed_at": "2026-11-30T22:53:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Updates",
+   "subject": "Change in the Corporate Office address of KFin Technologies Limited, Registrar and Transfer Agent (RTA) of the Company with effect from December 1, 2026.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_30112026225231_SE_30112026.pdf"
+  },
+  {
    "date": "2026-11-19",
    "filed_at": "2026-11-19T18:35:00+05:30",
    "tag": "Other",
@@ -3063,7 +3073,7 @@
    "state": "usual",
    "facts": {
     "recent": 52.732000000000006,
-    "usual": 55.606833333333334,
+    "usual": 55.547627118644066,
     "months": 3
    }
   },

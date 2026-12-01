@@ -1,6 +1,6 @@
 {
  "symbol": "SUNPHARMA",
- "generated_at": "2026-11-30T14:19:22Z",
+ "generated_at": "2026-12-01T06:03:30Z",
  "errors": {},
  "price": {
   "as_of": "2026-11-30",
@@ -13,8 +13,8 @@
   "return_1y": 7.556234985804777,
   "nifty_return_1y": -0.19997748345129684,
   "delivery_20d": 58.522000000000006,
-  "delivery_avg": 61.657000000000004,
-  "delivery_sessions": 60
+  "delivery_avg": 61.82796610169491,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1164,7 +1164,7 @@
     "2026-09-01",
     1929.0,
     3595272,
-    51.57
+    null
    ],
    [
     "2026-09-02",
@@ -3018,7 +3018,7 @@
    "state": "usual",
    "facts": {
     "recent": 58.522000000000006,
-    "usual": 61.657000000000004,
+    "usual": 61.82796610169491,
     "months": 3
    }
   },
@@ -3067,17 +3067,5 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": [
-  {
-   "id": "d46b93ad7d40e691",
-   "symbol": "SUNPHARMA",
-   "kind": "move",
-   "date": "2026-11-30",
-   "facts": {
-    "change_pct": 3.689667877256686,
-    "times": 5.606314990025834,
-    "biggest_in_year": false
-   }
-  }
- ]
+ "events": []
 }

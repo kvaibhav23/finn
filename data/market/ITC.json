@@ -1,6 +1,6 @@
 {
  "symbol": "ITC",
- "generated_at": "2026-11-30T14:18:55Z",
+ "generated_at": "2026-12-01T06:03:03Z",
  "errors": {},
  "price": {
   "as_of": "2026-11-30",
@@ -13,8 +13,8 @@
   "return_1y": -23.17872603586889,
   "nifty_return_1y": -0.19997748345129684,
   "delivery_20d": 51.364999999999995,
-  "delivery_avg": 54.559,
-  "delivery_sessions": 60
+  "delivery_avg": 54.75050847457627,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1164,7 +1164,7 @@
     "2026-09-01",
     266.6,
     31258553,
-    43.26
+    null
    ],
    [
     "2026-09-02",
@@ -2762,7 +2762,7 @@
    "state": "usual",
    "facts": {
     "recent": 51.364999999999995,
-    "usual": 54.559,
+    "usual": 54.75050847457627,
     "months": 3
    }
   },

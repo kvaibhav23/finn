@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "generated_at": "2026-11-30T14:18:41Z",
+ "generated_at": "2026-12-01T06:02:48Z",
  "errors": {},
  "price": {
   "as_of": "2026-11-30",
@@ -13,8 +13,8 @@
   "return_1y": -13.229456133386275,
   "nifty_return_1y": -0.19997748345129684,
   "delivery_20d": 62.271,
-  "delivery_avg": 60.1295,
-  "delivery_sessions": 60
+  "delivery_avg": 60.44,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1164,7 +1164,7 @@
     "2026-09-01",
     711.9,
     44417092,
-    41.81
+    null
    ],
    [
     "2026-09-02",
@@ -2638,6 +2638,17 @@
  "filings": [
   {
    "date": "2026-11-30",
+   "filed_at": "2026-11-30T20:39:00+05:30",
+   "tag": "Appointment",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "Change in Management",
+   "subject": "HDFC Bank Limited has informed the Exchange about change in Management",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_30112026203613_Stock_exchange_intimation_-_Srini_V.pdf",
+   "profile": null
+  },
+  {
+   "date": "2026-11-30",
    "filed_at": "2026-11-30T12:26:00+05:30",
    "tag": "Other",
    "priority": 3,
@@ -2771,8 +2782,7 @@
    "worth_a_look": false,
    "category": "Change in Management",
    "subject": "HDFC Bank Limited has informed the Exchange about change in Management",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_31102026221631_SE_INTIMATION-_Sanjay_Dsouza.pdf",
-   "profile": null
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_31102026221631_SE_INTIMATION-_Sanjay_Dsouza.pdf"
   },
   {
    "date": "2026-10-30",
@@ -3063,7 +3073,7 @@
    "state": "usual",
    "facts": {
     "recent": 62.271,
-    "usual": 60.1295,
+    "usual": 60.44,
     "months": 3
    }
   },

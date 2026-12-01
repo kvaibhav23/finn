@@ -1,6 +1,6 @@
 {
  "symbol": "ICICIBANK",
- "generated_at": "2026-11-30T14:18:46Z",
+ "generated_at": "2026-12-01T06:02:54Z",
  "errors": {},
  "price": {
   "as_of": "2026-11-30",
@@ -13,8 +13,8 @@
   "return_1y": 21.33496543778801,
   "nifty_return_1y": -0.19997748345129684,
   "delivery_20d": 65.3965,
-  "delivery_avg": 62.86516666666667,
-  "delivery_sessions": 60
+  "delivery_avg": 63.20813559322034,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1164,7 +1164,7 @@
     "2026-09-01",
     1438.0,
     10627608,
-    42.63
+    null
    ],
    [
     "2026-09-02",
@@ -2637,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-01",
+   "filed_at": "2026-12-01T10:48:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "ESOP/ESOS/ESPS",
+   "subject": "ICICI Bank Limited has informed the Exchange regarding Allotment of 574558 Shares.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_01122026104734_Letterto_exchange.pdf"
+  },
+  {
    "date": "2026-11-30",
    "filed_at": "2026-11-30T17:25:00+05:30",
    "tag": "Other",
@@ -3085,36 +3095,6 @@
    "category": "General Updates",
    "subject": "ICICI Bank Limited has informed the Exchange about Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - In continuation to our earlier letter dated August 31, 2026, please note that ICICI Bank Limited (Bank), acting thro",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_03092026235129_NSEBSE03092026.pdf"
-  },
-  {
-   "date": "2026-09-02",
-   "filed_at": "2026-09-02T18:11:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "Disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_02092026181047_BSENSE.pdf"
-  },
-  {
-   "date": "2026-09-02",
-   "filed_at": "2026-09-02T17:50:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "ICICI Bank Limited has informed the Exchange about disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_02092026174852_NSEBSE02092026.pdf"
-  },
-  {
-   "date": "2026-09-02",
-   "filed_at": "2026-09-02T08:15:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "ICICI Bank Limited has informed the Exchange about Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_02092026081249_NSEBSE_02092026.pdf"
   }
  ],
  "routine": [
@@ -3230,7 +3210,7 @@
    "state": "usual",
    "facts": {
     "recent": 65.3965,
-    "usual": 62.86516666666667,
+    "usual": 63.20813559322034,
     "months": 3
    }
   },
@@ -3266,17 +3246,5 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": [
-  {
-   "id": "382c558367cf1265",
-   "symbol": "ICICIBANK",
-   "kind": "move",
-   "date": "2026-11-30",
-   "facts": {
-    "change_pct": 5.754989330990323,
-    "times": 6.995117180436684,
-    "biggest_in_year": true
-   }
-  }
- ]
+ "events": []
 }

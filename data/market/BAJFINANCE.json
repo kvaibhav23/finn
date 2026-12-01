@@ -1,6 +1,6 @@
 {
  "symbol": "BAJFINANCE",
- "generated_at": "2026-11-30T14:17:26Z",
+ "generated_at": "2026-12-01T06:02:22Z",
  "errors": {},
  "price": {
   "as_of": "2026-11-30",
@@ -13,8 +13,8 @@
   "return_1y": 5.778313253012057,
   "nifty_return_1y": -0.19997748345129684,
   "delivery_20d": 62.575,
-  "delivery_avg": 62.416666666666664,
-  "delivery_sessions": 60
+  "delivery_avg": 62.41288135593221,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1164,7 +1164,7 @@
     "2026-09-01",
     1053.9,
     4813301,
-    62.64
+    null
    ],
    [
     "2026-09-02",
@@ -2982,7 +2982,7 @@
    "state": "usual",
    "facts": {
     "recent": 62.575,
-    "usual": 62.416666666666664,
+    "usual": 62.41288135593221,
     "months": 3
    }
   },

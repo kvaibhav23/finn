@@ -1,6 +1,6 @@
 {
  "symbol": "KPITTECH",
- "generated_at": "2026-11-30T14:18:59Z",
+ "generated_at": "2026-12-01T06:03:07Z",
  "errors": {},
  "price": {
   "as_of": "2026-11-30",
@@ -13,8 +13,8 @@
   "return_1y": -56.65494109947644,
   "nifty_return_1y": -0.19997748345129684,
   "delivery_20d": 32.978500000000004,
-  "delivery_avg": 33.6005,
-  "delivery_sessions": 60
+  "delivery_avg": 33.70271186440678,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1164,7 +1164,7 @@
     "2026-09-01",
     590.0,
     1026752,
-    27.57
+    null
    ],
    [
     "2026-09-02",
@@ -2724,15 +2724,7 @@
    "worth_a_look": true,
    "category": "Cessation",
    "subject": "KPIT Technologies Limited has informed the Exchange that Prof. Rajiv Lal (DIN: 09360601) completed his 2nd term as an Independent Director of the Company on October 31, 2026, and consequently he has ceased to be a Director of the Company w.e.f. the end of business hours of said d",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_31102026182503_KPIT_Rajiv_Lal_Completion_of_Tenure-S.pdf",
-   "profile": {
-    "page": 2,
-    "excerpt": null,
-    "name": "Prof. Rajiv Lal",
-    "role": "Independent Director",
-    "effective": "October 31, 2026",
-    "previous": []
-   }
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_31102026182503_KPIT_Rajiv_Lal_Completion_of_Tenure-S.pdf"
   },
   {
    "date": "2026-10-28",
@@ -2916,7 +2908,7 @@
    "state": "usual",
    "facts": {
     "recent": 32.978500000000004,
-    "usual": 33.6005,
+    "usual": 33.70271186440678,
     "months": 3
    }
   },

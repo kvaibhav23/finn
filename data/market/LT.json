@@ -1,6 +1,6 @@
 {
  "symbol": "LT",
- "generated_at": "2026-11-30T14:19:04Z",
+ "generated_at": "2026-12-01T06:03:11Z",
  "errors": {},
  "price": {
   "as_of": "2026-11-30",
@@ -13,8 +13,8 @@
   "return_1y": 3.2042461175545434,
   "nifty_return_1y": -0.19997748345129684,
   "delivery_20d": 58.011,
-  "delivery_avg": 57.894,
-  "delivery_sessions": 60
+  "delivery_avg": 57.94525423728813,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1164,7 +1164,7 @@
     "2026-09-01",
     3980.1,
     944703,
-    54.87
+    null
    ],
    [
     "2026-09-02",
@@ -2627,6 +2627,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-01",
+   "filed_at": "2026-12-01T10:41:00+05:30",
+   "tag": "Order or contract",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "Bagging/Receiving of orders/contracts",
+   "subject": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_01122026104052_PressRelease01122026.pdf"
+  },
+  {
    "date": "2026-11-25",
    "filed_at": "2026-11-25T11:21:00+05:30",
    "tag": "Order or contract",
@@ -2953,7 +2963,7 @@
    "state": "usual",
    "facts": {
     "recent": 58.011,
-    "usual": 57.894,
+    "usual": 57.94525423728813,
     "months": 3
    }
   },

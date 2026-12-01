@@ -1,6 +1,6 @@
 {
  "symbol": "ETERNAL",
- "generated_at": "2026-11-30T14:18:37Z",
+ "generated_at": "2026-12-01T06:02:44Z",
  "errors": {},
  "price": {
   "as_of": "2026-11-30",
@@ -13,8 +13,8 @@
   "return_1y": 27.22425858047317,
   "nifty_return_1y": -0.19997748345129684,
   "delivery_20d": 56.964999999999996,
-  "delivery_avg": 56.974666666666664,
-  "delivery_sessions": 60
+  "delivery_avg": 57.03898305084746,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1164,7 +1164,7 @@
     "2026-09-01",
     327.75,
     21501682,
-    53.18
+    null
    ],
    [
     "2026-09-02",
@@ -2637,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-11-30",
+   "filed_at": "2026-11-30T20:01:00+05:30",
+   "tag": "Earnings call",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "subject": "Eternal Limited has informed the exchange about schedule of participation in investor group meeting.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_30112026200014_DraftInvestorcallintimationNovember_2026signed.pdf"
+  },
+  {
    "date": "2026-10-27",
    "filed_at": "2026-10-27T16:52:00+05:30",
    "tag": "Earnings call",
@@ -2768,7 +2778,13 @@
   "volume_x": 1.3315717525280324,
   "biggest_in_year": false,
   "nifty_change_pct": 2.1218641632041013,
-  "filings": []
+  "filings": [
+   {
+    "date": "2026-11-30",
+    "tag": "Earnings call",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_30112026200014_DraftInvestorcallintimationNovember_2026signed.pdf"
+   }
+  ]
  },
  "signals": [
   {
@@ -2783,7 +2799,13 @@
     "biggest_in_year": false,
     "nifty_change_pct": 2.1218641632041013
    },
-   "items": []
+   "items": [
+    {
+     "date": "2026-11-30",
+     "tag": "Earnings call",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_30112026200014_DraftInvestorcallintimationNovember_2026signed.pdf"
+    }
+   ]
   },
   {
    "key": "track",
@@ -2806,7 +2828,7 @@
    "state": "usual",
    "facts": {
     "recent": 56.964999999999996,
-    "usual": 56.974666666666664,
+    "usual": 57.03898305084746,
     "months": 3
    }
   },
@@ -2832,17 +2854,5 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": [
-  {
-   "id": "cdc3ddab132ee473",
-   "symbol": "ETERNAL",
-   "kind": "move",
-   "date": "2026-11-30",
-   "facts": {
-    "change_pct": 5.179063360881542,
-    "times": 3.852232773624691,
-    "biggest_in_year": false
-   }
-  }
- ]
+ "events": []
 }
