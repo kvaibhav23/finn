@@ -1,31 +1,25 @@
 {
  "symbol": "ASIANPAINT",
- "generated_at": "2026-12-01T09:03:20Z",
+ "generated_at": "2026-12-02T04:54:40Z",
  "errors": {},
  "price": {
-  "as_of": "2026-11-30",
-  "close": 2546.1,
-  "change": 13.5,
-  "change_pct": 0.5330490405117239,
+  "as_of": "2026-12-01",
+  "close": 2586.4,
+  "change": 40.30000000000018,
+  "change_pct": 1.5828129295785809,
   "high_52w": 2985.7,
   "low_52w": 2115.0,
-  "range_position": 0.49511886987481335,
-  "return_1y": -11.421514055107163,
-  "nifty_return_1y": -0.19997748345129684,
-  "delivery_20d": 51.8205,
-  "delivery_avg": 55.09237288135593,
+  "range_position": 0.5414034684736421,
+  "return_1y": -9.80610963872227,
+  "nifty_return_1y": -1.0792431926496815,
+  "delivery_20d": 51.890499999999996,
+  "delivery_avg": 55.01864406779661,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-24",
-    2879.2,
-    5404326,
-    null
-   ],
    [
     "2025-11-25",
     2875.8,
@@ -1170,7 +1164,7 @@
     "2026-09-02",
     2527.5,
     497889,
-    44.06
+    null
    ],
    [
     "2026-09-03",
@@ -1519,14 +1513,16 @@
     2546.1,
     3356066,
     79.88
+   ],
+   [
+    "2026-12-01",
+    2586.4,
+    603250,
+    39.71
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-24",
-   25959.5
-  ],
   [
    "2025-11-25",
    25884.8
@@ -2522,6 +2518,10 @@
   [
    "2026-11-30",
    26150.55
+  ],
+  [
+   "2026-12-01",
+   25893.25
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 4904.21,
   "ttm_margin_pct": 12.694627301546872,
   "ttm_eps": 50.46000000000001,
-  "pe": 50.4577883472057,
+  "pe": 51.256440745144666,
   "pe_note": null,
-  "market_cap_cr": 244221.912,
+  "market_cap_cr": 248087.488,
   "revenue_yoy_pct": 16.94050241054379,
   "pat_yoy_pct": 6.591830922286723,
   "net_npa_pct": null,
@@ -2951,16 +2951,6 @@
    "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "subject": "The Company through its representatives, will be participating in the conference as per enclosed communication",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_07092026134021_SEINTIMATIONANALYSTMEETSEP162026signed.pdf"
-  },
-  {
-   "date": "2026-09-03",
-   "filed_at": "2026-09-03T15:34:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "Find enclosed ESG rating received by the Company from NSE Sustainability Ratings & Analytics Ltd",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_03092026153426_Reg_30_ESG_rating_NSE_signed.pdf"
   }
  ],
  "routine": [
@@ -3004,9 +2994,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -11.421514055107163,
-    "nifty_return_1y": -0.19997748345129684,
-    "close": 2546.1,
+    "return_1y": -9.80610963872227,
+    "nifty_return_1y": -1.0792431926496815,
+    "close": 2586.4,
     "low_52w": 2115.0,
     "high_52w": 2985.7
    }
@@ -3015,8 +3005,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 51.8205,
-    "usual": 55.09237288135593,
+    "recent": 51.890499999999996,
+    "usual": 55.01864406779661,
     "months": 3
    }
   },

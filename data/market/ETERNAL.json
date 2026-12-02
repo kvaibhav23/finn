@@ -1,31 +1,25 @@
 {
  "symbol": "ETERNAL",
- "generated_at": "2026-12-01T09:03:21Z",
+ "generated_at": "2026-12-02T04:55:07Z",
  "errors": {},
  "price": {
-  "as_of": "2026-11-30",
-  "close": 381.8,
-  "change": 18.80000000000001,
-  "change_pct": 5.179063360881542,
-  "high_52w": 381.8,
+  "as_of": "2026-12-01",
+  "close": 373.6,
+  "change": -8.199999999999989,
+  "change_pct": -2.1477213200628564,
+  "high_52w": 382.0,
   "low_52w": 212.6,
-  "range_position": 1.0,
-  "return_1y": 27.22425858047317,
-  "nifty_return_1y": -0.19997748345129684,
-  "delivery_20d": 56.964999999999996,
-  "delivery_avg": 57.03898305084746,
+  "range_position": 0.950413223140496,
+  "return_1y": 23.913764510779444,
+  "nifty_return_1y": -1.0792431926496815,
+  "delivery_20d": 56.7235,
+  "delivery_avg": 56.94983050847458,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-24",
-    301.0,
-    42517973,
-    null
-   ],
    [
     "2025-11-25",
     302.3,
@@ -1170,7 +1164,7 @@
     "2026-09-02",
     327.3,
     20138975,
-    55.71
+    null
    ],
    [
     "2026-09-03",
@@ -1519,14 +1513,16 @@
     381.8,
     32427270,
     69.48
+   ],
+   [
+    "2026-12-01",
+    373.6,
+    21239276,
+    50.45
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-24",
-   25959.5
-  ],
   [
    "2025-11-25",
    25884.8
@@ -2522,6 +2518,10 @@
   [
    "2026-11-30",
    26150.55
+  ],
+  [
+   "2026-12-01",
+   25893.25
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 493.0,
   "ttm_margin_pct": 0.632408025039766,
   "ttm_eps": 0.53,
-  "pe": 720.377358490566,
+  "pe": 704.9056603773585,
   "pe_note": null,
-  "market_cap_cr": 351637.8,
+  "market_cap_cr": 344085.6,
   "revenue_yoy_pct": 77.6158940397351,
   "pat_yoy_pct": 92.3076923076923,
   "net_npa_pct": null,
@@ -2637,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-01",
+   "filed_at": "2026-12-01T16:26:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "Eternal Limited has filed with exchange ESG Rating assigned by NSE Sustainability Ratings and Analytics Limited.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_01122026162153_ESGRatingdisclosureNSEsigned.pdf"
+  },
+  {
    "date": "2026-11-30",
    "filed_at": "2026-11-30T20:01:00+05:30",
    "tag": "Earnings call",
@@ -2735,16 +2745,6 @@
    "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "subject": "Eternal Limited has informed the exchange about schedule of participation in investor conference.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_11092026191907_SignedInvestorConference.pdf"
-  },
-  {
-   "date": "2026-09-03",
-   "filed_at": "2026-09-03T14:04:00+05:30",
-   "tag": "Credit rating",
-   "priority": 1,
-   "worth_a_look": true,
-   "category": "General Updates",
-   "subject": "Eternal Limited has filed with Exchange ESG rating assigned by CRISIL ESG Credit Rating & Analytics Limited",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_03092026140104_SignedESGRatingdisclosureFinal__1_.pdf"
   }
  ],
  "routine": [],
@@ -2770,43 +2770,8 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_27102026165119_Transcript_of_the_earnings_conference_call_September_2026signed.pdf"
   }
  ],
- "move": {
-  "date": "2026-11-30",
-  "change_pct": 5.179063360881542,
-  "typical_pct": 1.344431571306215,
-  "times": 3.852232773624691,
-  "volume_x": 1.3315717525280324,
-  "biggest_in_year": false,
-  "nifty_change_pct": 2.1218641632041013,
-  "filings": [
-   {
-    "date": "2026-11-30",
-    "tag": "Earnings call",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_30112026200014_DraftInvestorcallintimationNovember_2026signed.pdf"
-   }
-  ]
- },
+ "move": null,
  "signals": [
-  {
-   "key": "move",
-   "state": "up",
-   "facts": {
-    "date": "2026-11-30",
-    "change_pct": 5.179063360881542,
-    "typical_pct": 1.344431571306215,
-    "times": 3.852232773624691,
-    "volume_x": 1.3315717525280324,
-    "biggest_in_year": false,
-    "nifty_change_pct": 2.1218641632041013
-   },
-   "items": [
-    {
-     "date": "2026-11-30",
-     "tag": "Earnings call",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_30112026200014_DraftInvestorcallintimationNovember_2026signed.pdf"
-    }
-   ]
-  },
   {
    "key": "track",
    "state": "none",
@@ -2816,39 +2781,31 @@
    "key": "price",
    "state": "high",
    "facts": {
-    "return_1y": 27.22425858047317,
-    "nifty_return_1y": -0.19997748345129684,
-    "close": 381.8,
+    "return_1y": 23.913764510779444,
+    "nifty_return_1y": -1.0792431926496815,
+    "close": 373.6,
     "low_52w": 212.6,
-    "high_52w": 381.8
+    "high_52w": 382.0
    }
   },
   {
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 56.964999999999996,
-    "usual": 57.03898305084746,
+    "recent": 56.7235,
+    "usual": 56.94983050847458,
     "months": 3
    }
   },
   {
    "key": "filings",
-   "state": "flagged",
+   "state": "clear",
    "facts": {
-    "count": 1,
+    "count": 0,
     "days": 90,
-    "tags": [
-     "Credit rating"
-    ]
+    "tags": []
    },
-   "items": [
-    {
-     "date": "2026-09-03",
-     "tag": "Credit rating",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_03092026140104_SignedESGRatingdisclosureFinal__1_.pdf"
-    }
-   ]
+   "items": []
   }
  ],
  "rerun": null,

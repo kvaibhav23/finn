@@ -1,31 +1,25 @@
 {
  "symbol": "TCS",
- "generated_at": "2026-12-01T09:03:23Z",
+ "generated_at": "2026-12-02T04:56:03Z",
  "errors": {},
  "price": {
-  "as_of": "2026-11-30",
-  "close": 2600.2,
-  "change": 27.699999999999818,
-  "change_pct": 1.0767735665694778,
+  "as_of": "2026-12-01",
+  "close": 2625.1,
+  "change": 24.90000000000009,
+  "change_pct": 0.9576186447196378,
   "high_52w": 3350.0,
   "low_52w": 1976.8,
-  "range_position": 0.45397611418584316,
-  "return_1y": -17.12509960159363,
-  "nifty_return_1y": -0.19997748345129684,
-  "delivery_20d": 46.61,
-  "delivery_avg": 47.94101694915254,
+  "range_position": 0.4721089426157879,
+  "return_1y": -16.221995276696244,
+  "nifty_return_1y": -1.0792431926496815,
+  "delivery_20d": 46.5465,
+  "delivery_avg": 47.90406779661017,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-24",
-    3141.2,
-    6703764,
-    null
-   ],
    [
     "2025-11-25",
     3119.2,
@@ -1170,7 +1164,7 @@
     "2026-09-02",
     2348.0,
     2533005,
-    48.0
+    null
    ],
    [
     "2026-09-03",
@@ -1519,14 +1513,16 @@
     2600.2,
     5330860,
     40.03
+   ],
+   [
+    "2026-12-01",
+    2625.1,
+    2600311,
+    45.82
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-24",
-   25959.5
-  ],
   [
    "2025-11-25",
    25884.8
@@ -2522,6 +2518,10 @@
   [
    "2026-11-30",
    26150.55
+  ],
+  [
+   "2026-12-01",
+   25893.25
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 51858.0,
   "ttm_margin_pct": 18.308337569903408,
   "ttm_eps": 142.64000000000001,
-  "pe": 18.229108244531684,
+  "pe": 18.403673583847446,
   "pe_note": null,
-  "market_cap_cr": 941272.4,
+  "market_cap_cr": 950286.2,
   "revenue_yoy_pct": 11.229653946108598,
   "pat_yoy_pct": 14.86274833072294,
   "net_npa_pct": null,
@@ -2915,16 +2915,6 @@
    "category": "General Updates",
    "subject": "Press Release titled TCS HyperVault to establish large-scale AI data center campus in Telangana being issued by HyperVault AI Data Center Limited, a subsidiary of the Company.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_05092026152211_Signed_Ltr_05Sep26.pdf"
-  },
-  {
-   "date": "2026-09-03",
-   "filed_at": "2026-09-03T11:30:00+05:30",
-   "tag": "Press release",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Updates",
-   "subject": "Tata Consultancy Services Limited has informed the Exchange regarding 'Press Release - TCS to harmonise Metro's IT application landscape and support scalable growth'.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_03092026112207_PR_03Sep26_signed.pdf"
   }
  ],
  "routine": [
@@ -2975,9 +2965,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -17.12509960159363,
-    "nifty_return_1y": -0.19997748345129684,
-    "close": 2600.2,
+    "return_1y": -16.221995276696244,
+    "nifty_return_1y": -1.0792431926496815,
+    "close": 2625.1,
     "low_52w": 1976.8,
     "high_52w": 3350.0
    }
@@ -2986,8 +2976,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 46.61,
-    "usual": 47.94101694915254,
+    "recent": 46.5465,
+    "usual": 47.90406779661017,
     "months": 3
    }
   },

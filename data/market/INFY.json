@@ -1,31 +1,25 @@
 {
  "symbol": "INFY",
- "generated_at": "2026-12-01T09:03:21Z",
+ "generated_at": "2026-12-02T04:55:21Z",
  "errors": {},
  "price": {
-  "as_of": "2026-11-30",
-  "close": 1184.4,
-  "change": 33.100000000000136,
-  "change_pct": 2.87501085729176,
+  "as_of": "2026-12-01",
+  "close": 1176.7,
+  "change": -7.7000000000000455,
+  "change_pct": -0.6501182033097019,
   "high_52w": 1728.0,
   "low_52w": 980.4,
-  "range_position": 0.27287319422150896,
-  "return_1y": -24.08178962886993,
-  "nifty_return_1y": -0.19997748345129684,
-  "delivery_20d": 51.9855,
-  "delivery_avg": 53.7506779661017,
+  "range_position": 0.26257356875334414,
+  "return_1y": -24.763427109974423,
+  "nifty_return_1y": -1.0792431926496815,
+  "delivery_20d": 51.498000000000005,
+  "delivery_avg": 53.64118644067796,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-24",
-    1548.0,
-    19270381,
-    null
-   ],
    [
     "2025-11-25",
     1530.6,
@@ -1170,7 +1164,7 @@
     "2026-09-02",
     1140.0,
     8564358,
-    54.84
+    null
    ],
    [
     "2026-09-03",
@@ -1519,14 +1513,16 @@
     1184.4,
     20646497,
     58.55
+   ],
+   [
+    "2026-12-01",
+    1176.7,
+    9562211,
+    48.38
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-24",
-   25959.5
-  ],
   [
    "2025-11-25",
    25884.8
@@ -2522,6 +2518,10 @@
   [
    "2026-11-30",
    26150.55
+  ],
+  [
+   "2026-12-01",
+   25893.25
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 30788.0,
   "ttm_margin_pct": 16.261038576921454,
   "ttm_eps": 75.59,
-  "pe": 15.668739251223707,
+  "pe": 15.566873925122371,
   "pe_note": null,
-  "market_cap_cr": 479918.88,
+  "market_cap_cr": 476798.84,
   "revenue_yoy_pct": 10.685547314003152,
   "pat_yoy_pct": 6.2779661016949095,
   "net_npa_pct": null,
@@ -2636,6 +2636,16 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-01",
+   "filed_at": "2026-12-01T20:36:00+05:30",
+   "tag": "Earnings call",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "Updates",
+   "subject": "Infosys Limited has informed the Exchange regarding 'Investor Conference'.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/Infosys_01122026203548_SE_filing_Investor_conference_01122026.pdf"
+  },
   {
    "date": "2026-12-01",
    "filed_at": "2026-12-01T07:59:00+05:30",
@@ -2895,16 +2905,6 @@
    "category": "Updates",
    "subject": "Infosys Limited has informed the Exchange regarding 'Investor Conference'.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/INFY_07092026223317_SE_filing_Investor_conference_07092026.pdf"
-  },
-  {
-   "date": "2026-09-03",
-   "filed_at": "2026-09-03T13:21:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Updates",
-   "subject": "Infosys Limited has informed the Exchange regarding 'Disclosure Under Regulation 30 Of SEBI LODR Regulations'.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/Infosys_03092026132145_Infosys_Limited_Reg_30_disclosure_Sept_2_liquidations_v2.pdf"
   }
  ],
  "routine": [],
@@ -2941,9 +2941,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -24.08178962886993,
-    "nifty_return_1y": -0.19997748345129684,
-    "close": 1184.4,
+    "return_1y": -24.763427109974423,
+    "nifty_return_1y": -1.0792431926496815,
+    "close": 1176.7,
     "low_52w": 980.4,
     "high_52w": 1728.0
    }
@@ -2952,8 +2952,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 51.9855,
-    "usual": 53.7506779661017,
+    "recent": 51.498000000000005,
+    "usual": 53.64118644067796,
     "months": 3
    }
   },

@@ -1,31 +1,25 @@
 {
  "symbol": "DIXON",
- "generated_at": "2026-12-01T09:03:21Z",
+ "generated_at": "2026-12-02T04:54:59Z",
  "errors": {},
  "price": {
-  "as_of": "2026-11-30",
-  "close": 13049.0,
-  "change": -89.0,
-  "change_pct": -0.6774242654894236,
+  "as_of": "2026-12-01",
+  "close": 13300.0,
+  "change": 251.0,
+  "change_pct": 1.9235190436048821,
   "high_52w": 15000.0,
   "low_52w": 9600.0,
-  "range_position": 0.6387037037037037,
-  "return_1y": -10.629408944592832,
-  "nifty_return_1y": -0.19997748345129684,
-  "delivery_20d": 33.332,
-  "delivery_avg": 37.0135593220339,
+  "range_position": 0.6851851851851852,
+  "return_1y": -8.691473293972262,
+  "nifty_return_1y": -1.0792431926496815,
+  "delivery_20d": 33.107,
+  "delivery_avg": 37.00677966101695,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-24",
-    14669.0,
-    266515,
-    null
-   ],
    [
     "2025-11-25",
     14401.0,
@@ -1170,7 +1164,7 @@
     "2026-09-02",
     14590.0,
     216702,
-    29.6
+    null
    ],
    [
     "2026-09-03",
@@ -1519,14 +1513,16 @@
     13049.0,
     206611,
     43.46
+   ],
+   [
+    "2026-12-01",
+    13300.0,
+    273381,
+    29.2
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-24",
-   25959.5
-  ],
   [
    "2025-11-25",
    25884.8
@@ -2522,6 +2518,10 @@
   [
    "2026-11-30",
    26150.55
+  ],
+  [
+   "2026-12-01",
+   25893.25
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 1747.23,
   "ttm_margin_pct": 2.98552373922226,
   "ttm_eps": 286.67,
-  "pe": 45.51923814839362,
+  "pe": 46.394809362681826,
   "pe_note": null,
-  "market_cap_cr": 79794.635,
+  "market_cap_cr": 81329.5,
   "revenue_yoy_pct": 46.70872646589979,
   "pat_yoy_pct": -44.90143489338876,
   "net_npa_pct": null,
@@ -2636,6 +2636,16 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-01",
+   "filed_at": "2026-12-01T18:20:00+05:30",
+   "tag": "Earnings call",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "subject": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst/ Institutional Investor Meet",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_01122026182017_InvestorMeetOutcome01122026.pdf"
+  },
   {
    "date": "2026-11-29",
    "filed_at": "2026-11-29T13:27:00+05:30",
@@ -3048,36 +3058,6 @@
    "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "subject": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst/ Institutional Investors Meet",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_09092026222611_InvestorMeetOutcome09092026.pdf"
-  },
-  {
-   "date": "2026-09-03",
-   "filed_at": "2026-09-03T22:25:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "Business Responsibility and Sustainability Report - FY 2025-26",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_03092026222505_BRSRIntimation03092026.pdf"
-  },
-  {
-   "date": "2026-09-03",
-   "filed_at": "2026-09-03T22:09:00+05:30",
-   "tag": "Dividend or corporate action",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Record Date",
-   "subject": "Dixon Technologies (India) Limited has informed the Exchange that Record date for the purpose of Dividend is 21-Sep-2026.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_03092026220808_DTILCombinedAnnualReport2026_upload.pdf"
-  },
-  {
-   "date": "2026-09-03",
-   "filed_at": "2026-09-03T21:52:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Shareholders meeting",
-   "subject": "Shareholder Meeting- 33rd Annual General Meeting of Dixon Technologies (India) Limited on 28th September, 2026",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_03092026214218_DTILCombinedAnnualReport2026_upload.pdf"
   }
  ],
  "routine": [
@@ -3121,9 +3101,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -10.629408944592832,
-    "nifty_return_1y": -0.19997748345129684,
-    "close": 13049.0,
+    "return_1y": -8.691473293972262,
+    "nifty_return_1y": -1.0792431926496815,
+    "close": 13300.0,
     "low_52w": 9600.0,
     "high_52w": 15000.0
    }
@@ -3132,8 +3112,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 33.332,
-    "usual": 37.0135593220339,
+    "recent": 33.107,
+    "usual": 37.00677966101695,
     "months": 3
    }
   },
