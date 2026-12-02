@@ -1,20 +1,20 @@
 {
  "symbol": "DIXON",
- "generated_at": "2026-12-02T04:54:59Z",
+ "generated_at": "2026-12-02T15:45:33Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-01",
-  "close": 13300.0,
-  "change": 251.0,
-  "change_pct": 1.9235190436048821,
+  "as_of": "2026-12-02",
+  "close": 13187.0,
+  "change": -113.0,
+  "change_pct": -0.849624060150378,
   "high_52w": 15000.0,
   "low_52w": 9600.0,
-  "range_position": 0.6851851851851852,
-  "return_1y": -8.691473293972262,
-  "nifty_return_1y": -1.0792431926496815,
-  "delivery_20d": 33.107,
-  "delivery_avg": 37.00677966101695,
-  "delivery_sessions": 59
+  "range_position": 0.6642592592592592,
+  "return_1y": -9.017524492893614,
+  "nifty_return_1y": -1.3913537849278956,
+  "delivery_20d": 34.0345,
+  "delivery_avg": 37.003166666666665,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     13300.0,
     273381,
     29.2
+   ],
+   [
+    "2026-12-02",
+    13187.0,
+    171169,
+    36.79
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-01",
    25893.25
+  ],
+  [
+   "2026-12-02",
+   25670.0
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 1747.23,
   "ttm_margin_pct": 2.98552373922226,
   "ttm_eps": 286.67,
-  "pe": 46.394809362681826,
+  "pe": 46.000627899675585,
   "pe_note": null,
-  "market_cap_cr": 81329.5,
+  "market_cap_cr": 80638.505,
   "revenue_yoy_pct": 46.70872646589979,
   "pat_yoy_pct": -44.90143489338876,
   "net_npa_pct": null,
@@ -3101,9 +3111,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -8.691473293972262,
-    "nifty_return_1y": -1.0792431926496815,
-    "close": 13300.0,
+    "return_1y": -9.017524492893614,
+    "nifty_return_1y": -1.3913537849278956,
+    "close": 13187.0,
     "low_52w": 9600.0,
     "high_52w": 15000.0
    }
@@ -3112,8 +3122,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 33.107,
-    "usual": 37.00677966101695,
+    "recent": 34.0345,
+    "usual": 37.003166666666665,
     "months": 3
    }
   },

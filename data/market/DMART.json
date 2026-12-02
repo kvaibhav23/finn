@@ -1,20 +1,20 @@
 {
  "symbol": "DMART",
- "generated_at": "2026-12-02T04:55:03Z",
+ "generated_at": "2026-12-02T15:45:33Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-01",
-  "close": 3583.0,
-  "change": -31.800000000000182,
-  "change_pct": -0.879716720150503,
+  "as_of": "2026-12-02",
+  "close": 3555.0,
+  "change": -28.0,
+  "change_pct": -0.7814680435389354,
   "high_52w": 4644.0,
   "low_52w": 3102.3,
-  "range_position": 0.31179866381267424,
-  "return_1y": -9.595539070976212,
-  "nifty_return_1y": -1.0792431926496815,
-  "delivery_20d": 51.9985,
-  "delivery_avg": 54.232542372881355,
-  "delivery_sessions": 59
+  "range_position": 0.29363689433741963,
+  "return_1y": -10.268059972739662,
+  "nifty_return_1y": -1.3913537849278956,
+  "delivery_20d": 51.935,
+  "delivery_avg": 54.071666666666665,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     3583.0,
     348728,
     53.89
+   ],
+   [
+    "2026-12-02",
+    3555.0,
+    259131,
+    44.58
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-01",
    25893.25
+  ],
+  [
+   "2026-12-02",
+   25670.0
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 3115.62,
   "ttm_margin_pct": 4.197631794229519,
   "ttm_eps": 47.82,
-  "pe": 74.92680886658302,
+  "pe": 74.34127979924718,
   "pe_note": null,
-  "market_cap_cr": 233701.175,
+  "market_cap_cr": 231874.875,
   "revenue_yoy_pct": 17.79597392707015,
   "pat_yoy_pct": 8.48799007081842,
   "net_npa_pct": null,
@@ -2872,9 +2882,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -9.595539070976212,
-    "nifty_return_1y": -1.0792431926496815,
-    "close": 3583.0,
+    "return_1y": -10.268059972739662,
+    "nifty_return_1y": -1.3913537849278956,
+    "close": 3555.0,
     "low_52w": 3102.3,
     "high_52w": 4644.0
    }
@@ -2883,8 +2893,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 51.9985,
-    "usual": 54.232542372881355,
+    "recent": 51.935,
+    "usual": 54.071666666666665,
     "months": 3
    }
   },

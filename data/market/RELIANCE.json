@@ -1,20 +1,20 @@
 {
  "symbol": "RELIANCE",
- "generated_at": "2026-12-02T04:55:48Z",
+ "generated_at": "2026-12-02T15:45:35Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-01",
-  "close": 1369.1,
-  "change": -14.300000000000182,
-  "change_pct": -1.0336851236085187,
+  "as_of": "2026-12-02",
+  "close": 1349.1,
+  "change": -20.0,
+  "change_pct": -1.460813673215977,
   "high_52w": 1611.8,
   "low_52w": 1152.2,
-  "range_position": 0.4719321148825063,
-  "return_1y": -12.579017942660109,
-  "nifty_return_1y": -1.0792431926496815,
-  "delivery_20d": 52.165,
-  "delivery_avg": 55.22050847457628,
-  "delivery_sessions": 59
+  "range_position": 0.4284160139251521,
+  "return_1y": -12.753023346051872,
+  "nifty_return_1y": -1.3913537849278956,
+  "delivery_20d": 52.1015,
+  "delivery_avg": 55.20733333333333,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     1369.1,
     20591561,
     43.39
+   ],
+   [
+    "2026-12-02",
+    1349.1,
+    16139138,
+    54.43
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-01",
    25893.25
+  ],
+  [
+   "2026-12-02",
+   25670.0
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 95625.0,
   "ttm_margin_pct": 7.8844650684186055,
   "ttm_eps": 60.67999999999999,
-  "pe": 22.562623599208965,
+  "pe": 22.233025708635466,
   "pe_note": null,
-  "market_cap_cr": 1852803.03,
+  "market_cap_cr": 1825737.03,
   "revenue_yoy_pct": 28.568393730349406,
   "pat_yoy_pct": 33.758826724606195,
   "net_npa_pct": null,
@@ -3071,9 +3081,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -12.579017942660109,
-    "nifty_return_1y": -1.0792431926496815,
-    "close": 1369.1,
+    "return_1y": -12.753023346051872,
+    "nifty_return_1y": -1.3913537849278956,
+    "close": 1349.1,
     "low_52w": 1152.2,
     "high_52w": 1611.8
    }
@@ -3082,8 +3092,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 52.165,
-    "usual": 55.22050847457628,
+    "recent": 52.1015,
+    "usual": 55.20733333333333,
     "months": 3
    }
   },
@@ -3130,16 +3140,5 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": [
-  {
-   "id": "75e9606885545a18",
-   "symbol": "RELIANCE",
-   "kind": "flag",
-   "date": "2026-12-01",
-   "facts": {
-    "tag": "Regulatory or legal",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/Bparekh_01122026162251_RIL_SE_011226.pdf"
-   }
-  }
- ]
+ "events": []
 }

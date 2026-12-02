@@ -1,20 +1,20 @@
 {
  "symbol": "TCS",
- "generated_at": "2026-12-02T04:56:03Z",
+ "generated_at": "2026-12-02T15:45:36Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-01",
-  "close": 2625.1,
-  "change": 24.90000000000009,
-  "change_pct": 0.9576186447196378,
+  "as_of": "2026-12-02",
+  "close": 2522.3,
+  "change": -102.79999999999973,
+  "change_pct": -3.9160412936649958,
   "high_52w": 3350.0,
   "low_52w": 1976.8,
-  "range_position": 0.4721089426157879,
-  "return_1y": -16.221995276696244,
-  "nifty_return_1y": -1.0792431926496815,
-  "delivery_20d": 46.5465,
-  "delivery_avg": 47.90406779661017,
-  "delivery_sessions": 59
+  "range_position": 0.3972473055636471,
+  "return_1y": -19.56182032719965,
+  "nifty_return_1y": -1.3913537849278956,
+  "delivery_20d": 45.989999999999995,
+  "delivery_avg": 47.81016666666667,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     2625.1,
     2600311,
     45.82
+   ],
+   [
+    "2026-12-02",
+    2522.3,
+    3530115,
+    42.27
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-01",
    25893.25
+  ],
+  [
+   "2026-12-02",
+   25670.0
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 51858.0,
   "ttm_margin_pct": 18.308337569903408,
   "ttm_eps": 142.64000000000001,
-  "pe": 18.403673583847446,
+  "pe": 17.682978126752662,
   "pe_note": null,
-  "market_cap_cr": 950286.2,
+  "market_cap_cr": 913072.6,
   "revenue_yoy_pct": 11.229653946108598,
   "pat_yoy_pct": 14.86274833072294,
   "net_npa_pct": null,
@@ -2949,8 +2959,31 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_14102026155941_SEInt14102026_signed.pdf"
   }
  ],
- "move": null,
+ "move": {
+  "date": "2026-12-02",
+  "change_pct": -3.9160412936649958,
+  "typical_pct": 0.9927360774818261,
+  "times": 3.9446952543504055,
+  "volume_x": 0.7746633303245336,
+  "biggest_in_year": false,
+  "nifty_change_pct": -0.8621938149903974,
+  "filings": []
+ },
  "signals": [
+  {
+   "key": "move",
+   "state": "down",
+   "facts": {
+    "date": "2026-12-02",
+    "change_pct": -3.9160412936649958,
+    "typical_pct": 0.9927360774818261,
+    "times": 3.9446952543504055,
+    "volume_x": 0.7746633303245336,
+    "biggest_in_year": false,
+    "nifty_change_pct": -0.8621938149903974
+   },
+   "items": []
+  },
   {
    "key": "track",
    "state": "enough",
@@ -2965,9 +2998,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -16.221995276696244,
-    "nifty_return_1y": -1.0792431926496815,
-    "close": 2625.1,
+    "return_1y": -19.56182032719965,
+    "nifty_return_1y": -1.3913537849278956,
+    "close": 2522.3,
     "low_52w": 1976.8,
     "high_52w": 3350.0
    }
@@ -2976,8 +3009,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 46.5465,
-    "usual": 47.90406779661017,
+    "recent": 45.989999999999995,
+    "usual": 47.81016666666667,
     "months": 3
    }
   },
@@ -3003,5 +3036,17 @@
   "Pending": 14,
   "On track": 1
  },
- "events": []
+ "events": [
+  {
+   "id": "00fbee4815961ee8",
+   "symbol": "TCS",
+   "kind": "move",
+   "date": "2026-12-02",
+   "facts": {
+    "change_pct": -3.9160412936649958,
+    "times": 3.9446952543504055,
+    "biggest_in_year": false
+   }
+  }
+ ]
 }

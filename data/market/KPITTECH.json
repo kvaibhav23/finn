@@ -1,20 +1,20 @@
 {
  "symbol": "KPITTECH",
- "generated_at": "2026-12-02T04:55:29Z",
+ "generated_at": "2026-12-02T15:45:34Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-01",
-  "close": 528.95,
-  "change": -0.8999999999999773,
-  "change_pct": -0.1698593941681592,
+  "as_of": "2026-12-02",
+  "close": 515.5,
+  "change": -13.450000000000045,
+  "change_pct": -2.542773419037725,
   "high_52w": 1284.9,
   "low_52w": 470.1,
-  "range_position": 0.07222631320569467,
-  "return_1y": -57.95978381815292,
-  "nifty_return_1y": -1.0792431926496815,
-  "delivery_20d": 33.082499999999996,
-  "delivery_avg": 33.85694915254237,
-  "delivery_sessions": 59
+  "range_position": 0.055719194894452595,
+  "return_1y": -58.875149581172714,
+  "nifty_return_1y": -1.3913537849278956,
+  "delivery_20d": 33.196,
+  "delivery_avg": 34.048,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     528.95,
     596805,
     37.0
+   ],
+   [
+    "2026-12-02",
+    515.5,
+    718167,
+    45.32
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-01",
    25893.25
+  ],
+  [
+   "2026-12-02",
+   25670.0
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 533.453,
   "ttm_margin_pct": 7.968622818500007,
   "ttm_eps": 19.5,
-  "pe": 27.125641025641027,
+  "pe": 26.435897435897434,
   "pe_note": null,
-  "market_cap_cr": 14416.74383,
+  "market_cap_cr": 14050.1587,
   "revenue_yoy_pct": 6.50338758124116,
   "pat_yoy_pct": -28.64206000461301,
   "net_npa_pct": null,
@@ -2896,9 +2906,9 @@
    "key": "price",
    "state": "low",
    "facts": {
-    "return_1y": -57.95978381815292,
-    "nifty_return_1y": -1.0792431926496815,
-    "close": 528.95,
+    "return_1y": -58.875149581172714,
+    "nifty_return_1y": -1.3913537849278956,
+    "close": 515.5,
     "low_52w": 470.1,
     "high_52w": 1284.9
    }
@@ -2907,8 +2917,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 33.082499999999996,
-    "usual": 33.85694915254237,
+    "recent": 33.196,
+    "usual": 34.048,
     "months": 3
    }
   },

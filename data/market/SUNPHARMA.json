@@ -1,20 +1,20 @@
 {
  "symbol": "SUNPHARMA",
- "generated_at": "2026-12-02T04:55:53Z",
+ "generated_at": "2026-12-02T15:45:36Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-01",
-  "close": 1913.4,
-  "change": -56.59999999999991,
-  "change_pct": -2.873096446700507,
+  "as_of": "2026-12-02",
+  "close": 1895.5,
+  "change": -17.90000000000009,
+  "change_pct": -0.9355074736072,
   "high_52w": 2046.9,
   "low_52w": 1583.7,
-  "range_position": 0.7117875647668394,
-  "return_1y": 5.864778134336612,
-  "nifty_return_1y": -1.0792431926496815,
-  "delivery_20d": 59.70649999999999,
-  "delivery_avg": 61.91525423728814,
-  "delivery_sessions": 59
+  "range_position": 0.6731433506044904,
+  "return_1y": 5.334815226451783,
+  "nifty_return_1y": -1.3913537849278956,
+  "delivery_20d": 60.56699999999999,
+  "delivery_avg": 61.99933333333333,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     1913.4,
     2370004,
     56.91
+   ],
+   [
+    "2026-12-02",
+    1895.5,
+    2038656,
+    66.96
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-01",
    25893.25
+  ],
+  [
+   "2026-12-02",
+   25670.0
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 10987.13,
   "ttm_margin_pct": 17.827301620680007,
   "ttm_eps": 45.7,
-  "pe": 41.86870897155361,
+  "pe": 41.477024070021876,
   "pe_note": null,
-  "market_cap_cr": 459082.062,
+  "market_cap_cr": 454787.315,
   "revenue_yoy_pct": 11.88260232029843,
   "pat_yoy_pct": -36.15673850781612,
   "net_npa_pct": null,
@@ -2990,53 +3000,8 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_04112026191520_IntimationSE20261104EarningsCallTranscriptQ2FY27_Signed.pdf"
   }
  ],
- "move": {
-  "date": "2026-12-01",
-  "change_pct": -2.873096446700507,
-  "typical_pct": 0.6625389272414517,
-  "times": 4.3364945493285,
-  "volume_x": 1.1863300371600989,
-  "biggest_in_year": false,
-  "nifty_change_pct": -0.9839181202689784,
-  "filings": [
-   {
-    "date": "2026-12-01",
-    "tag": "Resignation",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA_ROID_105447_KMP_Doc.zip"
-   },
-   {
-    "date": "2026-12-01",
-    "tag": "Resignation",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_01122026154550_SEIntimationforresignationofSMP.pdf"
-   }
-  ]
- },
+ "move": null,
  "signals": [
-  {
-   "key": "move",
-   "state": "down",
-   "facts": {
-    "date": "2026-12-01",
-    "change_pct": -2.873096446700507,
-    "typical_pct": 0.6625389272414517,
-    "times": 4.3364945493285,
-    "volume_x": 1.1863300371600989,
-    "biggest_in_year": false,
-    "nifty_change_pct": -0.9839181202689784
-   },
-   "items": [
-    {
-     "date": "2026-12-01",
-     "tag": "Resignation",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA_ROID_105447_KMP_Doc.zip"
-    },
-    {
-     "date": "2026-12-01",
-     "tag": "Resignation",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_01122026154550_SEIntimationforresignationofSMP.pdf"
-    }
-   ]
-  },
   {
    "key": "track",
    "state": "none",
@@ -3046,9 +3011,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": 5.864778134336612,
-    "nifty_return_1y": -1.0792431926496815,
-    "close": 1913.4,
+    "return_1y": 5.334815226451783,
+    "nifty_return_1y": -1.3913537849278956,
+    "close": 1895.5,
     "low_52w": 1583.7,
     "high_52w": 2046.9
    }
@@ -3057,8 +3022,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 59.70649999999999,
-    "usual": 61.91525423728814,
+    "recent": 60.56699999999999,
+    "usual": 61.99933333333333,
     "months": 3
    }
   },
@@ -3107,37 +3072,5 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": [
-  {
-   "id": "d5335f0d776c4259",
-   "symbol": "SUNPHARMA",
-   "kind": "move",
-   "date": "2026-12-01",
-   "facts": {
-    "change_pct": -2.873096446700507,
-    "times": 4.3364945493285,
-    "biggest_in_year": false
-   }
-  },
-  {
-   "id": "3f593203413db66c",
-   "symbol": "SUNPHARMA",
-   "kind": "flag",
-   "date": "2026-12-01",
-   "facts": {
-    "tag": "Resignation",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA_ROID_105447_KMP_Doc.zip"
-   }
-  },
-  {
-   "id": "4a96c8b7997890f2",
-   "symbol": "SUNPHARMA",
-   "kind": "flag",
-   "date": "2026-12-01",
-   "facts": {
-    "tag": "Resignation",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_01122026154550_SEIntimationforresignationofSMP.pdf"
-   }
-  }
- ]
+ "events": []
 }
