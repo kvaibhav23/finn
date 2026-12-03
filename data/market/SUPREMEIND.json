@@ -1,6 +1,6 @@
 {
  "symbol": "SUPREMEIND",
- "generated_at": "2026-12-02T15:45:36Z",
+ "generated_at": "2026-12-03T05:31:14Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-02",
@@ -13,19 +13,13 @@
   "return_1y": -2.643978271960623,
   "nifty_return_1y": -1.3913537849278956,
   "delivery_20d": 53.177,
-  "delivery_avg": 49.754333333333335,
-  "delivery_sessions": 60
+  "delivery_avg": 49.63,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-25",
-    3427.3,
-    139324,
-    null
-   ],
    [
     "2025-11-26",
     3463.9,
@@ -1170,7 +1164,7 @@
     "2026-09-03",
     3508.1,
     243267,
-    57.09
+    null
    ],
    [
     "2026-09-04",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-11-25",
-   25884.8
-  ],
   [
    "2025-11-26",
    26205.3
@@ -2745,16 +2735,6 @@
    "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "subject": "Supreme Industries Limited has informed the Exchange about Conference call for Analyst and Investors on Monday, 26th October, 2026.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUPREMEIND_19102026165537_ConCallIntiamtion.pdf"
-  },
-  {
-   "date": "2026-09-04",
-   "filed_at": "2026-09-04T16:27:00+05:30",
-   "tag": "Expansion",
-   "priority": 1,
-   "worth_a_look": false,
-   "category": "Updates",
-   "subject": "Supreme Industries Limited has informed the Exchange regarding 'Disclosure under Regulation 10 (6) of SEBI (Substantial Acquisition of Share andTakeover) Regulation, 2011",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUPREMEIND_04092026162633_StockExchangeIntimationregarding106.pdf"
   }
  ],
  "routine": [
@@ -2810,7 +2790,7 @@
    "state": "usual",
    "facts": {
     "recent": 53.177,
-    "usual": 49.754333333333335,
+    "usual": 49.63,
     "months": 3
    }
   },

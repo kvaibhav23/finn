@@ -1,6 +1,6 @@
 {
  "symbol": "ETERNAL",
- "generated_at": "2026-12-02T15:45:33Z",
+ "generated_at": "2026-12-03T05:30:24Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-02",
@@ -13,19 +13,13 @@
   "return_1y": 24.305440026617873,
   "nifty_return_1y": -1.3913537849278956,
   "delivery_20d": 56.454499999999996,
-  "delivery_avg": 56.925333333333334,
-  "delivery_sessions": 60
+  "delivery_avg": 56.985593220338984,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-25",
-    302.3,
-    19304127,
-    null
-   ],
    [
     "2025-11-26",
     306.85,
@@ -1170,7 +1164,7 @@
     "2026-09-03",
     324.8,
     15603719,
-    53.37
+    null
    ],
    [
     "2026-09-04",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-11-25",
-   25884.8
-  ],
   [
    "2025-11-26",
    26205.3
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-02",
+   "filed_at": "2026-12-02T20:34:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Updates",
+   "subject": "general update",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_02122026203429_DisclosureStockeexchangesigned.pdf"
+  },
+  {
    "date": "2026-12-01",
    "filed_at": "2026-12-01T16:26:00+05:30",
    "tag": "Other",
@@ -2803,7 +2803,7 @@
    "state": "usual",
    "facts": {
     "recent": 56.454499999999996,
-    "usual": 56.925333333333334,
+    "usual": 56.985593220338984,
     "months": 3
    }
   },

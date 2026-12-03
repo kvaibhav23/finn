@@ -1,6 +1,6 @@
 {
  "symbol": "LT",
- "generated_at": "2026-12-02T15:45:34Z",
+ "generated_at": "2026-12-03T05:30:51Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-02",
@@ -13,19 +13,13 @@
   "return_1y": 1.972459992556752,
   "nifty_return_1y": -1.3913537849278956,
   "delivery_20d": 57.2385,
-  "delivery_avg": 57.74783333333333,
-  "delivery_sessions": 60
+  "delivery_avg": 57.85,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-25",
-    3996.7,
-    1749083,
-    null
-   ],
    [
     "2025-11-26",
     4062.0,
@@ -1170,7 +1164,7 @@
     "2026-09-03",
     3975.0,
     940768,
-    51.72
+    null
    ],
    [
     "2026-09-04",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-11-25",
-   25884.8
-  ],
   [
    "2025-11-26",
    26205.3
@@ -2637,6 +2627,26 @@
  },
  "filings": [
   {
+   "date": "2026-12-02",
+   "filed_at": "2026-12-02T21:44:00+05:30",
+   "tag": "Earnings call",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "subject": "Larsen & Toubro Limited has informed the Exchange about Schedule of meet",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_02122026214319_Intimation02122026-1.pdf"
+  },
+  {
+   "date": "2026-12-02",
+   "filed_at": "2026-12-02T11:23:00+05:30",
+   "tag": "Order or contract",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "Bagging/Receiving of orders/contracts",
+   "subject": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_02122026112330_PressRelease02122026-1.pdf"
+  },
+  {
    "date": "2026-12-01",
    "filed_at": "2026-12-01T10:41:00+05:30",
    "tag": "Order or contract",
@@ -2915,16 +2925,6 @@
    "category": "Bagging/Receiving of orders/contracts",
    "subject": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_09092026100141_PressRelease09092026.pdf"
-  },
-  {
-   "date": "2026-09-04",
-   "filed_at": "2026-09-04T17:32:00+05:30",
-   "tag": "Credit rating",
-   "priority": 1,
-   "worth_a_look": true,
-   "category": "Credit Rating",
-   "subject": "Larsen & Toubro Limited has informed the Exchange about Credit Rating",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_04092026173240_SE_Intimation_Credit_Rating_CRISIL_0409.pdf"
   }
  ],
  "routine": [],
@@ -2973,7 +2973,7 @@
    "state": "usual",
    "facts": {
     "recent": 57.2385,
-    "usual": 57.74783333333333,
+    "usual": 57.85,
     "months": 3
    }
   },
@@ -2981,7 +2981,7 @@
    "key": "filings",
    "state": "flagged",
    "facts": {
-    "count": 2,
+    "count": 1,
     "days": 90,
     "tags": [
      "Credit rating"
@@ -2992,11 +2992,6 @@
      "date": "2026-09-17",
      "tag": "Credit rating",
      "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_17092026142102_ESGRating17092026.pdf"
-    },
-    {
-     "date": "2026-09-04",
-     "tag": "Credit rating",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_04092026173240_SE_Intimation_Credit_Rating_CRISIL_0409.pdf"
     }
    ]
   }

@@ -1,6 +1,6 @@
 {
  "symbol": "TITAN",
- "generated_at": "2026-12-02T15:45:36Z",
+ "generated_at": "2026-12-03T05:31:23Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-02",
@@ -13,19 +13,13 @@
   "return_1y": 18.39775593185444,
   "nifty_return_1y": -1.3913537849278956,
   "delivery_20d": 50.601,
-  "delivery_avg": 55.025,
-  "delivery_sessions": 60
+  "delivery_avg": 55.269322033898305,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-25",
-    3855.1,
-    680366,
-    null
-   ],
    [
     "2025-11-26",
     3897.7,
@@ -1170,7 +1164,7 @@
     "2026-09-03",
     5027.0,
     571600,
-    40.61
+    null
    ],
    [
     "2026-09-04",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-11-25",
-   25884.8
-  ],
   [
    "2025-11-26",
    26205.3
@@ -2875,16 +2865,6 @@
    "category": "Press Release",
    "subject": "Titan Company Limited has informed the Exchange regarding a press release dated 0 ,",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_07092026143038_Lossofsharecombined.pdf"
-  },
-  {
-   "date": "2026-09-04",
-   "filed_at": "2026-09-04T17:09:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Titan Company Limited has informed the Exchange about Schedule of Analysts / Institutional Investors Meeting",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_04092026170738_SEintimation_4.pdf"
   }
  ],
  "routine": [
@@ -2939,7 +2919,7 @@
    "state": "usual",
    "facts": {
     "recent": 50.601,
-    "usual": 55.025,
+    "usual": 55.269322033898305,
     "months": 3
    }
   },

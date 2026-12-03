@@ -1,6 +1,6 @@
 {
  "symbol": "COCHINSHIP",
- "generated_at": "2026-12-02T15:45:33Z",
+ "generated_at": "2026-12-03T05:30:11Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-02",
@@ -13,19 +13,13 @@
   "return_1y": -30.910421367156538,
   "nifty_return_1y": -1.3913537849278956,
   "delivery_20d": 36.451499999999996,
-  "delivery_avg": 36.85066666666667,
-  "delivery_sessions": 60
+  "delivery_avg": 37.02016949152542,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-25",
-    1682.5,
-    730729,
-    null
-   ],
    [
     "2025-11-26",
     1677.2,
@@ -1170,7 +1164,7 @@
     "2026-09-03",
     1486.7,
     465350,
-    26.85
+    null
    ],
    [
     "2026-09-04",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-11-25",
-   25884.8
-  ],
   [
    "2025-11-26",
    26205.3
@@ -2875,26 +2865,6 @@
    "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "subject": "Cochin Shipyard Limited has informed the Exchange about Schedule of meet",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/Aswi4739_07092026170256_SE_Intimation_sd.pdf"
-  },
-  {
-   "date": "2026-09-04",
-   "filed_at": "2026-09-04T11:25:00+05:30",
-   "tag": "Dividend or corporate action",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Record Date",
-   "subject": "Cochin Shipyard Limited has informed the Exchange that Record date for the purpose of Dividend is 18-Sep-2026.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/Aswi4739_04092026112457_SE_Intimation_Record_Date_Sgd.pdf"
-  },
-  {
-   "date": "2026-09-04",
-   "filed_at": "2026-09-04T11:00:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Shareholders meeting",
-   "subject": "Cochin Shipyard Limited has informed the Exchange regarding Notice of Annual General Meeting to be held on September 29, 2026",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/Aswi4739_04092026110043_SE_Intimation_54th_AGM_Notice_Sgd.pdf"
   }
  ],
  "routine": [
@@ -2930,7 +2900,7 @@
    "state": "usual",
    "facts": {
     "recent": 36.451499999999996,
-    "usual": 36.85066666666667,
+    "usual": 37.02016949152542,
     "months": 3
    }
   },

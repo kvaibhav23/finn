@@ -1,6 +1,6 @@
 {
  "symbol": "POLYCAB",
- "generated_at": "2026-12-02T15:45:35Z",
+ "generated_at": "2026-12-03T05:31:01Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-02",
@@ -13,19 +13,13 @@
   "return_1y": 2.6949775418538158,
   "nifty_return_1y": -1.3913537849278956,
   "delivery_20d": 50.69,
-  "delivery_avg": 51.766666666666666,
-  "delivery_sessions": 60
+  "delivery_avg": 51.82593220338983,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-25",
-    7439.0,
-    130117,
-    null
-   ],
    [
     "2025-11-26",
     7539.0,
@@ -1170,7 +1164,7 @@
     "2026-09-03",
     8807.5,
     202650,
-    48.27
+    null
    ],
    [
     "2026-09-04",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-11-25",
-   25884.8
-  ],
   [
    "2025-11-26",
    26205.3
@@ -2947,7 +2937,9 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_15092026173435_Intimationtostockexchange.pdf"
   }
  ],
- "routine": [],
+ "routine": [
+  "2026-12-02T15:07:00+05:30"
+ ],
  "calls": [
   {
    "quarter": "Q3FY26",
@@ -2993,7 +2985,7 @@
    "state": "usual",
    "facts": {
     "recent": 50.69,
-    "usual": 51.766666666666666,
+    "usual": 51.82593220338983,
     "months": 3
    }
   },
