@@ -1,31 +1,25 @@
 {
  "symbol": "RELIANCE",
- "generated_at": "2026-12-03T05:31:05Z",
+ "generated_at": "2026-12-03T20:18:06Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-02",
-  "close": 1349.1,
-  "change": -20.0,
-  "change_pct": -1.460813673215977,
+  "as_of": "2026-12-03",
+  "close": 1335.7,
+  "change": -13.399999999999864,
+  "change_pct": -0.9932547624342036,
   "high_52w": 1611.8,
   "low_52w": 1152.2,
-  "range_position": 0.4284160139251521,
-  "return_1y": -12.753023346051872,
-  "nifty_return_1y": -1.3913537849278956,
-  "delivery_20d": 52.1015,
-  "delivery_avg": 55.21796610169492,
+  "range_position": 0.39926022628372504,
+  "return_1y": -13.19859630881206,
+  "nifty_return_1y": -1.2987762641422318,
+  "delivery_20d": 52.425,
+  "delivery_avg": 55.115762711864406,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-26",
-    1569.9,
-    14054299,
-    null
-   ],
    [
     "2025-11-27",
     1563.4,
@@ -1170,7 +1164,7 @@
     "2026-09-04",
     1322.0,
     13031534,
-    66.0
+    null
    ],
    [
     "2026-09-07",
@@ -1519,14 +1513,16 @@
     1349.1,
     16139138,
     54.43
+   ],
+   [
+    "2026-12-03",
+    1335.7,
+    25838580,
+    59.97
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-26",
-   26205.3
-  ],
   [
    "2025-11-27",
    26215.55
@@ -2522,6 +2518,10 @@
   [
    "2026-12-02",
    25670.0
+  ],
+  [
+   "2026-12-03",
+   25648.5
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 95625.0,
   "ttm_margin_pct": 7.8844650684186055,
   "ttm_eps": 60.67999999999999,
-  "pe": 22.233025708635466,
+  "pe": 22.012195121951223,
   "pe_note": null,
-  "market_cap_cr": 1825737.03,
+  "market_cap_cr": 1807602.81,
   "revenue_yoy_pct": 28.568393730349406,
   "pat_yoy_pct": 33.758826724606195,
   "net_npa_pct": null,
@@ -3025,16 +3025,6 @@
    "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "subject": "Please note that the Company executives will be participating in the Institutional Investors' Meeting - UBS India Summit 2026, scheduled to be held on September 10, 2026 at Mumbai. It is expected that the meeting with the investors will be on one-on-one basis.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_07092026194041_SE_07092026.pdf"
-  },
-  {
-   "date": "2026-09-05",
-   "filed_at": "2026-09-05T17:35:00+05:30",
-   "tag": "Regulatory or legal",
-   "priority": 1,
-   "worth_a_look": true,
-   "category": "Other Restructuring",
-   "subject": "Roptonal Limited (Roptonal), a step-down subsidiary of the Company, stands dissolved with effect from August 18, 2026, as per the certificate dated September 4, 2026 issued by the Department of Insolvency, Republic of Cyprus.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_05092026173533_SE05092026.pdf"
   }
  ],
  "routine": [],
@@ -3071,9 +3061,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -12.753023346051872,
-    "nifty_return_1y": -1.3913537849278956,
-    "close": 1349.1,
+    "return_1y": -13.19859630881206,
+    "nifty_return_1y": -1.2987762641422318,
+    "close": 1335.7,
     "low_52w": 1152.2,
     "high_52w": 1611.8
    }
@@ -3082,8 +3072,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 52.1015,
-    "usual": 55.21796610169492,
+    "recent": 52.425,
+    "usual": 55.115762711864406,
     "months": 3
    }
   },
@@ -3091,7 +3081,7 @@
    "key": "filings",
    "state": "flagged",
    "facts": {
-    "count": 8,
+    "count": 7,
     "days": 90,
     "tags": [
      "Regulatory or legal",

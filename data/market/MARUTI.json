@@ -1,31 +1,25 @@
 {
  "symbol": "MARUTI",
- "generated_at": "2026-12-03T05:30:56Z",
+ "generated_at": "2026-12-03T20:17:57Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-02",
-  "close": 13640.0,
-  "change": 40.0,
-  "change_pct": 0.2941176470588225,
+  "as_of": "2026-12-03",
+  "close": 13590.0,
+  "change": -50.0,
+  "change_pct": -0.3665689149560114,
   "high_52w": 17370.0,
   "low_52w": 10985.0,
-  "range_position": 0.4158183241973375,
-  "return_1y": -16.004680091138614,
-  "nifty_return_1y": -1.3913537849278956,
-  "delivery_20d": 53.662,
-  "delivery_avg": 53.42779661016949,
+  "range_position": 0.40798747063429913,
+  "return_1y": -15.495585126228084,
+  "nifty_return_1y": -1.2987762641422318,
+  "delivery_20d": 53.6495,
+  "delivery_avg": 53.233050847457626,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-26",
-    16156.0,
-    314946,
-    null
-   ],
    [
     "2025-11-27",
     15903.0,
@@ -1170,7 +1164,7 @@
     "2026-09-04",
     12694.0,
     322752,
-    56.47
+    null
    ],
    [
     "2026-09-07",
@@ -1519,14 +1513,16 @@
     13640.0,
     465419,
     45.16
+   ],
+   [
+    "2026-12-03",
+    13590.0,
+    355045,
+    44.98
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-26",
-   26205.3
-  ],
   [
    "2025-11-27",
    26215.55
@@ -2522,6 +2518,10 @@
   [
    "2026-12-02",
    25670.0
+  ],
+  [
+   "2026-12-03",
+   25648.5
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 13451.1,
   "ttm_margin_pct": 6.460914185422199,
   "ttm_eps": 427.83,
-  "pe": 31.88182221910572,
+  "pe": 31.76495336932894,
   "pe_note": null,
-  "market_cap_cr": 428841.6,
+  "market_cap_cr": 427269.6,
   "revenue_yoy_pct": 26.004269770122,
   "pat_yoy_pct": -26.363093460734543,
   "net_npa_pct": null,
@@ -2965,26 +2965,6 @@
    "category": "General Updates",
    "subject": "Maruti Suzuki India Limited has informed the Exchange about Advance intimation regarding price increase",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_07092026112451_STxIntimation_AdvancePriceIncrease.pdf"
-  },
-  {
-   "date": "2026-09-05",
-   "filed_at": "2026-09-05T23:18:00+05:30",
-   "tag": "Press release",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Corrigendum",
-   "subject": "Maruti Suzuki India Limited has informed the Exchange regarding Corrigendum to Press Release",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_05092026231335_Corrigendum_PR_Baleno_5Sep2026.pdf"
-  },
-  {
-   "date": "2026-09-05",
-   "filed_at": "2026-09-05T21:00:00+05:30",
-   "tag": "Press release",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Press Release",
-   "subject": "Maruti Suzuki India Limited has informed the Exchange regarding a press release dated September 05, 2026, titled \" Dare to go Glam with the Stunning New Baleno: Designed for Dynamic Achievers\".",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_05092026205736_STxIntimation_Baleno_5Sep2026.pdf"
   }
  ],
  "routine": [],
@@ -3021,9 +3001,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -16.004680091138614,
-    "nifty_return_1y": -1.3913537849278956,
-    "close": 13640.0,
+    "return_1y": -15.495585126228084,
+    "nifty_return_1y": -1.2987762641422318,
+    "close": 13590.0,
     "low_52w": 10985.0,
     "high_52w": 17370.0
    }
@@ -3032,8 +3012,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 53.662,
-    "usual": 53.42779661016949,
+    "recent": 53.6495,
+    "usual": 53.233050847457626,
     "months": 3
    }
   },

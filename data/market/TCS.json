@@ -1,31 +1,25 @@
 {
  "symbol": "TCS",
- "generated_at": "2026-12-03T05:31:18Z",
+ "generated_at": "2026-12-03T20:18:19Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-02",
-  "close": 2522.3,
-  "change": -102.79999999999973,
-  "change_pct": -3.9160412936649958,
+  "as_of": "2026-12-03",
+  "close": 2500.0,
+  "change": -22.300000000000182,
+  "change_pct": -0.8841137057447601,
   "high_52w": 3350.0,
   "low_52w": 1976.8,
-  "range_position": 0.3972473055636471,
-  "return_1y": -19.56182032719965,
-  "nifty_return_1y": -1.3913537849278956,
-  "delivery_20d": 45.989999999999995,
-  "delivery_avg": 47.82576271186441,
+  "range_position": 0.38100786484124677,
+  "return_1y": -21.383647798742132,
+  "nifty_return_1y": -1.2987762641422318,
+  "delivery_20d": 45.613,
+  "delivery_avg": 47.57830508474576,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-26",
-    3162.9,
-    2508527,
-    null
-   ],
    [
     "2025-11-27",
     3136.6,
@@ -1170,7 +1164,7 @@
     "2026-09-04",
     2304.0,
     2564322,
-    60.13
+    null
    ],
    [
     "2026-09-07",
@@ -1519,14 +1513,16 @@
     2522.3,
     3530115,
     42.27
+   ],
+   [
+    "2026-12-03",
+    2500.0,
+    2581082,
+    45.53
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-26",
-   26205.3
-  ],
   [
    "2025-11-27",
    26215.55
@@ -2522,6 +2518,10 @@
   [
    "2026-12-02",
    25670.0
+  ],
+  [
+   "2026-12-03",
+   25648.5
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 51858.0,
   "ttm_margin_pct": 18.308337569903408,
   "ttm_eps": 142.64000000000001,
-  "pe": 17.682978126752662,
+  "pe": 17.526640493550193,
   "pe_note": null,
-  "market_cap_cr": 913072.6,
+  "market_cap_cr": 905000.0,
   "revenue_yoy_pct": 11.229653946108598,
   "pat_yoy_pct": 14.86274833072294,
   "net_npa_pct": null,
@@ -2905,16 +2905,6 @@
    "category": "Updates",
    "subject": "Tata Consultancy Services Limited has informed the Exchange regarding 'Press Release - TCS launches AI-native creative engineering studio in the UK'.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_07092026112044_PR_07Sep26_signed.pdf"
-  },
-  {
-   "date": "2026-09-05",
-   "filed_at": "2026-09-05T15:24:00+05:30",
-   "tag": "Press release",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "Press Release titled TCS HyperVault to establish large-scale AI data center campus in Telangana being issued by HyperVault AI Data Center Limited, a subsidiary of the Company.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_05092026152211_Signed_Ltr_05Sep26.pdf"
   }
  ],
  "routine": [
@@ -2948,31 +2938,8 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_14102026155941_SEInt14102026_signed.pdf"
   }
  ],
- "move": {
-  "date": "2026-12-02",
-  "change_pct": -3.9160412936649958,
-  "typical_pct": 0.992034850886303,
-  "times": 3.9474835890758566,
-  "volume_x": 0.7746633303245336,
-  "biggest_in_year": false,
-  "nifty_change_pct": -0.8621938149903974,
-  "filings": []
- },
+ "move": null,
  "signals": [
-  {
-   "key": "move",
-   "state": "down",
-   "facts": {
-    "date": "2026-12-02",
-    "change_pct": -3.9160412936649958,
-    "typical_pct": 0.992034850886303,
-    "times": 3.9474835890758566,
-    "volume_x": 0.7746633303245336,
-    "biggest_in_year": false,
-    "nifty_change_pct": -0.8621938149903974
-   },
-   "items": []
-  },
   {
    "key": "track",
    "state": "enough",
@@ -2987,9 +2954,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -19.56182032719965,
-    "nifty_return_1y": -1.3913537849278956,
-    "close": 2522.3,
+    "return_1y": -21.383647798742132,
+    "nifty_return_1y": -1.2987762641422318,
+    "close": 2500.0,
     "low_52w": 1976.8,
     "high_52w": 3350.0
    }
@@ -2998,8 +2965,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 45.989999999999995,
-    "usual": 47.82576271186441,
+    "recent": 45.613,
+    "usual": 47.57830508474576,
     "months": 3
    }
   },

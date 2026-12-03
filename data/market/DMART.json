@@ -1,31 +1,25 @@
 {
  "symbol": "DMART",
- "generated_at": "2026-12-03T05:30:20Z",
+ "generated_at": "2026-12-03T20:17:20Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-02",
-  "close": 3555.0,
-  "change": -28.0,
-  "change_pct": -0.7814680435389354,
+  "as_of": "2026-12-03",
+  "close": 3573.0,
+  "change": 18.0,
+  "change_pct": 0.5063291139240533,
   "high_52w": 4644.0,
   "low_52w": 3102.3,
-  "range_position": 0.29363689433741963,
-  "return_1y": -10.268059972739662,
-  "nifty_return_1y": -1.3913537849278956,
-  "delivery_20d": 51.935,
-  "delivery_avg": 54.07050847457627,
+  "range_position": 0.3053123175715119,
+  "return_1y": -8.611913957592654,
+  "nifty_return_1y": -1.2987762641422318,
+  "delivery_20d": 51.715999999999994,
+  "delivery_avg": 53.81559322033898,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-26",
-    4019.1,
-    360542,
-    null
-   ],
    [
     "2025-11-27",
     4007.1,
@@ -1170,7 +1164,7 @@
     "2026-09-04",
     3770.0,
     288600,
-    60.71
+    null
    ],
    [
     "2026-09-07",
@@ -1519,14 +1513,16 @@
     3555.0,
     259131,
     44.58
+   ],
+   [
+    "2026-12-03",
+    3573.0,
+    244726,
+    45.67
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-26",
-   26205.3
-  ],
   [
    "2025-11-27",
    26215.55
@@ -2522,6 +2518,10 @@
   [
    "2026-12-02",
    25670.0
+  ],
+  [
+   "2026-12-03",
+   25648.5
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 3115.62,
   "ttm_margin_pct": 4.197631794229519,
   "ttm_eps": 47.82,
-  "pe": 74.34127979924718,
+  "pe": 74.71769134253451,
   "pe_note": null,
-  "market_cap_cr": 231874.875,
+  "market_cap_cr": 233048.925,
   "revenue_yoy_pct": 17.79597392707015,
   "pat_yoy_pct": 8.48799007081842,
   "net_npa_pct": null,
@@ -2636,6 +2636,16 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-03",
+   "filed_at": "2026-12-03T17:45:00+05:30",
+   "tag": "Business update",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "Updates",
+   "subject": "Avenue Supermarts Limited has informed the Exchange regarding 'Store Opening Intimation'.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_03122026174506_ASLInitmationStoreOpening03122026.pdf"
+  },
   {
    "date": "2026-11-24",
    "filed_at": "2026-11-24T15:34:00+05:30",
@@ -2873,9 +2883,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -10.268059972739662,
-    "nifty_return_1y": -1.3913537849278956,
-    "close": 3555.0,
+    "return_1y": -8.611913957592654,
+    "nifty_return_1y": -1.2987762641422318,
+    "close": 3573.0,
     "low_52w": 3102.3,
     "high_52w": 4644.0
    }
@@ -2884,8 +2894,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 51.935,
-    "usual": 54.07050847457627,
+    "recent": 51.715999999999994,
+    "usual": 53.81559322033898,
     "months": 3
    }
   },

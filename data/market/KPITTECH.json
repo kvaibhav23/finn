@@ -1,31 +1,25 @@
 {
  "symbol": "KPITTECH",
- "generated_at": "2026-12-03T05:30:46Z",
+ "generated_at": "2026-12-03T20:17:47Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-02",
-  "close": 515.5,
-  "change": -13.450000000000045,
-  "change_pct": -2.542773419037725,
+  "as_of": "2026-12-03",
+  "close": 510.0,
+  "change": -5.5,
+  "change_pct": -1.066925315227929,
   "high_52w": 1284.9,
   "low_52w": 470.1,
-  "range_position": 0.055719194894452595,
-  "return_1y": -58.875149581172714,
-  "nifty_return_1y": -1.3913537849278956,
-  "delivery_20d": 33.196,
-  "delivery_avg": 33.98033898305085,
+  "range_position": 0.04896907216494842,
+  "return_1y": -59.4820052435052,
+  "nifty_return_1y": -1.2987762641422318,
+  "delivery_20d": 33.396,
+  "delivery_avg": 33.74220338983051,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-26",
-    1194.9,
-    476916,
-    null
-   ],
    [
     "2025-11-27",
     1218.9,
@@ -1170,7 +1164,7 @@
     "2026-09-04",
     575.45,
     1239906,
-    50.13
+    null
    ],
    [
     "2026-09-07",
@@ -1519,14 +1513,16 @@
     515.5,
     718167,
     45.32
+   ],
+   [
+    "2026-12-03",
+    510.0,
+    738087,
+    36.08
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-26",
-   26205.3
-  ],
   [
    "2025-11-27",
    26215.55
@@ -2522,6 +2518,10 @@
   [
    "2026-12-02",
    25670.0
+  ],
+  [
+   "2026-12-03",
+   25648.5
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 533.453,
   "ttm_margin_pct": 7.968622818500007,
   "ttm_eps": 19.5,
-  "pe": 26.435897435897434,
+  "pe": 26.153846153846153,
   "pe_note": null,
-  "market_cap_cr": 14050.1587,
+  "market_cap_cr": 13900.254,
   "revenue_yoy_pct": 6.50338758124116,
   "pat_yoy_pct": -28.64206000461301,
   "net_npa_pct": null,
@@ -2739,16 +2739,6 @@
   {
    "date": "2026-10-28",
    "filed_at": "2026-10-28T13:28:00+05:30",
-   "tag": "Appointment",
-   "priority": 1,
-   "worth_a_look": false,
-   "category": "Appointment",
-   "subject": "KPIT Technologies Limited has informed the Exchange regarding Appointment of Independent Director, Mr. Anant Talaulicar - Chairman of the Board, on the Board of KPIT Technologies Inc., material subsidiary of the Company w.e.f. October 28, 2026.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_28102026132119_1_Outcome.pdf"
-  },
-  {
-   "date": "2026-10-28",
-   "filed_at": "2026-10-28T13:28:00+05:30",
    "tag": "Expansion",
    "priority": 1,
    "worth_a_look": false,
@@ -2759,12 +2749,12 @@
   {
    "date": "2026-10-28",
    "filed_at": "2026-10-28T13:28:00+05:30",
-   "tag": "Other",
-   "priority": 3,
+   "tag": "Appointment",
+   "priority": 1,
    "worth_a_look": false,
-   "category": "Sale or disposal",
-   "subject": "KPIT Technologies Limited has informed the Exchange that the Board of Directors of the Company approved the Strike-off of Somit Solutions Limited, wholly owned step-down subsidiary of the Company.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_28102026132555_1_Outcome.pdf"
+   "category": "Appointment",
+   "subject": "KPIT Technologies Limited has informed the Exchange regarding Appointment of Independent Director, Mr. Anant Talaulicar - Chairman of the Board, on the Board of KPIT Technologies Inc., material subsidiary of the Company w.e.f. October 28, 2026.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_28102026132119_1_Outcome.pdf"
   },
   {
    "date": "2026-10-28",
@@ -2775,6 +2765,16 @@
    "category": "Giving guarantees/indemnity/ becoming a surety for third party",
    "subject": "KPIT Technologies Limited has informed the Exchange about Issue of Letter of Comfort in favor of KPIT Technologies (UK) Limited, a wholly-owned subsidiary of the Company.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_28102026132739_1_Outcome.pdf"
+  },
+  {
+   "date": "2026-10-28",
+   "filed_at": "2026-10-28T13:28:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Sale or disposal",
+   "subject": "KPIT Technologies Limited has informed the Exchange that the Board of Directors of the Company approved the Strike-off of Somit Solutions Limited, wholly owned step-down subsidiary of the Company.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_28102026132555_1_Outcome.pdf"
   },
   {
    "date": "2026-10-28",
@@ -2857,7 +2857,9 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_11092026161950_KPIT_Investor_Conference_Anand_Rathi_and_JP_Morgan_2026_signed.pdf"
   }
  ],
- "routine": [],
+ "routine": [
+  "2026-12-03T16:59:00+05:30"
+ ],
  "calls": [
   {
    "quarter": "Q3FY26",
@@ -2896,9 +2898,9 @@
    "key": "price",
    "state": "low",
    "facts": {
-    "return_1y": -58.875149581172714,
-    "nifty_return_1y": -1.3913537849278956,
-    "close": 515.5,
+    "return_1y": -59.4820052435052,
+    "nifty_return_1y": -1.2987762641422318,
+    "close": 510.0,
     "low_52w": 470.1,
     "high_52w": 1284.9
    }
@@ -2907,8 +2909,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 33.196,
-    "usual": 33.98033898305085,
+    "recent": 33.396,
+    "usual": 33.74220338983051,
     "months": 3
    }
   },

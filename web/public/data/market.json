@@ -1,23 +1,23 @@
 {
- "date": "2026-12-02",
- "close": 25670.0,
- "change_pct": -0.8621938149903974,
+ "date": "2026-12-03",
+ "close": 25648.5,
+ "change_pct": -0.08375535644721266,
  "big": false,
  "movers": [
   {
-   "symbol": "TCS",
-   "name": "Tata Consultancy Services Limited",
-   "change_pct": -3.9160412936649958
-  },
-  {
    "symbol": "KPITTECH",
    "name": "KPIT Technologies Limited",
-   "change_pct": -2.542773419037725
+   "change_pct": -1.066925315227929
   },
   {
-   "symbol": "SUPREMEIND",
-   "name": "Supreme Industries Limited",
-   "change_pct": -1.6880322453556307
+   "symbol": "TCS",
+   "name": "Tata Consultancy Services Limited",
+   "change_pct": -0.8841137057447601
+  },
+  {
+   "symbol": "ASIANPAINT",
+   "name": "Asian Paints Limited",
+   "change_pct": 0.5050897505633589
   }
  ]
 }

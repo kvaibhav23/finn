@@ -1,31 +1,25 @@
 {
  "symbol": "ICICIBANK",
- "generated_at": "2026-12-03T05:30:33Z",
+ "generated_at": "2026-12-03T20:17:34Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-02",
-  "close": 1650.0,
-  "change": 4.0,
-  "change_pct": 0.2430133657351119,
+  "as_of": "2026-12-03",
+  "close": 1643.0,
+  "change": -7.0,
+  "change_pct": -0.424242424242427,
   "high_52w": 1685.1,
   "low_52w": 1187.6,
-  "range_position": 0.9294472361809047,
-  "return_1y": 20.17479970866716,
-  "nifty_return_1y": -1.3913537849278956,
-  "delivery_20d": 63.577999999999996,
-  "delivery_avg": 62.88406779661017,
+  "range_position": 0.9153768844221107,
+  "return_1y": 18.07402084081926,
+  "nifty_return_1y": -1.2987762641422318,
+  "delivery_20d": 63.084500000000006,
+  "delivery_avg": 62.57440677966102,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-26",
-    1375.0,
-    9659004,
-    null
-   ],
    [
     "2025-11-27",
     1392.2,
@@ -1170,7 +1164,7 @@
     "2026-09-04",
     1423.2,
     6693889,
-    67.79
+    null
    ],
    [
     "2026-09-07",
@@ -1519,14 +1513,16 @@
     1650.0,
     12884537,
     64.85
+   ],
+   [
+    "2026-12-03",
+    1643.0,
+    14556729,
+    49.52
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-26",
-   26205.3
-  ],
   [
    "2025-11-27",
    26215.55
@@ -2522,6 +2518,10 @@
   [
    "2026-12-02",
    25670.0
+  ],
+  [
+   "2026-12-03",
+   25648.5
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 62544.81,
   "ttm_margin_pct": 18.99636849197382,
   "ttm_eps": 81.42999999999999,
-  "pe": 20.262802406975318,
+  "pe": 20.176839002824515,
   "pe_note": null,
-  "market_cap_cr": 1184667.0,
+  "market_cap_cr": 1179641.14,
   "revenue_yoy_pct": 15.778237738551383,
   "pat_yoy_pct": 21.432269016020868,
   "net_npa_pct": 0.0032,
@@ -3065,16 +3065,6 @@
    "category": "General Updates",
    "subject": "ICICI Bank Limited has informed the Exchange about Disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_07092026175240_BSENSE.pdf"
-  },
-  {
-   "date": "2026-09-05",
-   "filed_at": "2026-09-05T11:46:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "ICICI Bank Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_05092026114449_NSEBSE_05092026.pdf"
   }
  ],
  "routine": [
@@ -3113,9 +3103,9 @@
    "key": "price",
    "state": "high",
    "facts": {
-    "return_1y": 20.17479970866716,
-    "nifty_return_1y": -1.3913537849278956,
-    "close": 1650.0,
+    "return_1y": 18.07402084081926,
+    "nifty_return_1y": -1.2987762641422318,
+    "close": 1643.0,
     "low_52w": 1187.6,
     "high_52w": 1685.1
    }
@@ -3124,8 +3114,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 63.577999999999996,
-    "usual": 62.88406779661017,
+    "recent": 63.084500000000006,
+    "usual": 62.57440677966102,
     "months": 3
    }
   },
