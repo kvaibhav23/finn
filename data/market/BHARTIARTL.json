@@ -1,6 +1,6 @@
 {
  "symbol": "BHARTIARTL",
- "generated_at": "2026-12-03T20:17:07Z",
+ "generated_at": "2026-12-04T06:18:17Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-03",
@@ -3063,16 +3063,5 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": [
-  {
-   "id": "41370ee151cdf2b7",
-   "symbol": "BHARTIARTL",
-   "kind": "flag",
-   "date": "2026-12-03",
-   "facts": {
-    "tag": "Regulatory or legal",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_03122026120444_BhartiAirtelReg30disclosure.pdf"
-   }
-  }
- ]
+ "events": []
 }
