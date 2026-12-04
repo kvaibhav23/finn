@@ -1,20 +1,20 @@
 {
  "symbol": "LT",
- "generated_at": "2026-12-04T06:18:19Z",
+ "generated_at": "2026-12-04T16:19:50Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-03",
-  "close": 4130.0,
-  "change": 20.0,
-  "change_pct": 0.48661800486617945,
+  "as_of": "2026-12-04",
+  "close": 4110.7,
+  "change": -19.300000000000182,
+  "change_pct": -0.46731234866828064,
   "high_52w": 4440.0,
   "low_52w": 3288.1,
-  "range_position": 0.7308794166160257,
-  "return_1y": 3.560682046138419,
-  "nifty_return_1y": -1.2987762641422318,
-  "delivery_20d": 56.4875,
-  "delivery_avg": 57.48728813559322,
-  "delivery_sessions": 59
+  "range_position": 0.7141244899730879,
+  "return_1y": 3.1905813836730523,
+  "nifty_return_1y": -1.2862150093628455,
+  "delivery_20d": 56.1,
+  "delivery_avg": 57.331,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     4130.0,
     1605473,
     41.33
+   ],
+   [
+    "2026-12-04",
+    4110.7,
+    950610,
+    48.11
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-03",
    25648.5
+  ],
+  [
+   "2026-12-04",
+   25698.9
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 20894.89,
   "ttm_margin_pct": 6.944049245814789,
   "ttm_eps": 129.82,
-  "pe": 31.813279926051457,
+  "pe": 31.66461254044061,
   "pe_note": null,
-  "market_cap_cr": 568246.7,
+  "market_cap_cr": 565591.213,
   "revenue_yoy_pct": 15.836791646447313,
   "pat_yoy_pct": 27.172665299988672,
   "net_npa_pct": null,
@@ -2961,9 +2971,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": 3.560682046138419,
-    "nifty_return_1y": -1.2987762641422318,
-    "close": 4130.0,
+    "return_1y": 3.1905813836730523,
+    "nifty_return_1y": -1.2862150093628455,
+    "close": 4110.7,
     "low_52w": 3288.1,
     "high_52w": 4440.0
    }
@@ -2972,8 +2982,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 56.4875,
-    "usual": 57.48728813559322,
+    "recent": 56.1,
+    "usual": 57.331,
     "months": 3
    }
   },

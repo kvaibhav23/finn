@@ -1,20 +1,20 @@
 {
  "symbol": "POLYCAB",
- "generated_at": "2026-12-04T06:18:19Z",
+ "generated_at": "2026-12-04T16:19:51Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-03",
-  "close": 7513.0,
-  "change": -32.0,
-  "change_pct": -0.4241219350563319,
+  "as_of": "2026-12-04",
+  "close": 7349.0,
+  "change": -164.0,
+  "change_pct": -2.182883002795155,
   "high_52w": 10126.0,
   "low_52w": 6663.0,
-  "range_position": 0.24545192030031765,
-  "return_1y": 3.9573820395738313,
-  "nifty_return_1y": -1.2987762641422318,
-  "delivery_20d": 50.396,
-  "delivery_avg": 51.80033898305084,
-  "delivery_sessions": 59
+  "range_position": 0.1980941380306093,
+  "return_1y": 0.006804109682256865,
+  "nifty_return_1y": -1.2862150093628455,
+  "delivery_20d": 50.407,
+  "delivery_avg": 51.75833333333333,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     7513.0,
     296546,
     44.76
+   ],
+   [
+    "2026-12-04",
+    7349.0,
+    471264,
+    49.28
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-03",
    25648.5
+  ],
+  [
+   "2026-12-04",
+   25698.9
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 3202.423,
   "ttm_margin_pct": 9.253087282649794,
   "ttm_eps": 209.91,
-  "pe": 35.79152970320614,
+  "pe": 35.01024248487447,
   "pe_note": null,
-  "market_cap_cr": 113214.8996,
+  "market_cap_cr": 110743.5508,
   "revenue_yoy_pct": 52.82659465624941,
   "pat_yoy_pct": 42.86516229675925,
   "net_npa_pct": null,
@@ -2973,9 +2983,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": 3.9573820395738313,
-    "nifty_return_1y": -1.2987762641422318,
-    "close": 7513.0,
+    "return_1y": 0.006804109682256865,
+    "nifty_return_1y": -1.2862150093628455,
+    "close": 7349.0,
     "low_52w": 6663.0,
     "high_52w": 10126.0
    }
@@ -2984,8 +2994,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 50.396,
-    "usual": 51.80033898305084,
+    "recent": 50.407,
+    "usual": 51.75833333333333,
     "months": 3
    }
   },

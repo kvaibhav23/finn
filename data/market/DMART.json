@@ -1,20 +1,20 @@
 {
  "symbol": "DMART",
- "generated_at": "2026-12-04T06:18:18Z",
+ "generated_at": "2026-12-04T16:19:49Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-03",
-  "close": 3573.0,
-  "change": 18.0,
-  "change_pct": 0.5063291139240533,
+  "as_of": "2026-12-04",
+  "close": 3579.8,
+  "change": 6.800000000000182,
+  "change_pct": 0.19031626084522468,
   "high_52w": 4644.0,
   "low_52w": 3102.3,
-  "range_position": 0.3053123175715119,
-  "return_1y": -8.611913957592654,
-  "nifty_return_1y": -1.2987762641422318,
-  "delivery_20d": 51.715999999999994,
-  "delivery_avg": 53.81559322033898,
-  "delivery_sessions": 59
+  "range_position": 0.3097230330155024,
+  "return_1y": -8.522219098970174,
+  "nifty_return_1y": -1.2862150093628455,
+  "delivery_20d": 50.7855,
+  "delivery_avg": 53.638,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     3573.0,
     244726,
     45.67
+   ],
+   [
+    "2026-12-04",
+    3579.8,
+    159798,
+    43.16
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-03",
    25648.5
+  ],
+  [
+   "2026-12-04",
+   25698.9
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 3115.62,
   "ttm_margin_pct": 4.197631794229519,
   "ttm_eps": 47.82,
-  "pe": 74.71769134253451,
+  "pe": 74.8598912588875,
   "pe_note": null,
-  "market_cap_cr": 233048.925,
+  "market_cap_cr": 233492.455,
   "revenue_yoy_pct": 17.79597392707015,
   "pat_yoy_pct": 8.48799007081842,
   "net_npa_pct": null,
@@ -2883,9 +2893,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -8.611913957592654,
-    "nifty_return_1y": -1.2987762641422318,
-    "close": 3573.0,
+    "return_1y": -8.522219098970174,
+    "nifty_return_1y": -1.2862150093628455,
+    "close": 3579.8,
     "low_52w": 3102.3,
     "high_52w": 4644.0
    }
@@ -2894,8 +2904,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 51.715999999999994,
-    "usual": 53.81559322033898,
+    "recent": 50.7855,
+    "usual": 53.638,
     "months": 3
    }
   },
