@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "generated_at": "2026-12-04T16:19:50Z",
+ "generated_at": "2026-12-05T02:00:58Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-04",
@@ -20,12 +20,6 @@
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-27",
-    1009.5,
-    25536848,
-    null
-   ],
    [
     "2025-11-28",
     1007.6,
@@ -1530,10 +1524,6 @@
  },
  "nifty": [
   [
-   "2025-11-27",
-   26215.55
-  ],
-  [
    "2025-11-28",
    26202.95
   ],
@@ -3023,16 +3013,6 @@
    "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "subject": "HDFC Bank Limited has informed the Exchange about Schedule of meet",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_10092026180813_SE_Intimation-_September_10_2026.pdf"
-  },
-  {
-   "date": "2026-09-06",
-   "filed_at": "2026-09-06T21:54:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Updates",
-   "subject": "HDFC Bank Limited has informed the Exchange regarding 'Grant of stock options under Employees Stock Option Scheme 2024 and Grant of Restricted Stock Units under Employees Stock Incentive Master Scheme 2022'.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_06092026214946_Draft_SE_intimation_LTI_grant.pdf"
   }
  ],
  "routine": [

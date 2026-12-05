@@ -1,6 +1,6 @@
 {
  "symbol": "SUPREMEIND",
- "generated_at": "2026-12-04T16:19:52Z",
+ "generated_at": "2026-12-05T02:01:43Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-04",
@@ -20,12 +20,6 @@
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-27",
-    3416.9,
-    221239,
-    null
-   ],
    [
     "2025-11-28",
     3391.6,
@@ -1530,10 +1524,6 @@
  },
  "nifty": [
   [
-   "2025-11-27",
-   26215.55
-  ],
-  [
    "2025-11-28",
    26202.95
   ],
@@ -2747,9 +2737,7 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUPREMEIND_19102026165537_ConCallIntiamtion.pdf"
   }
  ],
- "routine": [
-  "2026-11-05T14:42:00+05:30"
- ],
+ "routine": [],
  "calls": [
   {
    "quarter": "Q3FY26",
