@@ -1,31 +1,25 @@
 {
  "symbol": "KPITTECH",
- "generated_at": "2026-12-05T02:01:16Z",
+ "generated_at": "2026-12-07T14:05:26Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-04",
-  "close": 511.4,
-  "change": 1.3999999999999773,
-  "change_pct": 0.2745098039215632,
-  "high_52w": 1275.0,
+  "as_of": "2026-12-07",
+  "close": 547.9,
+  "change": 36.5,
+  "change_pct": 7.137270238560811,
+  "high_52w": 1261.4,
   "low_52w": 470.1,
-  "range_position": 0.051310721828798554,
-  "return_1y": -59.72594109308553,
-  "nifty_return_1y": -1.2862150093628455,
-  "delivery_20d": 32.6415,
-  "delivery_avg": 33.59133333333333,
+  "range_position": 0.09831922153418418,
+  "return_1y": -56.75611681136543,
+  "nifty_return_1y": -1.0129284419995832,
+  "delivery_20d": 31.305,
+  "delivery_avg": 33.01983333333333,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-28",
-    1222.4,
-    462489,
-    null
-   ],
    [
     "2025-12-01",
     1258.2,
@@ -1164,7 +1158,7 @@
     "2026-09-07",
     562.25,
     1316814,
-    47.42
+    null
    ],
    [
     "2026-09-08",
@@ -1519,14 +1513,16 @@
     511.4,
     892080,
     24.69
+   ],
+   [
+    "2026-12-07",
+    547.9,
+    9978836,
+    13.13
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-28",
-   26202.95
-  ],
   [
    "2025-12-01",
    26175.75
@@ -2522,6 +2518,10 @@
   [
    "2026-12-04",
    25698.9
+  ],
+  [
+   "2026-12-07",
+   25921.2
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 533.453,
   "ttm_margin_pct": 7.968622818500007,
   "ttm_eps": 19.5,
-  "pe": 26.225641025641025,
+  "pe": 28.097435897435897,
   "pe_note": null,
-  "market_cap_cr": 13938.41156,
+  "market_cap_cr": 14933.23366,
   "revenue_yoy_pct": 6.50338758124116,
   "pat_yoy_pct": -28.64206000461301,
   "net_npa_pct": null,
@@ -2882,8 +2882,31 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_03112026220723_KPIT_Q2FY27_Transcript_Signed.pdf"
   }
  ],
- "move": null,
+ "move": {
+  "date": "2026-12-07",
+  "change_pct": 7.137270238560811,
+  "typical_pct": 1.1906973568463874,
+  "times": 5.994193400633873,
+  "volume_x": 5.443620344691189,
+  "biggest_in_year": true,
+  "nifty_change_pct": 0.865017568845361,
+  "filings": []
+ },
  "signals": [
+  {
+   "key": "move",
+   "state": "up",
+   "facts": {
+    "date": "2026-12-07",
+    "change_pct": 7.137270238560811,
+    "typical_pct": 1.1906973568463874,
+    "times": 5.994193400633873,
+    "volume_x": 5.443620344691189,
+    "biggest_in_year": true,
+    "nifty_change_pct": 0.865017568845361
+   },
+   "items": []
+  },
   {
    "key": "track",
    "state": "enough",
@@ -2898,19 +2921,19 @@
    "key": "price",
    "state": "low",
    "facts": {
-    "return_1y": -59.72594109308553,
-    "nifty_return_1y": -1.2862150093628455,
-    "close": 511.4,
+    "return_1y": -56.75611681136543,
+    "nifty_return_1y": -1.0129284419995832,
+    "close": 547.9,
     "low_52w": 470.1,
-    "high_52w": 1275.0
+    "high_52w": 1261.4
    }
   },
   {
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 32.6415,
-    "usual": 33.59133333333333,
+    "recent": 31.305,
+    "usual": 33.01983333333333,
     "months": 3
    }
   },
@@ -2944,5 +2967,17 @@
   "Kept": 2,
   "On track": 1
  },
- "events": []
+ "events": [
+  {
+   "id": "c0efee6dfa076cb3",
+   "symbol": "KPITTECH",
+   "kind": "move",
+   "date": "2026-12-07",
+   "facts": {
+    "change_pct": 7.137270238560811,
+    "times": 5.994193400633873,
+    "biggest_in_year": true
+   }
+  }
+ ]
 }

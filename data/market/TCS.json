@@ -1,31 +1,25 @@
 {
  "symbol": "TCS",
- "generated_at": "2026-12-05T02:01:48Z",
+ "generated_at": "2026-12-07T14:05:58Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-04",
-  "close": 2546.0,
-  "change": 46.0,
-  "change_pct": 1.8399999999999972,
+  "as_of": "2026-12-07",
+  "close": 2664.6,
+  "change": 118.59999999999991,
+  "change_pct": 4.658287509819314,
   "high_52w": 3350.0,
   "low_52w": 1976.8,
-  "range_position": 0.41450626274395574,
-  "return_1y": -21.15694289607333,
-  "nifty_return_1y": -1.2862150093628455,
-  "delivery_20d": 45.1805,
-  "delivery_avg": 47.502833333333335,
+  "range_position": 0.5008738712496358,
+  "return_1y": -17.713544561793594,
+  "nifty_return_1y": -1.0129284419995832,
+  "delivery_20d": 44.2595,
+  "delivery_avg": 47.35483333333333,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-28",
-    3137.5,
-    1616690,
-    null
-   ],
    [
     "2025-12-01",
     3133.4,
@@ -1164,7 +1158,7 @@
     "2026-09-07",
     2270.0,
     2297551,
-    52.3
+    null
    ],
    [
     "2026-09-08",
@@ -1519,14 +1513,16 @@
     2546.0,
     3788761,
     43.05
+   ],
+   [
+    "2026-12-07",
+    2664.6,
+    6417949,
+    43.42
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-28",
-   26202.95
-  ],
   [
    "2025-12-01",
    26175.75
@@ -2522,6 +2518,10 @@
   [
    "2026-12-04",
    25698.9
+  ],
+  [
+   "2026-12-07",
+   25921.2
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 51858.0,
   "ttm_margin_pct": 18.308337569903408,
   "ttm_eps": 142.64000000000001,
-  "pe": 17.849130678631518,
+  "pe": 18.680594503645537,
   "pe_note": null,
-  "market_cap_cr": 921652.0,
+  "market_cap_cr": 964585.2,
   "revenue_yoy_pct": 11.229653946108598,
   "pat_yoy_pct": 14.86274833072294,
   "net_npa_pct": null,
@@ -2895,26 +2895,6 @@
    "category": "Updates",
    "subject": "Tata Consultancy Services Limited has informed the Exchange regarding 'Press Release - TCS launches India's first lights-out factory lab to advance AI-first manufacturing'.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_09092026112108_PR_09Sep26_signed.pdf"
-  },
-  {
-   "date": "2026-09-08",
-   "filed_at": "2026-09-08T11:30:00+05:30",
-   "tag": "Press release",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Updates",
-   "subject": "Tata Consultancy Services Limited has informed the Exchange regarding 'Press Release - TCS wins Rs 122 crore bid to build AI-enabled digital governance platform for Odisha Government'.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_08092026112028_PR_08Sep26_signed.pdf"
-  },
-  {
-   "date": "2026-09-07",
-   "filed_at": "2026-09-07T11:30:00+05:30",
-   "tag": "Press release",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Updates",
-   "subject": "Tata Consultancy Services Limited has informed the Exchange regarding 'Press Release - TCS launches AI-native creative engineering studio in the UK'.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_07092026112044_PR_07Sep26_signed.pdf"
   }
  ],
  "routine": [
@@ -2948,8 +2928,43 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_14102026155941_SEInt14102026_signed.pdf"
   }
  ],
- "move": null,
+ "move": {
+  "date": "2026-12-07",
+  "change_pct": 4.658287509819314,
+  "typical_pct": 1.0705596661003292,
+  "times": 4.35126378970339,
+  "volume_x": 1.4246524014749251,
+  "biggest_in_year": false,
+  "nifty_change_pct": 0.865017568845361,
+  "filings": [
+   {
+    "date": "2026-12-04",
+    "tag": "Press release",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_04122026113251_PR_04Dec26_Signed.pdf"
+   }
+  ]
+ },
  "signals": [
+  {
+   "key": "move",
+   "state": "up",
+   "facts": {
+    "date": "2026-12-07",
+    "change_pct": 4.658287509819314,
+    "typical_pct": 1.0705596661003292,
+    "times": 4.35126378970339,
+    "volume_x": 1.4246524014749251,
+    "biggest_in_year": false,
+    "nifty_change_pct": 0.865017568845361
+   },
+   "items": [
+    {
+     "date": "2026-12-04",
+     "tag": "Press release",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_04122026113251_PR_04Dec26_Signed.pdf"
+    }
+   ]
+  },
   {
    "key": "track",
    "state": "enough",
@@ -2964,9 +2979,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -21.15694289607333,
-    "nifty_return_1y": -1.2862150093628455,
-    "close": 2546.0,
+    "return_1y": -17.713544561793594,
+    "nifty_return_1y": -1.0129284419995832,
+    "close": 2664.6,
     "low_52w": 1976.8,
     "high_52w": 3350.0
    }
@@ -2975,8 +2990,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 45.1805,
-    "usual": 47.502833333333335,
+    "recent": 44.2595,
+    "usual": 47.35483333333333,
     "months": 3
    }
   },
@@ -3002,5 +3017,17 @@
   "Pending": 14,
   "On track": 1
  },
- "events": []
+ "events": [
+  {
+   "id": "3d04a65c148114d7",
+   "symbol": "TCS",
+   "kind": "move",
+   "date": "2026-12-07",
+   "facts": {
+    "change_pct": 4.658287509819314,
+    "times": 4.35126378970339,
+    "biggest_in_year": false
+   }
+  }
+ ]
 }

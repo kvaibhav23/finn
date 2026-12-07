@@ -1,23 +1,23 @@
 {
- "date": "2026-12-04",
- "close": 25698.9,
- "change_pct": 0.19650271945728104,
+ "date": "2026-12-07",
+ "close": 25921.2,
+ "change_pct": 0.865017568845361,
  "big": false,
  "movers": [
   {
-   "symbol": "DIXON",
-   "name": "Dixon Technologies (India) Limited",
-   "change_pct": -3.143939393939399
+   "symbol": "KPITTECH",
+   "name": "KPIT Technologies Limited",
+   "change_pct": 7.137270238560811
   },
   {
-   "symbol": "SUPREMEIND",
-   "name": "Supreme Industries Limited",
-   "change_pct": -2.5279593543790058
+   "symbol": "DIXON",
+   "name": "Dixon Technologies (India) Limited",
+   "change_pct": 5.412592882283929
   },
   {
    "symbol": "TCS",
    "name": "Tata Consultancy Services Limited",
-   "change_pct": 1.8399999999999972
+   "change_pct": 4.658287509819314
   }
  ]
 }

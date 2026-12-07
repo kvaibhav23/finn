@@ -1,31 +1,25 @@
 {
  "symbol": "MARUTI",
- "generated_at": "2026-12-05T02:01:26Z",
+ "generated_at": "2026-12-07T14:05:36Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-04",
-  "close": 13521.0,
-  "change": -69.0,
-  "change_pct": -0.5077262693156781,
+  "as_of": "2026-12-07",
+  "close": 13591.0,
+  "change": 70.0,
+  "change_pct": 0.517713186894464,
   "high_52w": 17370.0,
   "low_52w": 10985.0,
-  "range_position": 0.39718089271730617,
-  "return_1y": -15.462048268100537,
-  "nifty_return_1y": -1.2862150093628455,
-  "delivery_20d": 52.686,
-  "delivery_avg": 53.064499999999995,
+  "range_position": 0.40814408770555993,
+  "return_1y": -16.527453629775213,
+  "nifty_return_1y": -1.0129284419995832,
+  "delivery_20d": 51.4935,
+  "delivery_avg": 52.649833333333326,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-28",
-    15900.0,
-    352340,
-    null
-   ],
    [
     "2025-12-01",
     16097.0,
@@ -1164,7 +1158,7 @@
     "2026-09-07",
     12760.0,
     413778,
-    59.76
+    null
    ],
    [
     "2026-09-08",
@@ -1519,14 +1513,16 @@
     13521.0,
     322530,
     43.12
+   ],
+   [
+    "2026-12-07",
+    13591.0,
+    235617,
+    34.88
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-28",
-   26202.95
-  ],
   [
    "2025-12-01",
    26175.75
@@ -2522,6 +2518,10 @@
   [
    "2026-12-04",
    25698.9
+  ],
+  [
+   "2026-12-07",
+   25921.2
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 13451.1,
   "ttm_margin_pct": 6.460914185422199,
   "ttm_eps": 427.83,
-  "pe": 31.603674356636983,
+  "pe": 31.767290746324477,
   "pe_note": null,
-  "market_cap_cr": 425100.24,
+  "market_cap_cr": 427301.04,
   "revenue_yoy_pct": 26.004269770122,
   "pat_yoy_pct": -26.363093460734543,
   "net_npa_pct": null,
@@ -2955,16 +2955,6 @@
    "category": "General Updates",
    "subject": "Maruti Suzuki India Limited has informed the Exchange about ESG rating by Crisil ESG Ratings & Analytics Limited",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_12092026200509_Intimation_CRISILESG_rating_12Sep2026.pdf"
-  },
-  {
-   "date": "2026-09-07",
-   "filed_at": "2026-09-07T11:27:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "Maruti Suzuki India Limited has informed the Exchange about Advance intimation regarding price increase",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_07092026112451_STxIntimation_AdvancePriceIncrease.pdf"
   }
  ],
  "routine": [],
@@ -3001,9 +2991,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -15.462048268100537,
-    "nifty_return_1y": -1.2862150093628455,
-    "close": 13521.0,
+    "return_1y": -16.527453629775213,
+    "nifty_return_1y": -1.0129284419995832,
+    "close": 13591.0,
     "low_52w": 10985.0,
     "high_52w": 17370.0
    }
@@ -3012,8 +3002,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 52.686,
-    "usual": 53.064499999999995,
+    "recent": 51.4935,
+    "usual": 52.649833333333326,
     "months": 3
    }
   },

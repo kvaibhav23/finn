@@ -1,31 +1,25 @@
 {
  "symbol": "TITAN",
- "generated_at": "2026-12-05T02:01:52Z",
+ "generated_at": "2026-12-07T14:06:02Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-04",
-  "close": 4575.0,
-  "change": -37.399999999999636,
-  "change_pct": -0.8108576879715446,
+  "as_of": "2026-12-07",
+  "close": 4668.4,
+  "change": 93.39999999999964,
+  "change_pct": 2.0415300546448023,
   "high_52w": 5186.7,
   "low_52w": 3751.0,
-  "range_position": 0.5739360590652645,
-  "return_1y": 20.382065045784657,
-  "nifty_return_1y": -1.2862150093628455,
-  "delivery_20d": 51.810500000000005,
-  "delivery_avg": 55.422000000000004,
+  "range_position": 0.6389914327505745,
+  "return_1y": 22.424147064222577,
+  "nifty_return_1y": -1.0129284419995832,
+  "delivery_20d": 52.464,
+  "delivery_avg": 55.28,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-28",
-    3907.7,
-    574817,
-    null
-   ],
    [
     "2025-12-01",
     3894.9,
@@ -1164,7 +1158,7 @@
     "2026-09-07",
     4995.0,
     480336,
-    62.1
+    null
    ],
    [
     "2026-09-08",
@@ -1519,14 +1513,16 @@
     4575.0,
     776541,
     60.76
+   ],
+   [
+    "2026-12-07",
+    4668.4,
+    809287,
+    53.58
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-28",
-   26202.95
-  ],
   [
    "2025-12-01",
    26175.75
@@ -2522,6 +2518,10 @@
   [
    "2026-12-04",
    25698.9
+  ],
+  [
+   "2026-12-07",
+   25921.2
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 7032.73,
   "ttm_margin_pct": 7.457351600110279,
   "ttm_eps": 78.94999999999999,
-  "pe": 57.948068397720085,
+  "pe": 59.131095630145666,
   "pe_note": null,
-  "market_cap_cr": 406168.5,
+  "market_cap_cr": 414460.55199999997,
   "revenue_yoy_pct": 10.088117489986658,
   "pat_yoy_pct": 113.63660714285713,
   "net_npa_pct": null,
@@ -2636,6 +2636,16 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-07",
+   "filed_at": "2026-12-07T17:49:00+05:30",
+   "tag": "Earnings call",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "subject": "Titan Company Limited has informed the Exchange about Schedule of meet",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_07122026174900_SEintimation_7_Dec_26.pdf"
+  },
   {
    "date": "2026-11-27",
    "filed_at": "2026-11-27T16:47:00+05:30",
@@ -2855,24 +2865,14 @@
    "category": "Credit Rating",
    "subject": "Titan Company Limited has informed the Exchange about Credit Rating",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_11092026175302_SE_Intimation_credit_rating.pdf"
-  },
-  {
-   "date": "2026-09-07",
-   "filed_at": "2026-09-07T14:31:00+05:30",
-   "tag": "Press release",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Press Release",
-   "subject": "Titan Company Limited has informed the Exchange regarding a press release dated 0 ,",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_07092026143038_Lossofsharecombined.pdf"
   }
  ],
  "routine": [
+  "2026-12-07T17:51:00+05:30",
   "2026-12-03T16:59:00+05:30",
   "2026-11-26T17:21:00+05:30",
   "2026-11-12T18:45:00+05:30",
-  "2026-11-09T15:06:00+05:30",
-  "2026-11-06T16:56:00+05:30"
+  "2026-11-09T15:06:00+05:30"
  ],
  "calls": [
   {
@@ -2907,9 +2907,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": 20.382065045784657,
-    "nifty_return_1y": -1.2862150093628455,
-    "close": 4575.0,
+    "return_1y": 22.424147064222577,
+    "nifty_return_1y": -1.0129284419995832,
+    "close": 4668.4,
     "low_52w": 3751.0,
     "high_52w": 5186.7
    }
@@ -2918,8 +2918,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 51.810500000000005,
-    "usual": 55.422000000000004,
+    "recent": 52.464,
+    "usual": 55.28,
     "months": 3
    }
   },

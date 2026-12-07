@@ -1,31 +1,25 @@
 {
  "symbol": "COCHINSHIP",
- "generated_at": "2026-12-05T02:00:41Z",
+ "generated_at": "2026-12-07T14:04:50Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-04",
-  "close": 1132.0,
-  "change": -10.0,
-  "change_pct": -0.8756567425569184,
+  "as_of": "2026-12-07",
+  "close": 1135.5,
+  "change": 3.5,
+  "change_pct": 0.30918727915194566,
   "high_52w": 1842.8,
   "low_52w": 1071.1,
-  "range_position": 0.07891667746533639,
-  "return_1y": -30.992440868080962,
-  "nifty_return_1y": -1.2862150093628455,
-  "delivery_20d": 36.7525,
-  "delivery_avg": 36.937,
+  "range_position": 0.0834521186989764,
+  "return_1y": -30.930656934306565,
+  "nifty_return_1y": -1.0129284419995832,
+  "delivery_20d": 36.815,
+  "delivery_avg": 37.08133333333333,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-28",
-    1666.1,
-    393249,
-    null
-   ],
    [
     "2025-12-01",
     1666.8,
@@ -1164,7 +1158,7 @@
     "2026-09-07",
     1506.4,
     615515,
-    29.33
+    null
    ],
    [
     "2026-09-08",
@@ -1519,14 +1513,16 @@
     1132.0,
     507835,
     32.19
+   ],
+   [
+    "2026-12-07",
+    1135.5,
+    401108,
+    37.99
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-28",
-   26202.95
-  ],
   [
    "2025-12-01",
    26175.75
@@ -2522,6 +2518,10 @@
   [
    "2026-12-04",
    25698.9
+  ],
+  [
+   "2026-12-07",
+   25921.2
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 626.381,
   "ttm_margin_pct": 12.096750209131036,
   "ttm_eps": 23.809999999999995,
-  "pe": 47.54304913901723,
+  "pe": 47.69004619907603,
   "pe_note": null,
-  "market_cap_cr": 29780.74656,
+  "market_cap_cr": 29872.82484,
   "revenue_yoy_pct": 11.675782779901533,
   "pat_yoy_pct": -49.993397031826305,
   "net_npa_pct": null,
@@ -2855,16 +2855,6 @@
    "category": "Outcome of Board Meeting",
    "subject": "CSL Board approves the proposal for forming a joint venture with Drydocks World Dubai FZCO (DDW)",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/Aswi4739_09092026113101_SE_Intimation_Cov_Pag_BM_Outcome_sd.pdf"
-  },
-  {
-   "date": "2026-09-07",
-   "filed_at": "2026-09-07T17:04:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Cochin Shipyard Limited has informed the Exchange about Schedule of meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/Aswi4739_07092026170256_SE_Intimation_sd.pdf"
   }
  ],
  "routine": [
@@ -2888,9 +2878,9 @@
    "key": "price",
    "state": "low",
    "facts": {
-    "return_1y": -30.992440868080962,
-    "nifty_return_1y": -1.2862150093628455,
-    "close": 1132.0,
+    "return_1y": -30.930656934306565,
+    "nifty_return_1y": -1.0129284419995832,
+    "close": 1135.5,
     "low_52w": 1071.1,
     "high_52w": 1842.8
    }
@@ -2899,8 +2889,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 36.7525,
-    "usual": 36.937,
+    "recent": 36.815,
+    "usual": 37.08133333333333,
     "months": 3
    }
   },

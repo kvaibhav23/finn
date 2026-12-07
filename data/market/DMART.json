@@ -1,31 +1,25 @@
 {
  "symbol": "DMART",
- "generated_at": "2026-12-05T02:00:49Z",
+ "generated_at": "2026-12-07T14:04:59Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-04",
-  "close": 3579.8,
-  "change": 6.800000000000182,
-  "change_pct": 0.19031626084522468,
+  "as_of": "2026-12-07",
+  "close": 3512.0,
+  "change": -67.80000000000018,
+  "change_pct": -1.893960556455676,
   "high_52w": 4644.0,
   "low_52w": 3102.3,
-  "range_position": 0.3097230330155024,
-  "return_1y": -8.522219098970174,
-  "nifty_return_1y": -1.2862150093628455,
-  "delivery_20d": 50.7855,
-  "delivery_avg": 53.638,
+  "range_position": 0.26574560550042153,
+  "return_1y": -11.135851825611699,
+  "nifty_return_1y": -1.0129284419995832,
+  "delivery_20d": 50.3165,
+  "delivery_avg": 53.406,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-28",
-    3996.5,
-    211068,
-    null
-   ],
    [
     "2025-12-01",
     3963.3,
@@ -1164,7 +1158,7 @@
     "2026-09-07",
     3710.0,
     303872,
-    55.48
+    null
    ],
    [
     "2026-09-08",
@@ -1519,14 +1513,16 @@
     3579.8,
     159798,
     43.16
+   ],
+   [
+    "2026-12-07",
+    3512.0,
+    232380,
+    41.56
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-28",
-   26202.95
-  ],
   [
    "2025-12-01",
    26175.75
@@ -2522,6 +2518,10 @@
   [
    "2026-12-04",
    25698.9
+  ],
+  [
+   "2026-12-07",
+   25921.2
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 3115.62,
   "ttm_margin_pct": 4.197631794229519,
   "ttm_eps": 47.82,
-  "pe": 74.8598912588875,
+  "pe": 73.44207444583856,
   "pe_note": null,
-  "market_cap_cr": 233492.455,
+  "market_cap_cr": 229070.2,
   "revenue_yoy_pct": 17.79597392707015,
   "pat_yoy_pct": 8.48799007081842,
   "net_npa_pct": null,
@@ -2847,19 +2847,10 @@
    "category": "General Updates",
    "subject": "Avenue Supermarts Limited has informed the Exchange about Receipt of no-objection letter for reclassification from Promoter Group to Public category under Regulation 31A of the SEBI (Listing Obligations",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_11092026130759_ASLNOCforReclassificationofPG11092026.pdf"
-  },
-  {
-   "date": "2026-09-07",
-   "filed_at": "2026-09-07T18:04:00+05:30",
-   "tag": "Business update",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Updates",
-   "subject": "Avenue Supermarts Limited has informed the Exchange regarding 'Store Opening '.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_07092026180406_ASLInitmationStoreOpening07092026.pdf"
   }
  ],
  "routine": [
+  "2026-12-07T18:06:00+05:30",
   "2026-12-02T17:35:00+05:30",
   "2026-11-18T17:01:00+05:30",
   "2026-11-09T16:56:00+05:30"
@@ -2882,9 +2873,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -8.522219098970174,
-    "nifty_return_1y": -1.2862150093628455,
-    "close": 3579.8,
+    "return_1y": -11.135851825611699,
+    "nifty_return_1y": -1.0129284419995832,
+    "close": 3512.0,
     "low_52w": 3102.3,
     "high_52w": 4644.0
    }
@@ -2893,8 +2884,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 50.7855,
-    "usual": 53.638,
+    "recent": 50.3165,
+    "usual": 53.406,
     "months": 3
    }
   },

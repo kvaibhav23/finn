@@ -1,31 +1,25 @@
 {
  "symbol": "HDFCBANK",
- "generated_at": "2026-12-05T02:00:58Z",
+ "generated_at": "2026-12-07T14:05:08Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-04",
-  "close": 862.1,
-  "change": 0.10000000000002274,
-  "change_pct": 0.01160092807424018,
-  "high_52w": 1008.0,
+  "as_of": "2026-12-07",
+  "close": 869.0,
+  "change": 6.899999999999977,
+  "change_pct": 0.800371186637272,
+  "high_52w": 1006.5,
   "low_52w": 669.2,
-  "range_position": 0.5693624557260921,
-  "return_1y": -13.547934215804258,
-  "nifty_return_1y": -1.2862150093628455,
-  "delivery_20d": 59.3235,
-  "delivery_avg": 59.57566666666666,
+  "range_position": 0.5923510228283426,
+  "return_1y": -13.38582677165354,
+  "nifty_return_1y": -1.0129284419995832,
+  "delivery_20d": 58.780499999999996,
+  "delivery_avg": 59.39816666666666,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-28",
-    1007.6,
-    15988807,
-    null
-   ],
    [
     "2025-12-01",
     1002.1,
@@ -1164,7 +1158,7 @@
     "2026-09-07",
     710.5,
     12180390,
-    62.94
+    null
    ],
    [
     "2026-09-08",
@@ -1519,14 +1513,16 @@
     862.1,
     31061292,
     49.71
+   ],
+   [
+    "2026-12-07",
+    869.0,
+    16619975,
+    52.29
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-28",
-   26202.95
-  ],
   [
    "2025-12-01",
    26175.75
@@ -2522,6 +2518,10 @@
   [
    "2026-12-04",
    25698.9
+  ],
+  [
+   "2026-12-07",
+   25921.2
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 82124.52,
   "ttm_margin_pct": 16.220004469143458,
   "ttm_eps": 51.879999999999995,
-  "pe": 16.61719352351581,
+  "pe": 16.750192752505782,
   "pe_note": null,
-  "market_cap_cr": 1329237.506,
+  "market_cap_cr": 1339876.34,
   "revenue_yoy_pct": 9.10762704280501,
   "pat_yoy_pct": 5.554935145000139,
   "net_npa_pct": null,
@@ -2762,17 +2762,7 @@
    "worth_a_look": false,
    "category": "Change in Management",
    "subject": "HDFC Bank Limited has informed the Exchange about change in Management",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_06112026152141_SE_Intimation-Srivatsan.pdf",
-   "profile": {
-    "page": 3,
-    "excerpt": "Mr. V. N. Srivatsan has approximately 34 years of overall professional experience, including around 25 years in the BFSI sector and close to 10 years of direct experience in Compliance and Regulatory Inspection. Prior to joining the Bank, he served as Head - Compliance: Overseas Banking and Subsidiaries & Data Privacy Officer at ICICI Bank Limited. He holds a Post Graduate degree in Business Administration from PSG College of Technology and a Bachelor of Technology (B. Tech) from Sri Venkateshwara University.",
-    "name": "Mr. V.N. Srivatsan",
-    "role": "Chief Compliance Officer",
-    "effective": "November 6, 2026",
-    "previous": [
-     "Head - Compliance: Overseas Banking and Subsidiaries & Data Privacy Officer at ICICI Bank Limited"
-    ]
-   }
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_06112026152141_SE_Intimation-Srivatsan.pdf"
   },
   {
    "date": "2026-10-31",
@@ -3051,19 +3041,19 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -13.547934215804258,
-    "nifty_return_1y": -1.2862150093628455,
-    "close": 862.1,
+    "return_1y": -13.38582677165354,
+    "nifty_return_1y": -1.0129284419995832,
+    "close": 869.0,
     "low_52w": 669.2,
-    "high_52w": 1008.0
+    "high_52w": 1006.5
    }
   },
   {
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 59.3235,
-    "usual": 59.57566666666666,
+    "recent": 58.780499999999996,
+    "usual": 59.39816666666666,
     "months": 3
    }
   },

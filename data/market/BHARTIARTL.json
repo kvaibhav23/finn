@@ -1,31 +1,25 @@
 {
  "symbol": "BHARTIARTL",
- "generated_at": "2026-12-05T02:00:36Z",
+ "generated_at": "2026-12-07T14:04:46Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-04",
-  "close": 2049.0,
-  "change": -4.900000000000091,
-  "change_pct": -0.23857052436827564,
+  "as_of": "2026-12-07",
+  "close": 2055.0,
+  "change": 6.0,
+  "change_pct": 0.2928257686676483,
   "high_52w": 2172.9,
   "low_52w": 1726.3,
-  "range_position": 0.7225705329153603,
-  "return_1y": -2.604810343188524,
-  "nifty_return_1y": -1.2862150093628455,
-  "delivery_20d": 63.7155,
-  "delivery_avg": 66.76816666666667,
+  "range_position": 0.7360053739364083,
+  "return_1y": -2.5512139605462947,
+  "nifty_return_1y": -1.0129284419995832,
+  "delivery_20d": 64.189,
+  "delivery_avg": 66.66116666666667,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-11-28",
-    2101.6,
-    6263457,
-    null
-   ],
    [
     "2025-12-01",
     2089.7,
@@ -1164,7 +1158,7 @@
     "2026-09-07",
     1854.0,
     5972458,
-    75.35
+    null
    ],
    [
     "2026-09-08",
@@ -1519,14 +1513,16 @@
     2049.0,
     3447757,
     57.63
+   ],
+   [
+    "2026-12-07",
+    2055.0,
+    3861537,
+    68.93
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-11-28",
-   26202.95
-  ],
   [
    "2025-12-01",
    26175.75
@@ -2522,6 +2518,10 @@
   [
    "2026-12-04",
    25698.9
+  ],
+  [
+   "2026-12-07",
+   25921.2
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 38472.2,
   "ttm_margin_pct": 16.816139773600476,
   "ttm_eps": 50.78,
-  "pe": 40.350531705395824,
+  "pe": 40.46868846002363,
   "pe_note": null,
-  "market_cap_cr": 1278739.92,
+  "market_cap_cr": 1282484.4,
   "revenue_yoy_pct": 16.745676512213926,
   "pat_yoy_pct": 23.808202709575998,
   "net_npa_pct": null,
@@ -2636,6 +2636,16 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-07",
+   "filed_at": "2026-12-07T17:49:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Updates",
+   "subject": "Bharti Airtel Limited has informed the Exchange regarding 'Update on Conversion of Partly Paid-Up Equity Shares into Fully Paid-Up Equity Shares, Upon Receipt of First and Final Call.'.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_07122026174934_STX_Intimation.pdf"
+  },
   {
    "date": "2026-12-03",
    "filed_at": "2026-12-03T12:04:00+05:30",
@@ -3004,9 +3014,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -2.604810343188524,
-    "nifty_return_1y": -1.2862150093628455,
-    "close": 2049.0,
+    "return_1y": -2.5512139605462947,
+    "nifty_return_1y": -1.0129284419995832,
+    "close": 2055.0,
     "low_52w": 1726.3,
     "high_52w": 2172.9
    }
@@ -3015,8 +3025,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 63.7155,
-    "usual": 66.76816666666667,
+    "recent": 64.189,
+    "usual": 66.66116666666667,
     "months": 3
    }
   },
