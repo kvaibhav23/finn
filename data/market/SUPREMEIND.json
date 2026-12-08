@@ -1,6 +1,6 @@
 {
  "symbol": "SUPREMEIND",
- "generated_at": "2026-12-07T14:05:53Z",
+ "generated_at": "2026-12-08T04:36:40Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-07",
@@ -13,8 +13,8 @@
   "return_1y": -6.256118181009174,
   "nifty_return_1y": -1.0129284419995832,
   "delivery_20d": 54.013999999999996,
-  "delivery_avg": 50.296166666666664,
-  "delivery_sessions": 60
+  "delivery_avg": 50.2377966101695,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1164,7 +1164,7 @@
     "2026-09-08",
     3553.0,
     151985,
-    53.74
+    null
    ],
    [
     "2026-09-09",
@@ -2788,7 +2788,7 @@
    "state": "usual",
    "facts": {
     "recent": 54.013999999999996,
-    "usual": 50.296166666666664,
+    "usual": 50.2377966101695,
     "months": 3
    }
   },

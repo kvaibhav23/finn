@@ -1,6 +1,6 @@
 {
  "symbol": "POLYCAB",
- "generated_at": "2026-12-07T14:05:40Z",
+ "generated_at": "2026-12-08T04:36:26Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-07",
@@ -13,8 +13,8 @@
   "return_1y": 0.7165495383767428,
   "nifty_return_1y": -1.0129284419995832,
   "delivery_20d": 51.0015,
-  "delivery_avg": 51.84683333333333,
-  "delivery_sessions": 60
+  "delivery_avg": 51.893559322033894,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1164,7 +1164,7 @@
     "2026-09-08",
     8373.5,
     604579,
-    49.09
+    null
    ],
    [
     "2026-09-09",
@@ -3005,7 +3005,7 @@
    "state": "usual",
    "facts": {
     "recent": 51.0015,
-    "usual": 51.84683333333333,
+    "usual": 51.893559322033894,
     "months": 3
    }
   },

@@ -1,6 +1,6 @@
 {
  "symbol": "BHARTIARTL",
- "generated_at": "2026-12-07T14:04:46Z",
+ "generated_at": "2026-12-08T04:35:26Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-07",
@@ -13,8 +13,8 @@
   "return_1y": -2.5512139605462947,
   "nifty_return_1y": -1.0129284419995832,
   "delivery_20d": 64.189,
-  "delivery_avg": 66.66116666666667,
-  "delivery_sessions": 60
+  "delivery_avg": 66.74474576271187,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1164,7 +1164,7 @@
     "2026-09-08",
     1844.0,
     4169706,
-    61.73
+    null
    ],
    [
     "2026-09-09",
@@ -2638,6 +2638,16 @@
  "filings": [
   {
    "date": "2026-12-07",
+   "filed_at": "2026-12-07T23:15:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Shareholders meeting",
+   "subject": "Bharti Airtel Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot. Further, the company has informed the Exchange regarding voting results.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_07122026230719_Stx_Intimation_Results.pdf"
+  },
+  {
+   "date": "2026-12-07",
    "filed_at": "2026-12-07T17:49:00+05:30",
    "tag": "Other",
    "priority": 3,
@@ -3026,7 +3036,7 @@
    "state": "usual",
    "facts": {
     "recent": 64.189,
-    "usual": 66.66116666666667,
+    "usual": 66.74474576271187,
     "months": 3
    }
   },

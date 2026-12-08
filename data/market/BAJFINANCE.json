@@ -1,6 +1,6 @@
 {
  "symbol": "BAJFINANCE",
- "generated_at": "2026-12-07T14:04:42Z",
+ "generated_at": "2026-12-08T04:35:22Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-07",
@@ -13,8 +13,8 @@
   "return_1y": 3.807251908396947,
   "nifty_return_1y": -1.0129284419995832,
   "delivery_20d": 60.543499999999995,
-  "delivery_avg": 61.98916666666666,
-  "delivery_sessions": 60
+  "delivery_avg": 61.88728813559322,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1164,7 +1164,7 @@
     "2026-09-08",
     1054.1,
     3608327,
-    68.0
+    null
    ],
    [
     "2026-09-09",
@@ -2638,6 +2638,16 @@
  "filings": [
   {
    "date": "2026-12-07",
+   "filed_at": "2026-12-07T22:25:00+05:30",
+   "tag": "Earnings call",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "subject": "Bajaj Finance Limited has informed the Exchange about Link of Audio Recording",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_07122026222458_Outcome_of_investor_call_07122026.pdf"
+  },
+  {
+   "date": "2026-12-07",
    "filed_at": "2026-12-07T12:18:00+05:30",
    "tag": "Earnings call",
    "priority": 2,
@@ -3004,7 +3014,7 @@
    "state": "usual",
    "facts": {
     "recent": 60.543499999999995,
-    "usual": 61.98916666666666,
+    "usual": 61.88728813559322,
     "months": 3
    }
   },

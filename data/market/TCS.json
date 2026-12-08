@@ -1,6 +1,6 @@
 {
  "symbol": "TCS",
- "generated_at": "2026-12-07T14:05:58Z",
+ "generated_at": "2026-12-08T04:36:44Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-07",
@@ -13,8 +13,8 @@
   "return_1y": -17.713544561793594,
   "nifty_return_1y": -1.0129284419995832,
   "delivery_20d": 44.2595,
-  "delivery_avg": 47.35483333333333,
-  "delivery_sessions": 60
+  "delivery_avg": 47.266271186440676,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1164,7 +1164,7 @@
     "2026-09-08",
     2255.5,
     2148114,
-    52.58
+    null
    ],
    [
     "2026-09-09",
@@ -2885,16 +2885,6 @@
    "category": "Updates",
    "subject": "Tata Consultancy Services Limited has informed the Exchange regarding 'Press Release - DGCX partners with TCS to advance and upgrade derivatives market infrastructure'.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_15092026112128_PR_15Sep26_signed.pdf"
-  },
-  {
-   "date": "2026-09-09",
-   "filed_at": "2026-09-09T11:30:00+05:30",
-   "tag": "Press release",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Updates",
-   "subject": "Tata Consultancy Services Limited has informed the Exchange regarding 'Press Release - TCS launches India's first lights-out factory lab to advance AI-first manufacturing'.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_09092026112108_PR_09Sep26_signed.pdf"
   }
  ],
  "routine": [
@@ -2991,7 +2981,7 @@
    "state": "usual",
    "facts": {
     "recent": 44.2595,
-    "usual": 47.35483333333333,
+    "usual": 47.266271186440676,
     "months": 3
    }
   },
@@ -3017,17 +3007,5 @@
   "Pending": 14,
   "On track": 1
  },
- "events": [
-  {
-   "id": "3d04a65c148114d7",
-   "symbol": "TCS",
-   "kind": "move",
-   "date": "2026-12-07",
-   "facts": {
-    "change_pct": 4.658287509819314,
-    "times": 4.35126378970339,
-    "biggest_in_year": false
-   }
-  }
- ]
+ "events": []
 }

@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "generated_at": "2026-12-07T14:05:08Z",
+ "generated_at": "2026-12-08T04:35:51Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-07",
@@ -13,8 +13,8 @@
   "return_1y": -13.38582677165354,
   "nifty_return_1y": -1.0129284419995832,
   "delivery_20d": 58.780499999999996,
-  "delivery_avg": 59.39816666666666,
-  "delivery_sessions": 60
+  "delivery_avg": 59.27423728813559,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1164,7 +1164,7 @@
     "2026-09-08",
     703.0,
     19883515,
-    66.71
+    null
    ],
    [
     "2026-09-09",
@@ -2637,6 +2637,17 @@
  },
  "filings": [
   {
+   "date": "2026-12-07",
+   "filed_at": "2026-12-07T23:22:00+05:30",
+   "tag": "Appointment",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "Change in Management",
+   "subject": "HDFC Bank Limited has informed the Exchange about change in Management",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_07122026232143_SE_Intimation-_Rakesh_Singh.pdf",
+   "profile": null
+  },
+  {
    "date": "2026-11-30",
    "filed_at": "2026-11-30T20:39:00+05:30",
    "tag": "Appointment",
@@ -3053,7 +3064,7 @@
    "state": "usual",
    "facts": {
     "recent": 58.780499999999996,
-    "usual": 59.39816666666666,
+    "usual": 59.27423728813559,
     "months": 3
    }
   },

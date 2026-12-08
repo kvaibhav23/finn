@@ -1,6 +1,6 @@
 {
  "symbol": "COCHINSHIP",
- "generated_at": "2026-12-07T14:04:50Z",
+ "generated_at": "2026-12-08T04:35:32Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-07",
@@ -13,8 +13,8 @@
   "return_1y": -30.930656934306565,
   "nifty_return_1y": -1.0129284419995832,
   "delivery_20d": 36.815,
-  "delivery_avg": 37.08133333333333,
-  "delivery_sessions": 60
+  "delivery_avg": 37.16338983050847,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1164,7 +1164,7 @@
     "2026-09-08",
     1528.2,
     875111,
-    32.24
+    null
    ],
    [
     "2026-09-09",
@@ -2835,26 +2835,6 @@
    "category": "Investor Presentation",
    "subject": "Cochin Shipyard Limited has informed the Exchange about Investor Presentation",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/Aswi4739_10092026103615_SE_Intimation_sd.pdf"
-  },
-  {
-   "date": "2026-09-09",
-   "filed_at": "2026-09-09T11:59:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Updates",
-   "subject": "Cochin Shipyard Limited has informed the Exchange regarding 'Comments Of The Board Of Directors Of The Company Pursuant To SEBI Master Circular Dated January 30, 2026'.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/Aswi4739_09092026115928_Board_Comments_Q1FY27_sd.pdf"
-  },
-  {
-   "date": "2026-09-09",
-   "filed_at": "2026-09-09T11:33:00+05:30",
-   "tag": "Board meeting",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Outcome of Board Meeting",
-   "subject": "CSL Board approves the proposal for forming a joint venture with Drydocks World Dubai FZCO (DDW)",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/Aswi4739_09092026113101_SE_Intimation_Cov_Pag_BM_Outcome_sd.pdf"
   }
  ],
  "routine": [
@@ -2890,7 +2870,7 @@
    "state": "usual",
    "facts": {
     "recent": 36.815,
-    "usual": 37.08133333333333,
+    "usual": 37.16338983050847,
     "months": 3
    }
   },

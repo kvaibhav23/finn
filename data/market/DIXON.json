@@ -1,6 +1,6 @@
 {
  "symbol": "DIXON",
- "generated_at": "2026-12-07T14:04:55Z",
+ "generated_at": "2026-12-08T04:35:38Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-07",
@@ -13,8 +13,8 @@
   "return_1y": -1.9783256964142848,
   "nifty_return_1y": -1.0129284419995832,
   "delivery_20d": 34.2275,
-  "delivery_avg": 36.5775,
-  "delivery_sessions": 60
+  "delivery_avg": 36.56,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1164,7 +1164,7 @@
     "2026-09-08",
     14100.0,
     129101,
-    37.61
+    null
    ],
    [
     "2026-09-09",
@@ -2638,6 +2638,16 @@
  "filings": [
   {
    "date": "2026-12-07",
+   "filed_at": "2026-12-07T22:24:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Shareholders meeting",
+   "subject": "Dixon Technologies (India) Limited has informed the Exchange regarding Notice of Postal Ballot",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_07122026222328_Initmation_of_Postal_Ballot.pdf"
+  },
+  {
+   "date": "2026-12-07",
    "filed_at": "2026-12-07T19:01:00+05:30",
    "tag": "Earnings call",
    "priority": 2,
@@ -3058,26 +3068,6 @@
    "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "subject": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst/ Institutional Investors Meet",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_11092026182115_InvestorMeetOutcome11092026.pdf"
-  },
-  {
-   "date": "2026-09-09",
-   "filed_at": "2026-09-09T22:49:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Dixon Technologies (India) Limited has informed the Exchange about Schedule of meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_09092026224852_InvestorMeetIntimation09092026.pdf"
-  },
-  {
-   "date": "2026-09-09",
-   "filed_at": "2026-09-09T22:29:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst/ Institutional Investors Meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_09092026222611_InvestorMeetOutcome09092026.pdf"
   }
  ],
  "routine": [],
@@ -3114,6 +3104,11 @@
   "filings": [
    {
     "date": "2026-12-07",
+    "tag": "Other",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_07122026222328_Initmation_of_Postal_Ballot.pdf"
+   },
+   {
+    "date": "2026-12-07",
     "tag": "Earnings call",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_07122026190050_InvestorMeetOutcome07122026.pdf"
    },
@@ -3138,6 +3133,11 @@
     "nifty_change_pct": 0.865017568845361
    },
    "items": [
+    {
+     "date": "2026-12-07",
+     "tag": "Other",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_07122026222328_Initmation_of_Postal_Ballot.pdf"
+    },
     {
      "date": "2026-12-07",
      "tag": "Earnings call",
@@ -3176,7 +3176,7 @@
    "state": "usual",
    "facts": {
     "recent": 34.2275,
-    "usual": 36.5775,
+    "usual": 36.56,
     "months": 3
    }
   },
@@ -3202,17 +3202,5 @@
   "Dropped": 1,
   "On track": 1
  },
- "events": [
-  {
-   "id": "1c3c62505878e8fa",
-   "symbol": "DIXON",
-   "kind": "move",
-   "date": "2026-12-07",
-   "facts": {
-    "change_pct": 5.412592882283929,
-    "times": 3.7431487223490048,
-    "biggest_in_year": false
-   }
-  }
- ]
+ "events": []
 }

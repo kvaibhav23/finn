@@ -1,6 +1,6 @@
 {
  "symbol": "SUNPHARMA",
- "generated_at": "2026-12-07T14:05:49Z",
+ "generated_at": "2026-12-08T04:36:35Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-07",
@@ -13,8 +13,8 @@
   "return_1y": 6.076552373566724,
   "nifty_return_1y": -1.0129284419995832,
   "delivery_20d": 61.553,
-  "delivery_avg": 62.126999999999995,
-  "delivery_sessions": 60
+  "delivery_avg": 61.998474576271185,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1164,7 +1164,7 @@
     "2026-09-08",
     1885.9,
     1422627,
-    69.71
+    null
    ],
    [
     "2026-09-09",
@@ -2943,16 +2943,6 @@
    "category": "General Updates",
    "subject": "Intimation under Regulation 30 of SEBI LODR",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_11092026195640_SEIntimationGxMDLSept2026.pdf"
-  },
-  {
-   "date": "2026-09-09",
-   "filed_at": "2026-09-09T14:59:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange about Incorporation of a Subsidiary Company",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_09092026145813_SEIntimationforGTCIncorporation.pdf"
   }
  ],
  "routine": [
@@ -3027,7 +3017,7 @@
    "state": "usual",
    "facts": {
     "recent": 61.553,
-    "usual": 62.126999999999995,
+    "usual": 61.998474576271185,
     "months": 3
    }
   },
@@ -3076,17 +3066,5 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": [
-  {
-   "id": "bcae05dc679e890f",
-   "symbol": "SUNPHARMA",
-   "kind": "move",
-   "date": "2026-12-07",
-   "facts": {
-    "change_pct": 2.2751548814355926,
-    "times": 3.4339942724700445,
-    "biggest_in_year": false
-   }
-  }
- ]
+ "events": []
 }

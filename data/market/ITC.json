@@ -1,6 +1,6 @@
 {
  "symbol": "ITC",
- "generated_at": "2026-12-07T14:05:21Z",
+ "generated_at": "2026-12-08T04:36:07Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-07",
@@ -13,8 +13,8 @@
   "return_1y": -24.805531547104575,
   "nifty_return_1y": -1.0129284419995832,
   "delivery_20d": 52.456500000000005,
-  "delivery_avg": 54.711999999999996,
-  "delivery_sessions": 60
+  "delivery_avg": 54.72542372881356,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1164,7 +1164,7 @@
     "2026-09-08",
     263.5,
     7406617,
-    53.92
+    null
    ],
    [
     "2026-09-09",
@@ -2725,16 +2725,6 @@
    "category": "ESOP/ESOS/ESPS",
    "subject": "ITC Limited has informed the Exchange regarding Allotment of 735050 Shares.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ITC_17092026112029_SE.pdf"
-  },
-  {
-   "date": "2026-09-09",
-   "filed_at": "2026-09-09T11:09:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "ITC Limited has informed the Exchange about Schedule of meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ITC_09092026110937_SE.pdf"
   }
  ],
  "routine": [],
@@ -2762,7 +2752,7 @@
    "state": "usual",
    "facts": {
     "recent": 52.456500000000005,
-    "usual": 54.711999999999996,
+    "usual": 54.72542372881356,
     "months": 3
    }
   },

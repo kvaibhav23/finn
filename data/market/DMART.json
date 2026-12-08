@@ -1,6 +1,6 @@
 {
  "symbol": "DMART",
- "generated_at": "2026-12-07T14:04:59Z",
+ "generated_at": "2026-12-08T04:35:42Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-07",
@@ -13,8 +13,8 @@
   "return_1y": -11.135851825611699,
   "nifty_return_1y": -1.0129284419995832,
   "delivery_20d": 50.3165,
-  "delivery_avg": 53.406,
-  "delivery_sessions": 60
+  "delivery_avg": 52.941355932203386,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1164,7 +1164,7 @@
     "2026-09-08",
     3720.2,
     500898,
-    80.82
+    null
    ],
    [
     "2026-09-09",
@@ -2885,7 +2885,7 @@
    "state": "usual",
    "facts": {
     "recent": 50.3165,
-    "usual": 53.406,
+    "usual": 52.941355932203386,
     "months": 3
    }
   },

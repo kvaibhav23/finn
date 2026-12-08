@@ -1,6 +1,6 @@
 {
  "symbol": "RELIANCE",
- "generated_at": "2026-12-07T14:05:44Z",
+ "generated_at": "2026-12-08T04:36:31Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-07",
@@ -13,8 +13,8 @@
   "return_1y": -13.085810723094893,
   "nifty_return_1y": -1.0129284419995832,
   "delivery_20d": 53.251999999999995,
-  "delivery_avg": 54.952666666666666,
-  "delivery_sessions": 60
+  "delivery_avg": 54.89576271186441,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1164,7 +1164,7 @@
     "2026-09-08",
     1294.9,
     9799528,
-    58.31
+    null
    ],
    [
     "2026-09-09",
@@ -3005,16 +3005,6 @@
    "category": "Updates",
    "subject": "This is further to the disclosure dated September 7, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - UBS India Summit 2026 and no unpublished price sensitive information was shared/discussed in the",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_10092026192858_SE_10092026.pdf"
-  },
-  {
-   "date": "2026-09-09",
-   "filed_at": "2026-09-09T20:35:00+05:30",
-   "tag": "Credit rating",
-   "priority": 1,
-   "worth_a_look": true,
-   "category": "Credit Rating",
-   "subject": "Reliance Industries Limited has informed the Exchange about Credit Rating",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/PVIVINMA_09092026203353_SE_CARE_and_CRISIL.pdf"
   }
  ],
  "routine": [],
@@ -3063,7 +3053,7 @@
    "state": "usual",
    "facts": {
     "recent": 53.251999999999995,
-    "usual": 54.952666666666666,
+    "usual": 54.89576271186441,
     "months": 3
    }
   },
@@ -3071,7 +3061,7 @@
    "key": "filings",
    "state": "flagged",
    "facts": {
-    "count": 7,
+    "count": 6,
     "days": 90,
     "tags": [
      "Regulatory or legal",

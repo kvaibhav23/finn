@@ -1,6 +1,6 @@
 {
  "symbol": "TITAN",
- "generated_at": "2026-12-07T14:06:02Z",
+ "generated_at": "2026-12-08T04:36:49Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-07",
@@ -13,8 +13,8 @@
   "return_1y": 22.424147064222577,
   "nifty_return_1y": -1.0129284419995832,
   "delivery_20d": 52.464,
-  "delivery_avg": 55.28,
-  "delivery_sessions": 60
+  "delivery_avg": 55.24881355932203,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1164,7 +1164,7 @@
     "2026-09-08",
     4987.0,
     432671,
-    57.12
+    null
    ],
    [
     "2026-09-09",
@@ -2919,7 +2919,7 @@
    "state": "usual",
    "facts": {
     "recent": 52.464,
-    "usual": 55.28,
+    "usual": 55.24881355932203,
     "months": 3
    }
   },

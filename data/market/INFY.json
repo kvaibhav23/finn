@@ -1,6 +1,6 @@
 {
  "symbol": "INFY",
- "generated_at": "2026-12-07T14:05:17Z",
+ "generated_at": "2026-12-08T04:36:02Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-07",
@@ -13,8 +13,8 @@
   "return_1y": -24.396733077589406,
   "nifty_return_1y": -1.0129284419995832,
   "delivery_20d": 51.409000000000006,
-  "delivery_avg": 53.417833333333334,
-  "delivery_sessions": 60
+  "delivery_avg": 53.342542372881354,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1164,7 +1164,7 @@
     "2026-09-08",
     1082.0,
     6269037,
-    57.86
+    null
    ],
    [
     "2026-09-09",
@@ -2885,16 +2885,6 @@
    "category": "Updates",
    "subject": "Infosys Limited has informed the Exchange regarding 'Infosys Announces Expansion of Indore Development Center'.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/Infosys_16092026181805_PR_16092026.pdf"
-  },
-  {
-   "date": "2026-09-09",
-   "filed_at": "2026-09-09T11:35:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Updates",
-   "subject": "Infosys Limited has informed the Exchange regarding 'Infosys Foundation Collaborates with Madras Medical College to Strengthen Cardio-Obstetric Care for Pregnant Women'.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/Infosys_09092026113539_PR_09092026.pdf"
   }
  ],
  "routine": [],
@@ -2966,7 +2956,7 @@
    "state": "usual",
    "facts": {
     "recent": 51.409000000000006,
-    "usual": 53.417833333333334,
+    "usual": 53.342542372881354,
     "months": 3
    }
   },
@@ -2984,17 +2974,5 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": [
-  {
-   "id": "a376cc4a4f809c24",
-   "symbol": "INFY",
-   "kind": "move",
-   "date": "2026-12-07",
-   "facts": {
-    "change_pct": 4.319986339964155,
-    "times": 3.65878230766829,
-    "biggest_in_year": false
-   }
-  }
- ]
+ "events": []
 }
