@@ -1,20 +1,20 @@
 {
  "symbol": "ETERNAL",
- "generated_at": "2026-12-08T06:31:52Z",
+ "generated_at": "2026-12-08T17:04:02Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-07",
-  "close": 379.0,
-  "change": 7.550000000000011,
-  "change_pct": 2.0325750437474754,
-  "high_52w": 382.0,
+  "as_of": "2026-12-08",
+  "close": 379.4,
+  "change": 0.39999999999997726,
+  "change_pct": 0.10554089709762238,
+  "high_52w": 383.35,
   "low_52w": 212.6,
-  "range_position": 0.9822904368358913,
-  "return_1y": 29.616963064295486,
-  "nifty_return_1y": -1.0129284419995832,
-  "delivery_20d": 54.633,
-  "delivery_avg": 56.61254237288136,
-  "delivery_sessions": 59
+  "range_position": 0.976866764275256,
+  "return_1y": 33.00613496932514,
+  "nifty_return_1y": -0.09707036253083778,
+  "delivery_20d": 54.601,
+  "delivery_avg": 56.482166666666664,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     379.0,
     11771486,
     53.02
+   ],
+   [
+    "2026-12-08",
+    379.4,
+    13803804,
+    48.79
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-07",
    25921.2
+  ],
+  [
+   "2026-12-08",
+   25935.35
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 493.0,
   "ttm_margin_pct": 0.632408025039766,
   "ttm_eps": 0.53,
-  "pe": 715.0943396226414,
+  "pe": 715.8490566037735,
   "pe_note": null,
-  "market_cap_cr": 349059.0,
+  "market_cap_cr": 349427.4,
   "revenue_yoy_pct": 77.6158940397351,
   "pat_yoy_pct": 92.3076923076923,
   "net_npa_pct": null,
@@ -2801,19 +2811,19 @@
    "key": "price",
    "state": "high",
    "facts": {
-    "return_1y": 29.616963064295486,
-    "nifty_return_1y": -1.0129284419995832,
-    "close": 379.0,
+    "return_1y": 33.00613496932514,
+    "nifty_return_1y": -0.09707036253083778,
+    "close": 379.4,
     "low_52w": 212.6,
-    "high_52w": 382.0
+    "high_52w": 383.35
    }
   },
   {
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 54.633,
-    "usual": 56.61254237288136,
+    "recent": 54.601,
+    "usual": 56.482166666666664,
     "months": 3
    }
   },

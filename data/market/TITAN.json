@@ -1,20 +1,20 @@
 {
  "symbol": "TITAN",
- "generated_at": "2026-12-08T06:31:54Z",
+ "generated_at": "2026-12-08T17:04:04Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-07",
-  "close": 4668.4,
-  "change": 93.39999999999964,
-  "change_pct": 2.0415300546448023,
+  "as_of": "2026-12-08",
+  "close": 4828.7,
+  "change": 160.30000000000018,
+  "change_pct": 3.433724616570988,
   "high_52w": 5186.7,
   "low_52w": 3751.0,
-  "range_position": 0.6389914327505745,
-  "return_1y": 22.424147064222577,
-  "nifty_return_1y": -1.0129284419995832,
-  "delivery_20d": 52.464,
-  "delivery_avg": 55.24881355932203,
-  "delivery_sessions": 59
+  "range_position": 0.7506442850177614,
+  "return_1y": 28.18423148393947,
+  "nifty_return_1y": -0.09707036253083778,
+  "delivery_20d": 53.00750000000001,
+  "delivery_avg": 55.16866666666667,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     4668.4,
     809287,
     53.58
+   ],
+   [
+    "2026-12-08",
+    4828.7,
+    2072977,
+    50.44
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-07",
    25921.2
+  ],
+  [
+   "2026-12-08",
+   25935.35
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 7032.73,
   "ttm_margin_pct": 7.457351600110279,
   "ttm_eps": 78.94999999999999,
-  "pe": 59.131095630145666,
+  "pe": 61.16149461684611,
   "pe_note": null,
-  "market_cap_cr": 414460.55199999997,
+  "market_cap_cr": 428691.986,
   "revenue_yoy_pct": 10.088117489986658,
   "pat_yoy_pct": 113.63660714285713,
   "net_npa_pct": null,
@@ -2896,8 +2906,43 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_11112026143915_SEearningcalltranscriptsQ2.pdf"
   }
  ],
- "move": null,
+ "move": {
+  "date": "2026-12-08",
+  "change_pct": 3.433724616570988,
+  "typical_pct": 0.8568595977716864,
+  "times": 4.007336354171197,
+  "volume_x": 2.113917795565341,
+  "biggest_in_year": false,
+  "nifty_change_pct": 0.05458852213631182,
+  "filings": [
+   {
+    "date": "2026-12-07",
+    "tag": "Earnings call",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_07122026174900_SEintimation_7_Dec_26.pdf"
+   }
+  ]
+ },
  "signals": [
+  {
+   "key": "move",
+   "state": "up",
+   "facts": {
+    "date": "2026-12-08",
+    "change_pct": 3.433724616570988,
+    "typical_pct": 0.8568595977716864,
+    "times": 4.007336354171197,
+    "volume_x": 2.113917795565341,
+    "biggest_in_year": false,
+    "nifty_change_pct": 0.05458852213631182
+   },
+   "items": [
+    {
+     "date": "2026-12-07",
+     "tag": "Earnings call",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_07122026174900_SEintimation_7_Dec_26.pdf"
+    }
+   ]
+  },
   {
    "key": "track",
    "state": "none",
@@ -2907,9 +2952,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": 22.424147064222577,
-    "nifty_return_1y": -1.0129284419995832,
-    "close": 4668.4,
+    "return_1y": 28.18423148393947,
+    "nifty_return_1y": -0.09707036253083778,
+    "close": 4828.7,
     "low_52w": 3751.0,
     "high_52w": 5186.7
    }
@@ -2918,8 +2963,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 52.464,
-    "usual": 55.24881355932203,
+    "recent": 53.00750000000001,
+    "usual": 55.16866666666667,
     "months": 3
    }
   },
@@ -2956,5 +3001,17 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": []
+ "events": [
+  {
+   "id": "b751c983c5868684",
+   "symbol": "TITAN",
+   "kind": "move",
+   "date": "2026-12-08",
+   "facts": {
+    "change_pct": 3.433724616570988,
+    "times": 4.007336354171197,
+    "biggest_in_year": false
+   }
+  }
+ ]
 }

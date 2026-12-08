@@ -1,20 +1,20 @@
 {
  "symbol": "HDFCBANK",
- "generated_at": "2026-12-08T06:31:52Z",
+ "generated_at": "2026-12-08T17:04:02Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-07",
-  "close": 869.0,
-  "change": 6.899999999999977,
-  "change_pct": 0.800371186637272,
-  "high_52w": 1006.5,
+  "as_of": "2026-12-08",
+  "close": 870.9,
+  "change": 1.8999999999999773,
+  "change_pct": 0.2186421173762998,
+  "high_52w": 1006.4,
   "low_52w": 669.2,
-  "range_position": 0.5923510228283426,
-  "return_1y": -13.38582677165354,
-  "nifty_return_1y": -1.0129284419995832,
-  "delivery_20d": 58.780499999999996,
-  "delivery_avg": 59.27423728813559,
-  "delivery_sessions": 59
+  "range_position": 0.5981613285883748,
+  "return_1y": -13.17914465158011,
+  "nifty_return_1y": -0.09707036253083778,
+  "delivery_20d": 57.645500000000006,
+  "delivery_avg": 58.961,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     869.0,
     16619975,
     52.29
+   ],
+   [
+    "2026-12-08",
+    870.9,
+    32458821,
+    40.48
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-07",
    25921.2
+  ],
+  [
+   "2026-12-08",
+   25935.35
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 82124.52,
   "ttm_margin_pct": 16.220004469143458,
   "ttm_eps": 51.879999999999995,
-  "pe": 16.750192752505782,
+  "pe": 16.786815728604473,
   "pe_note": null,
-  "market_cap_cr": 1339876.34,
+  "market_cap_cr": 1342805.874,
   "revenue_yoy_pct": 9.10762704280501,
   "pat_yoy_pct": 5.554935145000139,
   "net_npa_pct": null,
@@ -3052,19 +3062,19 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -13.38582677165354,
-    "nifty_return_1y": -1.0129284419995832,
-    "close": 869.0,
+    "return_1y": -13.17914465158011,
+    "nifty_return_1y": -0.09707036253083778,
+    "close": 870.9,
     "low_52w": 669.2,
-    "high_52w": 1006.5
+    "high_52w": 1006.4
    }
   },
   {
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 58.780499999999996,
-    "usual": 59.27423728813559,
+    "recent": 57.645500000000006,
+    "usual": 58.961,
     "months": 3
    }
   },

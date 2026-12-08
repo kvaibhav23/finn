@@ -1,20 +1,20 @@
 {
  "symbol": "SUNPHARMA",
- "generated_at": "2026-12-08T06:31:53Z",
+ "generated_at": "2026-12-08T17:04:03Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-07",
-  "close": 1915.0,
-  "change": 42.59999999999991,
-  "change_pct": 2.2751548814355926,
+  "as_of": "2026-12-08",
+  "close": 1920.0,
+  "change": 5.0,
+  "change_pct": 0.26109660574411553,
   "high_52w": 2046.9,
   "low_52w": 1583.7,
-  "range_position": 0.7152417962003452,
-  "return_1y": 6.076552373566724,
-  "nifty_return_1y": -1.0129284419995832,
-  "delivery_20d": 61.553,
-  "delivery_avg": 61.998474576271185,
-  "delivery_sessions": 59
+  "range_position": 0.7260362694300516,
+  "return_1y": 6.8923282485246595,
+  "nifty_return_1y": -0.09707036253083778,
+  "delivery_20d": 61.338,
+  "delivery_avg": 61.876,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     1915.0,
     1774682,
     64.49
+   ],
+   [
+    "2026-12-08",
+    1920.0,
+    1704819,
+    54.65
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-07",
    25921.2
+  ],
+  [
+   "2026-12-08",
+   25935.35
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 10987.13,
   "ttm_margin_pct": 17.827301620680007,
   "ttm_eps": 45.7,
-  "pe": 41.903719912472646,
+  "pe": 42.01312910284464,
   "pe_note": null,
-  "market_cap_cr": 459465.95,
+  "market_cap_cr": 460665.6,
   "revenue_yoy_pct": 11.88260232029843,
   "pat_yoy_pct": -36.15673850781612,
   "net_npa_pct": null,
@@ -2971,31 +2981,8 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_04112026191520_IntimationSE20261104EarningsCallTranscriptQ2FY27_Signed.pdf"
   }
  ],
- "move": {
-  "date": "2026-12-07",
-  "change_pct": 2.2751548814355926,
-  "typical_pct": 0.6625389272414517,
-  "times": 3.4339942724700445,
-  "volume_x": 0.8936531132250491,
-  "biggest_in_year": false,
-  "nifty_change_pct": 0.865017568845361,
-  "filings": []
- },
+ "move": null,
  "signals": [
-  {
-   "key": "move",
-   "state": "up",
-   "facts": {
-    "date": "2026-12-07",
-    "change_pct": 2.2751548814355926,
-    "typical_pct": 0.6625389272414517,
-    "times": 3.4339942724700445,
-    "volume_x": 0.8936531132250491,
-    "biggest_in_year": false,
-    "nifty_change_pct": 0.865017568845361
-   },
-   "items": []
-  },
   {
    "key": "track",
    "state": "none",
@@ -3005,9 +2992,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": 6.076552373566724,
-    "nifty_return_1y": -1.0129284419995832,
-    "close": 1915.0,
+    "return_1y": 6.8923282485246595,
+    "nifty_return_1y": -0.09707036253083778,
+    "close": 1920.0,
     "low_52w": 1583.7,
     "high_52w": 2046.9
    }
@@ -3016,8 +3003,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 61.553,
-    "usual": 61.998474576271185,
+    "recent": 61.338,
+    "usual": 61.876,
     "months": 3
    }
   },

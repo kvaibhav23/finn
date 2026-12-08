@@ -1,20 +1,20 @@
 {
  "symbol": "TCS",
- "generated_at": "2026-12-08T06:31:54Z",
+ "generated_at": "2026-12-08T17:04:04Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-07",
-  "close": 2664.6,
-  "change": 118.59999999999991,
-  "change_pct": 4.658287509819314,
+  "as_of": "2026-12-08",
+  "close": 2667.1,
+  "change": 2.5,
+  "change_pct": 0.09382271260227615,
   "high_52w": 3350.0,
   "low_52w": 1976.8,
-  "range_position": 0.5008738712496358,
-  "return_1y": -17.713544561793594,
-  "nifty_return_1y": -1.0129284419995832,
-  "delivery_20d": 44.2595,
-  "delivery_avg": 47.266271186440676,
-  "delivery_sessions": 59
+  "range_position": 0.5026944363530439,
+  "return_1y": -17.593078943302952,
+  "nifty_return_1y": -0.09707036253083778,
+  "delivery_20d": 43.9995,
+  "delivery_avg": 47.154833333333336,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     2664.6,
     6417949,
     43.42
+   ],
+   [
+    "2026-12-08",
+    2667.1,
+    3949184,
+    40.58
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-07",
    25921.2
+  ],
+  [
+   "2026-12-08",
+   25935.35
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 51858.0,
   "ttm_margin_pct": 18.308337569903408,
   "ttm_eps": 142.64000000000001,
-  "pe": 18.680594503645537,
+  "pe": 18.69812114413909,
   "pe_note": null,
-  "market_cap_cr": 964585.2,
+  "market_cap_cr": 965490.2,
   "revenue_yoy_pct": 11.229653946108598,
   "pat_yoy_pct": 14.86274833072294,
   "net_npa_pct": null,
@@ -2918,43 +2928,8 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_14102026155941_SEInt14102026_signed.pdf"
   }
  ],
- "move": {
-  "date": "2026-12-07",
-  "change_pct": 4.658287509819314,
-  "typical_pct": 1.0705596661003292,
-  "times": 4.35126378970339,
-  "volume_x": 1.4246524014749251,
-  "biggest_in_year": false,
-  "nifty_change_pct": 0.865017568845361,
-  "filings": [
-   {
-    "date": "2026-12-04",
-    "tag": "Press release",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_04122026113251_PR_04Dec26_Signed.pdf"
-   }
-  ]
- },
+ "move": null,
  "signals": [
-  {
-   "key": "move",
-   "state": "up",
-   "facts": {
-    "date": "2026-12-07",
-    "change_pct": 4.658287509819314,
-    "typical_pct": 1.0705596661003292,
-    "times": 4.35126378970339,
-    "volume_x": 1.4246524014749251,
-    "biggest_in_year": false,
-    "nifty_change_pct": 0.865017568845361
-   },
-   "items": [
-    {
-     "date": "2026-12-04",
-     "tag": "Press release",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_04122026113251_PR_04Dec26_Signed.pdf"
-    }
-   ]
-  },
   {
    "key": "track",
    "state": "enough",
@@ -2969,9 +2944,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -17.713544561793594,
-    "nifty_return_1y": -1.0129284419995832,
-    "close": 2664.6,
+    "return_1y": -17.593078943302952,
+    "nifty_return_1y": -0.09707036253083778,
+    "close": 2667.1,
     "low_52w": 1976.8,
     "high_52w": 3350.0
    }
@@ -2980,8 +2955,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 44.2595,
-    "usual": 47.266271186440676,
+    "recent": 43.9995,
+    "usual": 47.154833333333336,
     "months": 3
    }
   },
