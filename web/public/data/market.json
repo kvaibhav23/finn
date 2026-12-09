@@ -1,23 +1,23 @@
 {
- "date": "2026-12-08",
- "close": 25935.35,
- "change_pct": 0.05458852213631182,
+ "date": "2026-12-09",
+ "close": 25963.35,
+ "change_pct": 0.10796075626509083,
  "big": false,
  "movers": [
   {
-   "symbol": "ASIANPAINT",
-   "name": "Asian Paints Limited",
-   "change_pct": 1.8253035644339999
-  },
-  {
    "symbol": "KPITTECH",
    "name": "KPIT Technologies Limited",
-   "change_pct": 1.4327432013141017
+   "change_pct": 5.802968960863697
   },
   {
    "symbol": "DIXON",
    "name": "Dixon Technologies (India) Limited",
-   "change_pct": 1.4023892557690987
+   "change_pct": -5.641738621396164
+  },
+  {
+   "symbol": "TCS",
+   "name": "Tata Consultancy Services Limited",
+   "change_pct": 0.9710921975178977
   }
  ]
 }

@@ -1,20 +1,20 @@
 {
  "symbol": "DIXON",
- "generated_at": "2026-12-09T04:16:56Z",
+ "generated_at": "2026-12-09T17:15:00Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-08",
-  "close": 13666.0,
-  "change": 189.0,
-  "change_pct": 1.4023892557690987,
+  "as_of": "2026-12-09",
+  "close": 12895.0,
+  "change": -771.0,
+  "change_pct": -5.641738621396164,
   "high_52w": 15000.0,
   "low_52w": 9600.0,
-  "range_position": 0.752962962962963,
-  "return_1y": 0.7594190075941976,
-  "nifty_return_1y": -0.09707036253083778,
-  "delivery_20d": 33.8465,
-  "delivery_avg": 36.19372881355932,
-  "delivery_sessions": 59
+  "range_position": 0.6101851851851852,
+  "return_1y": -4.6016127839017535,
+  "nifty_return_1y": 0.47872165451157134,
+  "delivery_20d": 33.957499999999996,
+  "delivery_avg": 36.236,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     13666.0,
     411295,
     26.87
+   ],
+   [
+    "2026-12-09",
+    12895.0,
+    808369,
+    38.73
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-08",
    25935.35
+  ],
+  [
+   "2026-12-09",
+   25963.35
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 1747.23,
   "ttm_margin_pct": 2.98552373922226,
   "ttm_eps": 286.67,
-  "pe": 47.67153870303834,
+  "pe": 44.9820350926152,
   "pe_note": null,
-  "market_cap_cr": 83567.59,
+  "market_cap_cr": 78852.925,
   "revenue_yoy_pct": 46.70872646589979,
   "pat_yoy_pct": -44.90143489338876,
   "net_npa_pct": null,
@@ -3095,8 +3105,31 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_05112026163605_EarningCallTranscriptQ2Intimation.pdf"
   }
  ],
- "move": null,
+ "move": {
+  "date": "2026-12-09",
+  "change_pct": -5.641738621396164,
+  "typical_pct": 1.446033394583368,
+  "times": 3.9015272002218624,
+  "volume_x": 2.3971396673861918,
+  "biggest_in_year": false,
+  "nifty_change_pct": 0.10796075626509083,
+  "filings": []
+ },
  "signals": [
+  {
+   "key": "move",
+   "state": "down",
+   "facts": {
+    "date": "2026-12-09",
+    "change_pct": -5.641738621396164,
+    "typical_pct": 1.446033394583368,
+    "times": 3.9015272002218624,
+    "volume_x": 2.3971396673861918,
+    "biggest_in_year": false,
+    "nifty_change_pct": 0.10796075626509083
+   },
+   "items": []
+  },
   {
    "key": "track",
    "state": "enough",
@@ -3111,9 +3144,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": 0.7594190075941976,
-    "nifty_return_1y": -0.09707036253083778,
-    "close": 13666.0,
+    "return_1y": -4.6016127839017535,
+    "nifty_return_1y": 0.47872165451157134,
+    "close": 12895.0,
     "low_52w": 9600.0,
     "high_52w": 15000.0
    }
@@ -3122,8 +3155,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 33.8465,
-    "usual": 36.19372881355932,
+    "recent": 33.957499999999996,
+    "usual": 36.236,
     "months": 3
    }
   },
@@ -3149,5 +3182,17 @@
   "Dropped": 1,
   "On track": 1
  },
- "events": []
+ "events": [
+  {
+   "id": "7ab3569242fc1895",
+   "symbol": "DIXON",
+   "kind": "move",
+   "date": "2026-12-09",
+   "facts": {
+    "change_pct": -5.641738621396164,
+    "times": 3.9015272002218624,
+    "biggest_in_year": false
+   }
+  }
+ ]
 }

@@ -1,20 +1,20 @@
 {
  "symbol": "POLYCAB",
- "generated_at": "2026-12-09T04:17:41Z",
+ "generated_at": "2026-12-09T17:15:01Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-08",
-  "close": 7648.0,
-  "change": 339.0,
-  "change_pct": 4.63811738951978,
+  "as_of": "2026-12-09",
+  "close": 7539.5,
+  "change": -108.5,
+  "change_pct": -1.4186715481171563,
   "high_52w": 10126.0,
   "low_52w": 6663.0,
-  "range_position": 0.28443546058330926,
-  "return_1y": 8.868327402135234,
-  "nifty_return_1y": -0.09707036253083778,
-  "delivery_20d": 51.374,
-  "delivery_avg": 51.93847457627118,
-  "delivery_sessions": 59
+  "range_position": 0.2531042448743864,
+  "return_1y": 4.802613288851831,
+  "nifty_return_1y": 0.47872165451157134,
+  "delivery_20d": 51.364999999999995,
+  "delivery_avg": 51.88366666666666,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     7648.0,
     577856,
     48.52
+   ],
+   [
+    "2026-12-09",
+    7539.5,
+    273733,
+    48.65
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-08",
    25935.35
+  ],
+  [
+   "2026-12-09",
+   25963.35
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 3202.423,
   "ttm_margin_pct": 9.253087282649794,
   "ttm_eps": 209.91,
-  "pe": 36.43466247439379,
+  "pe": 35.917774284217046,
   "pe_note": null,
-  "market_cap_cr": 115249.2416,
+  "market_cap_cr": 113614.2334,
   "revenue_yoy_pct": 52.82659465624941,
   "pat_yoy_pct": 42.86516229675925,
   "net_npa_pct": null,
@@ -2992,53 +3002,8 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_19102026163912_Intimation_of_Earnings_Call_Transcript.pdf"
   }
  ],
- "move": {
-  "date": "2026-12-08",
-  "change_pct": 4.63811738951978,
-  "typical_pct": 1.1621742899734167,
-  "times": 3.990896571654387,
-  "volume_x": 1.274186020010323,
-  "biggest_in_year": false,
-  "nifty_change_pct": 0.05458852213631182,
-  "filings": [
-   {
-    "date": "2026-12-08",
-    "tag": "Earnings call",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_08122026183429_Intimationtostockexchange.pdf"
-   },
-   {
-    "date": "2026-12-07",
-    "tag": "Earnings call",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_07122026165211_Intimationtostockexchange.pdf"
-   }
-  ]
- },
+ "move": null,
  "signals": [
-  {
-   "key": "move",
-   "state": "up",
-   "facts": {
-    "date": "2026-12-08",
-    "change_pct": 4.63811738951978,
-    "typical_pct": 1.1621742899734167,
-    "times": 3.990896571654387,
-    "volume_x": 1.274186020010323,
-    "biggest_in_year": false,
-    "nifty_change_pct": 0.05458852213631182
-   },
-   "items": [
-    {
-     "date": "2026-12-08",
-     "tag": "Earnings call",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_08122026183429_Intimationtostockexchange.pdf"
-    },
-    {
-     "date": "2026-12-07",
-     "tag": "Earnings call",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_07122026165211_Intimationtostockexchange.pdf"
-    }
-   ]
-  },
   {
    "key": "track",
    "state": "none",
@@ -3048,9 +3013,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": 8.868327402135234,
-    "nifty_return_1y": -0.09707036253083778,
-    "close": 7648.0,
+    "return_1y": 4.802613288851831,
+    "nifty_return_1y": 0.47872165451157134,
+    "close": 7539.5,
     "low_52w": 6663.0,
     "high_52w": 10126.0
    }
@@ -3059,8 +3024,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 51.374,
-    "usual": 51.93847457627118,
+    "recent": 51.364999999999995,
+    "usual": 51.88366666666666,
     "months": 3
    }
   },

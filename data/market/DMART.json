@@ -1,20 +1,20 @@
 {
  "symbol": "DMART",
- "generated_at": "2026-12-09T04:17:00Z",
+ "generated_at": "2026-12-09T17:15:00Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-08",
-  "close": 3493.0,
-  "change": -19.0,
-  "change_pct": -0.5410022779043233,
+  "as_of": "2026-12-09",
+  "close": 3585.0,
+  "change": 92.0,
+  "change_pct": 2.6338391067850075,
   "high_52w": 4644.0,
   "low_52w": 3102.3,
-  "range_position": 0.25342154764221303,
-  "return_1y": -9.685593132692105,
-  "nifty_return_1y": -0.09707036253083778,
-  "delivery_20d": 49.784499999999994,
-  "delivery_avg": 52.7364406779661,
-  "delivery_sessions": 59
+  "range_position": 0.3130959330609067,
+  "return_1y": -8.31202046035806,
+  "nifty_return_1y": 0.47872165451157134,
+  "delivery_20d": 49.3815,
+  "delivery_avg": 52.48466666666666,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     3493.0,
     226732,
     41.54
+   ],
+   [
+    "2026-12-09",
+    3585.0,
+    870322,
+    37.63
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-08",
    25935.35
+  ],
+  [
+   "2026-12-09",
+   25963.35
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 3115.62,
   "ttm_margin_pct": 4.197631794229519,
   "ttm_eps": 47.82,
-  "pe": 73.04475115014638,
+  "pe": 74.96863237139272,
   "pe_note": null,
-  "market_cap_cr": 227830.925,
+  "market_cap_cr": 233831.625,
   "revenue_yoy_pct": 17.79597392707015,
   "pat_yoy_pct": 8.48799007081842,
   "net_npa_pct": null,
@@ -2872,9 +2882,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -9.685593132692105,
-    "nifty_return_1y": -0.09707036253083778,
-    "close": 3493.0,
+    "return_1y": -8.31202046035806,
+    "nifty_return_1y": 0.47872165451157134,
+    "close": 3585.0,
     "low_52w": 3102.3,
     "high_52w": 4644.0
    }
@@ -2883,8 +2893,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 49.784499999999994,
-    "usual": 52.7364406779661,
+    "recent": 49.3815,
+    "usual": 52.48466666666666,
     "months": 3
    }
   },
