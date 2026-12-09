@@ -1,6 +1,6 @@
 {
  "symbol": "RELIANCE",
- "generated_at": "2026-12-08T17:04:03Z",
+ "generated_at": "2026-12-09T04:17:45Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-08",
@@ -13,19 +13,13 @@
   "return_1y": -13.992222942320165,
   "nifty_return_1y": -0.09707036253083778,
   "delivery_20d": 52.141999999999996,
-  "delivery_avg": 54.724666666666664,
-  "delivery_sessions": 60
+  "delivery_avg": 54.58050847457627,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-01",
-    1566.1,
-    8920233,
-    null
-   ],
    [
     "2025-12-02",
     1546.3,
@@ -1170,7 +1164,7 @@
     "2026-09-09",
     1279.0,
     12152819,
-    63.23
+    null
    ],
    [
     "2026-09-10",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-01",
-   26175.75
-  ],
   [
    "2025-12-02",
    26032.2
@@ -3005,16 +2995,6 @@
    "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "subject": "Please note that the Company executives will be participating in the Institutional Investors' Meeting -Jefferies India Forum 2026, scheduled to be held on September 17, 2026 at Gurgaon. It is expected that the meeting with the investors will be on one-on-one basis.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_11092026180518_SE_11092026.pdf"
-  },
-  {
-   "date": "2026-09-10",
-   "filed_at": "2026-09-10T19:40:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Updates",
-   "subject": "This is further to the disclosure dated September 7, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - UBS India Summit 2026 and no unpublished price sensitive information was shared/discussed in the",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_10092026192858_SE_10092026.pdf"
   }
  ],
  "routine": [],
@@ -3063,7 +3043,7 @@
    "state": "usual",
    "facts": {
     "recent": 52.141999999999996,
-    "usual": 54.724666666666664,
+    "usual": 54.58050847457627,
     "months": 3
    }
   },

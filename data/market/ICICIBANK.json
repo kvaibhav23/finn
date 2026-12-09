@@ -1,6 +1,6 @@
 {
  "symbol": "ICICIBANK",
- "generated_at": "2026-12-08T17:04:02Z",
+ "generated_at": "2026-12-09T04:17:13Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-08",
@@ -13,19 +13,13 @@
   "return_1y": 19.926597582038006,
   "nifty_return_1y": -0.09707036253083778,
   "delivery_20d": 60.438,
-  "delivery_avg": 61.783833333333334,
-  "delivery_sessions": 60
+  "delivery_avg": 61.631694915254236,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-01",
-    1390.1,
-    8867593,
-    null
-   ],
    [
     "2025-12-02",
     1373.0,
@@ -1170,7 +1164,7 @@
     "2026-09-09",
     1389.1,
     14229080,
-    70.76
+    null
    ],
    [
     "2026-09-10",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-01",
-   26175.75
-  ],
   [
    "2025-12-02",
    26032.2
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-08",
+   "filed_at": "2026-12-08T11:01:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "ESOP/ESOS/ESPS",
+   "subject": "ICICI Bank Limited has informed the Exchange regarding Allotment of 623341 Shares.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_08122026110117_Lettertoexchange.pdf"
+  },
+  {
    "date": "2026-12-04",
    "filed_at": "2026-12-04T10:41:00+05:30",
    "tag": "Other",
@@ -3105,7 +3105,7 @@
    "state": "usual",
    "facts": {
     "recent": 60.438,
-    "usual": 61.783833333333334,
+    "usual": 61.631694915254236,
     "months": 3
    }
   },

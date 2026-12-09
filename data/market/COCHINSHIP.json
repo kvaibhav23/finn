@@ -1,6 +1,6 @@
 {
  "symbol": "COCHINSHIP",
- "generated_at": "2026-12-08T17:04:01Z",
+ "generated_at": "2026-12-09T04:16:51Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-08",
@@ -13,19 +13,13 @@
   "return_1y": -29.269801980198018,
   "nifty_return_1y": -0.09707036253083778,
   "delivery_20d": 36.7245,
-  "delivery_avg": 37.0105,
-  "delivery_sessions": 60
+  "delivery_avg": 36.96084745762712,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-01",
-    1666.8,
-    311598,
-    null
-   ],
    [
     "2025-12-02",
     1639.9,
@@ -1170,7 +1164,7 @@
     "2026-09-09",
     1556.0,
     1253871,
-    39.94
+    null
    ],
    [
     "2026-09-10",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-01",
-   26175.75
-  ],
   [
    "2025-12-02",
    26032.2
@@ -2825,26 +2815,6 @@
    "category": "Agreements",
    "subject": "Cochin Shipyard Limited has informed the Exchange about Agreements",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/Aswi4739_11092026213638_SE_Intimation_Sgd.pdf"
-  },
-  {
-   "date": "2026-09-10",
-   "filed_at": "2026-09-10T16:56:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Cochin Shipyard Limited has informed the Exchange about Link of Recording",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/Aswi4739_10092026165613_SE_Intimation_sd.pdf"
-  },
-  {
-   "date": "2026-09-10",
-   "filed_at": "2026-09-10T10:36:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Investor Presentation",
-   "subject": "Cochin Shipyard Limited has informed the Exchange about Investor Presentation",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/Aswi4739_10092026103615_SE_Intimation_sd.pdf"
   }
  ],
  "routine": [
@@ -2880,7 +2850,7 @@
    "state": "usual",
    "facts": {
     "recent": 36.7245,
-    "usual": 37.0105,
+    "usual": 36.96084745762712,
     "months": 3
    }
   },

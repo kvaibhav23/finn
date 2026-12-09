@@ -1,6 +1,6 @@
 {
  "symbol": "BHARTIARTL",
- "generated_at": "2026-12-08T17:04:01Z",
+ "generated_at": "2026-12-09T04:16:47Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-08",
@@ -13,19 +13,13 @@
   "return_1y": -2.5117438404755,
   "nifty_return_1y": -0.09707036253083778,
   "delivery_20d": 63.497,
-  "delivery_avg": 66.44216666666667,
-  "delivery_sessions": 60
+  "delivery_avg": 66.3628813559322,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-01",
-    2089.7,
-    5058900,
-    null
-   ],
    [
     "2025-12-02",
     2104.0,
@@ -1170,7 +1164,7 @@
     "2026-09-09",
     1814.7,
     5574027,
-    71.12
+    null
    ],
    [
     "2026-09-10",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-01",
-   26175.75
-  ],
   [
    "2025-12-02",
    26032.2
@@ -2975,26 +2965,6 @@
    "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "subject": "Bharti Airtel Limited has informed the Exchange about Schedule of meet",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_17092026185238_Bharti_Airtel_-_InvestorMeetSTXIntimation_sgd.pdf"
-  },
-  {
-   "date": "2026-09-10",
-   "filed_at": "2026-09-10T19:31:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Bharti Airtel Limited has informed the Exchange about Schedule of meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_10092026192645_Bharti_Airtel_-_STX_Intimation.pdf"
-  },
-  {
-   "date": "2026-09-10",
-   "filed_at": "2026-09-10T16:24:00+05:30",
-   "tag": "Regulatory or legal",
-   "priority": 1,
-   "worth_a_look": true,
-   "category": "Action(s) taken or orders passed",
-   "subject": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_10092026162121_BhartiAirtel_-_Reg30STXDiscl.pdf"
   }
  ],
  "routine": [
@@ -3046,7 +3016,7 @@
    "state": "usual",
    "facts": {
     "recent": 63.497,
-    "usual": 66.44216666666667,
+    "usual": 66.3628813559322,
     "months": 3
    }
   },
@@ -3054,7 +3024,7 @@
    "key": "filings",
    "state": "flagged",
    "facts": {
-    "count": 15,
+    "count": 14,
     "days": 90,
     "tags": [
      "Regulatory or legal"

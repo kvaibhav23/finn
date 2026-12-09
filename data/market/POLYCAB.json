@@ -1,6 +1,6 @@
 {
  "symbol": "POLYCAB",
- "generated_at": "2026-12-08T17:04:03Z",
+ "generated_at": "2026-12-09T04:17:41Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-08",
@@ -13,19 +13,13 @@
   "return_1y": 8.868327402135234,
   "nifty_return_1y": -0.09707036253083778,
   "delivery_20d": 51.374,
-  "delivery_avg": 51.837333333333326,
-  "delivery_sessions": 60
+  "delivery_avg": 51.93847457627118,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-01",
-    7401.0,
-    199441,
-    null
-   ],
    [
     "2025-12-02",
     7347.0,
@@ -1170,7 +1164,7 @@
     "2026-09-09",
     8354.0,
     198567,
-    45.87
+    null
    ],
    [
     "2026-09-10",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-01",
-   26175.75
-  ],
   [
    "2025-12-02",
    26032.2
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-08",
+   "filed_at": "2026-12-08T18:34:00+05:30",
+   "tag": "Earnings call",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "Polycab India Limited has informed the Exchange about Analyst(s)/Investor(s) meet.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_08122026183429_Intimationtostockexchange.pdf"
+  },
+  {
    "date": "2026-12-07",
    "filed_at": "2026-12-07T16:52:00+05:30",
    "tag": "Earnings call",
@@ -2995,12 +2995,17 @@
  "move": {
   "date": "2026-12-08",
   "change_pct": 4.63811738951978,
-  "typical_pct": 1.1543820075631928,
-  "times": 4.017835828289174,
+  "typical_pct": 1.1621742899734167,
+  "times": 3.990896571654387,
   "volume_x": 1.274186020010323,
   "biggest_in_year": false,
   "nifty_change_pct": 0.05458852213631182,
   "filings": [
+   {
+    "date": "2026-12-08",
+    "tag": "Earnings call",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_08122026183429_Intimationtostockexchange.pdf"
+   },
    {
     "date": "2026-12-07",
     "tag": "Earnings call",
@@ -3015,13 +3020,18 @@
    "facts": {
     "date": "2026-12-08",
     "change_pct": 4.63811738951978,
-    "typical_pct": 1.1543820075631928,
-    "times": 4.017835828289174,
+    "typical_pct": 1.1621742899734167,
+    "times": 3.990896571654387,
     "volume_x": 1.274186020010323,
     "biggest_in_year": false,
     "nifty_change_pct": 0.05458852213631182
    },
    "items": [
+    {
+     "date": "2026-12-08",
+     "tag": "Earnings call",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_08122026183429_Intimationtostockexchange.pdf"
+    },
     {
      "date": "2026-12-07",
      "tag": "Earnings call",
@@ -3050,7 +3060,7 @@
    "state": "usual",
    "facts": {
     "recent": 51.374,
-    "usual": 51.837333333333326,
+    "usual": 51.93847457627118,
     "months": 3
    }
   },
@@ -3096,17 +3106,5 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": [
-  {
-   "id": "7796608df9fb9394",
-   "symbol": "POLYCAB",
-   "kind": "move",
-   "date": "2026-12-08",
-   "facts": {
-    "change_pct": 4.63811738951978,
-    "times": 4.017835828289174,
-    "biggest_in_year": false
-   }
-  }
- ]
+ "events": []
 }

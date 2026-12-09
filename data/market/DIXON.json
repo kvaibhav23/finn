@@ -1,6 +1,6 @@
 {
  "symbol": "DIXON",
- "generated_at": "2026-12-08T17:04:01Z",
+ "generated_at": "2026-12-09T04:16:56Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-08",
@@ -13,19 +13,13 @@
   "return_1y": 0.7594190075941976,
   "nifty_return_1y": -0.09707036253083778,
   "delivery_20d": 33.8465,
-  "delivery_avg": 36.3985,
-  "delivery_sessions": 60
+  "delivery_avg": 36.19372881355932,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-01",
-    14566.0,
-    233233,
-    null
-   ],
    [
     "2025-12-02",
     14494.0,
@@ -1170,7 +1164,7 @@
     "2026-09-09",
     13845.0,
     368566,
-    48.48
+    null
    ],
    [
     "2026-09-10",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-01",
-   26175.75
-  ],
   [
    "2025-12-02",
    26032.2
@@ -3080,7 +3070,9 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_11092026182115_InvestorMeetOutcome11092026.pdf"
   }
  ],
- "routine": [],
+ "routine": [
+  "2026-12-08T15:01:00+05:30"
+ ],
  "calls": [
   {
    "quarter": "Q3FY26",
@@ -3131,7 +3123,7 @@
    "state": "usual",
    "facts": {
     "recent": 33.8465,
-    "usual": 36.3985,
+    "usual": 36.19372881355932,
     "months": 3
    }
   },

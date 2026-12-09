@@ -1,6 +1,6 @@
 {
  "symbol": "LT",
- "generated_at": "2026-12-08T17:04:02Z",
+ "generated_at": "2026-12-09T04:17:31Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-08",
@@ -13,19 +13,13 @@
   "return_1y": 4.085870843445849,
   "nifty_return_1y": -0.09707036253083778,
   "delivery_20d": 54.71849999999999,
-  "delivery_avg": 56.866499999999995,
-  "delivery_sessions": 60
+  "delivery_avg": 56.637966101694914,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-01",
-    4073.2,
-    1251770,
-    null
-   ],
    [
     "2025-12-02",
     4030.5,
@@ -1170,7 +1164,7 @@
     "2026-09-09",
     3922.6,
     2954721,
-    70.35
+    null
    ],
    [
     "2026-09-10",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-01",
-   26175.75
-  ],
   [
    "2025-12-02",
    26032.2
@@ -2638,6 +2628,16 @@
  "filings": [
   {
    "date": "2026-12-08",
+   "filed_at": "2026-12-08T13:29:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "Larsen & Toubro Limited has informed the Exchange about Execution of Joint Venture Agreement between L&T Energy Green Tech Limited and Panipat Green Hydrogen Private Limited, its subsidiary, with Torrent Power Limited",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/AB_08122026132917_SE_JV_Torrent_08122026.pdf"
+  },
+  {
+   "date": "2026-12-08",
    "filed_at": "2026-12-08T09:41:00+05:30",
    "tag": "Order or contract",
    "priority": 2,
@@ -2963,7 +2963,7 @@
    "state": "usual",
    "facts": {
     "recent": 54.71849999999999,
-    "usual": 56.866499999999995,
+    "usual": 56.637966101694914,
     "months": 3
    }
   },

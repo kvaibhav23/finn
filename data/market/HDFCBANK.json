@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "generated_at": "2026-12-08T17:04:02Z",
+ "generated_at": "2026-12-09T04:17:09Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-08",
@@ -13,19 +13,13 @@
   "return_1y": -13.17914465158011,
   "nifty_return_1y": -0.09707036253083778,
   "delivery_20d": 57.645500000000006,
-  "delivery_avg": 58.961,
-  "delivery_sessions": 60
+  "delivery_avg": 58.82830508474576,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-01",
-    1002.1,
-    16746566,
-    null
-   ],
    [
     "2025-12-02",
     989.8,
@@ -1170,7 +1164,7 @@
     "2026-09-09",
     687.1,
     39173990,
-    66.79
+    null
    ],
    [
     "2026-09-10",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-01",
-   26175.75
-  ],
   [
    "2025-12-02",
    26032.2
@@ -3014,16 +3004,6 @@
    "category": "General Updates",
    "subject": "HDFC Bank Limited has informed the Exchange about General Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_11092026233004_SE_Intimation-_Sept_112026.pdf"
-  },
-  {
-   "date": "2026-09-10",
-   "filed_at": "2026-09-10T18:09:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "HDFC Bank Limited has informed the Exchange about Schedule of meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_10092026180813_SE_Intimation-_September_10_2026.pdf"
   }
  ],
  "routine": [
@@ -3074,7 +3054,7 @@
    "state": "usual",
    "facts": {
     "recent": 57.645500000000006,
-    "usual": 58.961,
+    "usual": 58.82830508474576,
     "months": 3
    }
   },
