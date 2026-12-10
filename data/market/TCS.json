@@ -1,6 +1,6 @@
 {
  "symbol": "TCS",
- "generated_at": "2026-12-09T17:15:01Z",
+ "generated_at": "2026-12-10T08:32:30Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-09",
@@ -13,19 +13,13 @@
   "return_1y": -16.0614655736683,
   "nifty_return_1y": 0.47872165451157134,
   "delivery_20d": 43.72,
-  "delivery_avg": 46.88733333333333,
-  "delivery_sessions": 60
+  "delivery_avg": 46.835084745762714,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-02",
-    3135.7,
-    2512003,
-    null
-   ],
    [
     "2025-12-03",
     3180.0,
@@ -1170,7 +1164,7 @@
     "2026-09-10",
     2204.1,
     2490912,
-    49.97
+    null
    ],
    [
     "2026-09-11",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-02",
-   26032.2
-  ],
   [
    "2025-12-03",
    25986.0
@@ -2647,6 +2637,26 @@
  },
  "filings": [
   {
+   "date": "2026-12-10",
+   "filed_at": "2026-12-10T12:00:00+05:30",
+   "tag": "Press release",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Updates",
+   "subject": "Tata Consultancy Services Limited has informed the Exchange regarding 'Press release - TCS selected by Agfa to support the AI-led transformation of its global IT operations'.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_10122026115122_PR_10Dec26_Signed.pdf"
+  },
+  {
+   "date": "2026-12-09",
+   "filed_at": "2026-12-09T11:30:00+05:30",
+   "tag": "Press release",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Updates",
+   "subject": "Tata Consultancy Services Limited has informed the Exchange regarding 'Press release - TCS to reimagine Bureau of Indian Standards Manakonline as an AI-powered digital platform'.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_09122026112958_PR_09Dec26_Signed.pdf"
+  },
+  {
    "date": "2026-12-08",
    "filed_at": "2026-12-08T11:29:00+05:30",
    "tag": "Press release",
@@ -2966,7 +2976,7 @@
    "state": "usual",
    "facts": {
     "recent": 43.72,
-    "usual": 46.88733333333333,
+    "usual": 46.835084745762714,
     "months": 3
    }
   },

@@ -1,6 +1,6 @@
 {
  "symbol": "RELIANCE",
- "generated_at": "2026-12-09T17:15:01Z",
+ "generated_at": "2026-12-10T08:32:16Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-09",
@@ -13,19 +13,13 @@
   "return_1y": -13.371256701974632,
   "nifty_return_1y": 0.47872165451157134,
   "delivery_20d": 52.077999999999996,
-  "delivery_avg": 54.51583333333333,
-  "delivery_sessions": 60
+  "delivery_avg": 54.519152542372886,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-02",
-    1546.3,
-    11389150,
-    null
-   ],
    [
     "2025-12-03",
     1538.8,
@@ -1170,7 +1164,7 @@
     "2026-09-10",
     1274.0,
     9296079,
-    54.32
+    null
    ],
    [
     "2026-09-11",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-02",
-   26032.2
-  ],
   [
    "2025-12-03",
    25986.0
@@ -2995,16 +2985,6 @@
    "category": "Allotment of Securities",
    "subject": "We wish to inform that the Company has today allotted 12,00,000 Unsecured, Redeemable, Non-Convertible Debentures (\"NCDs\") of the face value of Rs. 1,00,000 each (\"PPD Series Q\"), issued on private placement basis.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_16092026154842_SE_16092026.pdf"
-  },
-  {
-   "date": "2026-09-11",
-   "filed_at": "2026-09-11T18:18:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Please note that the Company executives will be participating in the Institutional Investors' Meeting -Jefferies India Forum 2026, scheduled to be held on September 17, 2026 at Gurgaon. It is expected that the meeting with the investors will be on one-on-one basis.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_11092026180518_SE_11092026.pdf"
   }
  ],
  "routine": [],
@@ -3053,7 +3033,7 @@
    "state": "usual",
    "facts": {
     "recent": 52.077999999999996,
-    "usual": 54.51583333333333,
+    "usual": 54.519152542372886,
     "months": 3
    }
   },

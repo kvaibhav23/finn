@@ -1,6 +1,6 @@
 {
  "symbol": "KPITTECH",
- "generated_at": "2026-12-09T17:15:00Z",
+ "generated_at": "2026-12-10T08:31:58Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-09",
@@ -13,19 +13,13 @@
   "return_1y": -51.24782356355194,
   "nifty_return_1y": 0.47872165451157134,
   "delivery_20d": 31.6375,
-  "delivery_avg": 32.5465,
-  "delivery_sessions": 60
+  "delivery_avg": 32.50559322033898,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-02",
-    1253.5,
-    486300,
-    null
-   ],
    [
     "2025-12-03",
     1258.7,
@@ -1170,7 +1164,7 @@
     "2026-09-10",
     550.95,
     1114138,
-    34.96
+    null
    ],
    [
     "2026-09-11",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-02",
-   26032.2
-  ],
   [
    "2025-12-03",
    25986.0
@@ -2749,22 +2739,22 @@
   {
    "date": "2026-10-28",
    "filed_at": "2026-10-28T13:28:00+05:30",
-   "tag": "Expansion",
-   "priority": 1,
-   "worth_a_look": false,
-   "category": "Acquisition",
-   "subject": "KPIT Technologies Limited has informed the Exchange that the Board of Directors of the Company approved the proposal of incorporation of a wholly owned subsidiary of the Company in Vietnam.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_28102026132356_1_Outcome.pdf"
-  },
-  {
-   "date": "2026-10-28",
-   "filed_at": "2026-10-28T13:28:00+05:30",
    "tag": "Appointment",
    "priority": 1,
    "worth_a_look": false,
    "category": "Appointment",
    "subject": "KPIT Technologies Limited has informed the Exchange regarding Appointment of Independent Director, Mr. Anant Talaulicar - Chairman of the Board, on the Board of KPIT Technologies Inc., material subsidiary of the Company w.e.f. October 28, 2026.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_28102026132119_1_Outcome.pdf"
+  },
+  {
+   "date": "2026-10-28",
+   "filed_at": "2026-10-28T13:28:00+05:30",
+   "tag": "Expansion",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "Acquisition",
+   "subject": "KPIT Technologies Limited has informed the Exchange that the Board of Directors of the Company approved the proposal of incorporation of a wholly owned subsidiary of the Company in Vietnam.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_28102026132356_1_Outcome.pdf"
   },
   {
    "date": "2026-10-28",
@@ -2845,26 +2835,6 @@
    "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "subject": "KPIT Technologies Limited has informed the Exchange about Outcome",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_21092026214925_KPIT_Anand_Rathi_outcome_signed.pdf"
-  },
-  {
-   "date": "2026-09-11",
-   "filed_at": "2026-09-11T16:21:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "KPIT Technologies Limited has informed the Exchange about Schedule of meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_11092026162026_KPIT_Investor_Conference_Anand_Rathi_and_JP_Morgan_2026_signed.pdf"
-  },
-  {
-   "date": "2026-09-11",
-   "filed_at": "2026-09-11T16:21:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "KPIT Technologies Limited has informed the Exchange about Schedule of Investors/Analyst Conference to be held on Monday, September 21, 2026.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_11092026161950_KPIT_Investor_Conference_Anand_Rathi_and_JP_Morgan_2026_signed.pdf"
   }
  ],
  "routine": [
@@ -2895,8 +2865,8 @@
  "move": {
   "date": "2026-12-09",
   "change_pct": 5.802968960863697,
-  "typical_pct": 1.251564455569465,
-  "times": 4.636572199730082,
+  "typical_pct": 1.2519864667057345,
+  "times": 4.6350093353106665,
   "volume_x": 4.927906119216891,
   "biggest_in_year": false,
   "nifty_change_pct": 0.10796075626509083,
@@ -2909,8 +2879,8 @@
    "facts": {
     "date": "2026-12-09",
     "change_pct": 5.802968960863697,
-    "typical_pct": 1.251564455569465,
-    "times": 4.636572199730082,
+    "typical_pct": 1.2519864667057345,
+    "times": 4.6350093353106665,
     "volume_x": 4.927906119216891,
     "biggest_in_year": false,
     "nifty_change_pct": 0.10796075626509083
@@ -2943,7 +2913,7 @@
    "state": "usual",
    "facts": {
     "recent": 31.6375,
-    "usual": 32.5465,
+    "usual": 32.50559322033898,
     "months": 3
    }
   },
@@ -2977,17 +2947,5 @@
   "Kept": 2,
   "On track": 1
  },
- "events": [
-  {
-   "id": "2b664142af56079b",
-   "symbol": "KPITTECH",
-   "kind": "move",
-   "date": "2026-12-09",
-   "facts": {
-    "change_pct": 5.802968960863697,
-    "times": 4.636572199730082,
-    "biggest_in_year": false
-   }
-  }
- ]
+ "events": []
 }

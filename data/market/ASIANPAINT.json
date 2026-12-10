@@ -1,6 +1,6 @@
 {
  "symbol": "ASIANPAINT",
- "generated_at": "2026-12-09T17:14:59Z",
+ "generated_at": "2026-12-10T08:31:08Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-09",
@@ -13,19 +13,13 @@
   "return_1y": -7.8755364806866845,
   "nifty_return_1y": 0.47872165451157134,
   "delivery_20d": 51.814,
-  "delivery_avg": 54.591499999999996,
-  "delivery_sessions": 60
+  "delivery_avg": 54.325423728813554,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-02",
-    2954.4,
-    2102147,
-    null
-   ],
    [
     "2025-12-03",
     2953.5,
@@ -1170,7 +1164,7 @@
     "2026-09-10",
     2498.1,
     549332,
-    70.29
+    null
    ],
    [
     "2026-09-11",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-02",
-   26032.2
-  ],
   [
    "2025-12-03",
    25986.0
@@ -2885,16 +2875,6 @@
    "category": "Commencement of commercial production/operations",
    "subject": "Find enclosed intimation under Regulation 30 of the SEBI (LODR)Regulations, 2015 with respect to the commencement of commercial production at the Company's VAE manufacturing facility at Dahej, Gujarat.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_17092026215233_Reg_30_commencement_of_VAE_facility_for_filing-signed.pdf"
-  },
-  {
-   "date": "2026-09-11",
-   "filed_at": "2026-09-11T20:28:00+05:30",
-   "tag": "Credit rating",
-   "priority": 1,
-   "worth_a_look": true,
-   "category": "Credit Rating",
-   "subject": "Asian Paints Limited has informed the Exchange about Credit Rating",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_11092026202841_SE_Intimation_-_credit_ratings_-_Crisil_11092026_signed.pdf"
   }
  ],
  "routine": [
@@ -2950,27 +2930,19 @@
    "state": "usual",
    "facts": {
     "recent": 51.814,
-    "usual": 54.591499999999996,
+    "usual": 54.325423728813554,
     "months": 3
    }
   },
   {
    "key": "filings",
-   "state": "flagged",
+   "state": "clear",
    "facts": {
-    "count": 1,
+    "count": 0,
     "days": 90,
-    "tags": [
-     "Credit rating"
-    ]
+    "tags": []
    },
-   "items": [
-    {
-     "date": "2026-09-11",
-     "tag": "Credit rating",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_11092026202841_SE_Intimation_-_credit_ratings_-_Crisil_11092026_signed.pdf"
-    }
-   ]
+   "items": []
   }
  ],
  "rerun": null,

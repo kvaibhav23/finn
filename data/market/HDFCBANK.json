@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "generated_at": "2026-12-09T17:15:00Z",
+ "generated_at": "2026-12-10T08:31:40Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-09",
@@ -13,19 +13,13 @@
   "return_1y": -13.097984154046738,
   "nifty_return_1y": 0.47872165451157134,
   "delivery_20d": 57.27,
-  "delivery_avg": 58.76766666666666,
-  "delivery_sessions": 60
+  "delivery_avg": 58.69610169491526,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-02",
-    989.8,
-    27316662,
-    null
-   ],
    [
     "2025-12-03",
     1000.5,
@@ -1170,7 +1164,7 @@
     "2026-09-10",
     693.8,
     27108053,
-    62.99
+    null
    ],
    [
     "2026-09-11",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-02",
-   26032.2
-  ],
   [
    "2025-12-03",
    25986.0
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-09",
+   "filed_at": "2026-12-09T16:08:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Shareholders meeting",
+   "subject": "HDFC Bank Limited has informed the Exchange regarding Notice of Postal Ballot",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_09122026160728_SE_Intimation-_Postal_Ballot_Notice-_Dec_2026.pdf"
+  },
+  {
    "date": "2026-12-07",
    "filed_at": "2026-12-07T23:22:00+05:30",
    "tag": "Appointment",
@@ -3004,19 +3004,10 @@
    "category": "Disclosure of material issue",
    "subject": "HDFC Bank Limited has informed regarding Disclosure of material information",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK1_12092026162117_SE_intimation_Reg30_12062026.pdf"
-  },
-  {
-   "date": "2026-09-11",
-   "filed_at": "2026-09-11T23:30:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "HDFC Bank Limited has informed the Exchange about General Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_11092026233004_SE_Intimation-_Sept_112026.pdf"
   }
  ],
  "routine": [
+  "2026-12-10T12:10:00+05:30",
   "2026-11-27T16:12:00+05:30"
  ],
  "calls": [
@@ -3064,7 +3055,7 @@
    "state": "usual",
    "facts": {
     "recent": 57.27,
-    "usual": 58.76766666666666,
+    "usual": 58.69610169491526,
     "months": 3
    }
   },

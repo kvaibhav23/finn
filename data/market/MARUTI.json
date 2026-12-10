@@ -1,6 +1,6 @@
 {
  "symbol": "MARUTI",
- "generated_at": "2026-12-09T17:15:01Z",
+ "generated_at": "2026-12-10T08:32:08Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-09",
@@ -13,19 +13,13 @@
   "return_1y": -15.73033707865169,
   "nifty_return_1y": 0.47872165451157134,
   "delivery_20d": 50.338,
-  "delivery_avg": 52.235,
-  "delivery_sessions": 60
+  "delivery_avg": 52.37525423728813,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-02",
-    16239.0,
-    383165,
-    null
-   ],
    [
     "2025-12-03",
     16082.0,
@@ -1170,7 +1164,7 @@
     "2026-09-10",
     12590.0,
     338613,
-    43.96
+    null
    ],
    [
     "2026-09-11",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-02",
-   26032.2
-  ],
   [
    "2025-12-03",
    25986.0
@@ -3013,7 +3003,7 @@
    "state": "usual",
    "facts": {
     "recent": 50.338,
-    "usual": 52.235,
+    "usual": 52.37525423728813,
     "months": 3
    }
   },

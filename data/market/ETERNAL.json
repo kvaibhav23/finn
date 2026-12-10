@@ -1,6 +1,6 @@
 {
  "symbol": "ETERNAL",
- "generated_at": "2026-12-09T17:15:00Z",
+ "generated_at": "2026-12-10T08:31:35Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-09",
@@ -13,19 +13,13 @@
   "return_1y": 37.93280767912239,
   "nifty_return_1y": 0.47872165451157134,
   "delivery_20d": 54.238,
-  "delivery_avg": 55.975500000000004,
-  "delivery_sessions": 60
+  "delivery_avg": 55.91135593220339,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-02",
-    300.55,
-    23517461,
-    null
-   ],
    [
     "2025-12-03",
     297.75,
@@ -1170,7 +1164,7 @@
     "2026-09-10",
     322.1,
     15557911,
-    59.76
+    null
    ],
    [
     "2026-09-11",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-02",
-   26032.2
-  ],
   [
    "2025-12-03",
    25986.0
@@ -2765,16 +2755,6 @@
    "category": "General Updates",
    "subject": "Eternal Limited has filed with exchange ESG rating assigned by Niche Ninety Nine Capability and Certifications (OPC) Private Limited",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_18092026150135_ESGRatingdisclosureFinalsigned18092026.pdf"
-  },
-  {
-   "date": "2026-09-11",
-   "filed_at": "2026-09-11T19:25:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Eternal Limited has informed the exchange about schedule of participation in investor conference.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_11092026191907_SignedInvestorConference.pdf"
   }
  ],
  "routine": [],
@@ -2803,8 +2783,8 @@
  "move": {
   "date": "2026-12-09",
   "change_pct": 6.049024775962053,
-  "typical_pct": 1.3536142897013548,
-  "times": 4.468795004592215,
+  "typical_pct": 1.3576328693445272,
+  "times": 4.455567416309356,
   "volume_x": 3.1431632402474707,
   "biggest_in_year": true,
   "nifty_change_pct": 0.10796075626509083,
@@ -2817,8 +2797,8 @@
    "facts": {
     "date": "2026-12-09",
     "change_pct": 6.049024775962053,
-    "typical_pct": 1.3536142897013548,
-    "times": 4.468795004592215,
+    "typical_pct": 1.3576328693445272,
+    "times": 4.455567416309356,
     "volume_x": 3.1431632402474707,
     "biggest_in_year": true,
     "nifty_change_pct": 0.10796075626509083
@@ -2846,7 +2826,7 @@
    "state": "usual",
    "facts": {
     "recent": 54.238,
-    "usual": 55.975500000000004,
+    "usual": 55.91135593220339,
     "months": 3
    }
   },
@@ -2864,17 +2844,5 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": [
-  {
-   "id": "5e33ffc8aa0f4740",
-   "symbol": "ETERNAL",
-   "kind": "move",
-   "date": "2026-12-09",
-   "facts": {
-    "change_pct": 6.049024775962053,
-    "times": 4.468795004592215,
-    "biggest_in_year": true
-   }
-  }
- ]
+ "events": []
 }

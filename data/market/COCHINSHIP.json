@@ -1,6 +1,6 @@
 {
  "symbol": "COCHINSHIP",
- "generated_at": "2026-12-09T17:15:00Z",
+ "generated_at": "2026-12-10T08:31:22Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-09",
@@ -13,19 +13,13 @@
   "return_1y": -28.98819457321219,
   "nifty_return_1y": 0.47872165451157134,
   "delivery_20d": 36.233,
-  "delivery_avg": 36.72533333333333,
-  "delivery_sessions": 60
+  "delivery_avg": 36.852881355932205,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-02",
-    1639.9,
-    446369,
-    null
-   ],
    [
     "2025-12-03",
     1622.4,
@@ -1170,7 +1164,7 @@
     "2026-09-10",
     1520.4,
     1052635,
-    29.2
+    null
    ],
    [
     "2026-09-11",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-02",
-   26032.2
-  ],
   [
    "2025-12-03",
    25986.0
@@ -2815,16 +2805,6 @@
    "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "subject": "Cochin Shipyard Limited has informed the Exchange about Transcript",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/Aswi4739_18092026110658_SE_Intimation_sd.pdf"
-  },
-  {
-   "date": "2026-09-11",
-   "filed_at": "2026-09-11T21:37:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Agreements",
-   "subject": "Cochin Shipyard Limited has informed the Exchange about Agreements",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/Aswi4739_11092026213638_SE_Intimation_Sgd.pdf"
   }
  ],
  "routine": [
@@ -2860,7 +2840,7 @@
    "state": "usual",
    "facts": {
     "recent": 36.233,
-    "usual": 36.72533333333333,
+    "usual": 36.852881355932205,
     "months": 3
    }
   },

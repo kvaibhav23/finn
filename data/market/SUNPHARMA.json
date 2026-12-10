@@ -1,6 +1,6 @@
 {
  "symbol": "SUNPHARMA",
- "generated_at": "2026-12-09T17:15:01Z",
+ "generated_at": "2026-12-10T08:32:21Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-09",
@@ -13,19 +13,13 @@
   "return_1y": 9.070945945945951,
   "nifty_return_1y": 0.47872165451157134,
   "delivery_20d": 61.422000000000004,
-  "delivery_avg": 61.811,
-  "delivery_sessions": 60
+  "delivery_avg": 61.7357627118644,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-02",
-    1799.5,
-    2948688,
-    null
-   ],
    [
     "2025-12-03",
     1806.7,
@@ -1170,7 +1164,7 @@
     "2026-09-10",
     1861.0,
     1178648,
-    66.25
+    null
    ],
    [
     "2026-09-11",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-02",
-   26032.2
-  ],
   [
    "2025-12-03",
    25986.0
@@ -2943,16 +2933,6 @@
    "category": "Investor Presentation",
    "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange about Investor Presentation",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_22092026192814_IntimationSE20260922_Investor_Presenatation_Sept2026_Signed.pdf"
-  },
-  {
-   "date": "2026-09-11",
-   "filed_at": "2026-09-11T19:57:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "Intimation under Regulation 30 of SEBI LODR",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_11092026195640_SEIntimationGxMDLSept2026.pdf"
   }
  ],
  "routine": [
@@ -3004,7 +2984,7 @@
    "state": "usual",
    "facts": {
     "recent": 61.422000000000004,
-    "usual": 61.811,
+    "usual": 61.7357627118644,
     "months": 3
    }
   },

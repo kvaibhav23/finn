@@ -1,6 +1,6 @@
 {
  "symbol": "ICICIBANK",
- "generated_at": "2026-12-09T17:15:00Z",
+ "generated_at": "2026-12-10T08:31:44Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-09",
@@ -13,19 +13,13 @@
   "return_1y": 21.095113438045377,
   "nifty_return_1y": 0.47872165451157134,
   "delivery_20d": 59.983000000000004,
-  "delivery_avg": 61.52816666666667,
-  "delivery_sessions": 60
+  "delivery_avg": 61.36542372881356,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-02",
-    1373.0,
-    12126396,
-    null
-   ],
    [
     "2025-12-03",
     1391.5,
@@ -1170,7 +1164,7 @@
     "2026-09-10",
     1384.5,
     10580641,
-    71.13
+    null
    ],
    [
     "2026-09-11",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-02",
-   26032.2
-  ],
   [
    "2025-12-03",
    25986.0
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-09",
+   "filed_at": "2026-12-09T15:11:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "ICICI Bank Limited has informed the Exchange about Disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_09122026150706_BSENSE09122026.pdf"
+  },
+  {
    "date": "2026-12-08",
    "filed_at": "2026-12-08T11:01:00+05:30",
    "tag": "Other",
@@ -3055,16 +3055,6 @@
    "category": "General Updates",
    "subject": "ICICI Bank Limited has informed the Exchange about Disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulation, 2015",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_15092026160330_BSENSE.pdf"
-  },
-  {
-   "date": "2026-09-11",
-   "filed_at": "2026-09-11T10:18:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "ESOP/ESOS/ESPS",
-   "subject": "ICICI Bank Limited has informed the Exchange regarding Allotment of 336265 Shares.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_11092026101659_Lettertoexchange.pdf"
   }
  ],
  "routine": [
@@ -3115,7 +3105,7 @@
    "state": "usual",
    "facts": {
     "recent": 59.983000000000004,
-    "usual": 61.52816666666667,
+    "usual": 61.36542372881356,
     "months": 3
    }
   },

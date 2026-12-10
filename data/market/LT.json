@@ -1,6 +1,6 @@
 {
  "symbol": "LT",
- "generated_at": "2026-12-09T17:15:00Z",
+ "generated_at": "2026-12-10T08:32:02Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-09",
@@ -13,19 +13,13 @@
   "return_1y": 3.5021888680425217,
   "nifty_return_1y": 0.47872165451157134,
   "delivery_20d": 54.8535,
-  "delivery_avg": 56.6905,
-  "delivery_sessions": 60
+  "delivery_avg": 56.80881355932203,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-02",
-    4030.5,
-    1490917,
-    null
-   ],
    [
     "2025-12-03",
     3988.0,
@@ -1170,7 +1164,7 @@
     "2026-09-10",
     3955.0,
     1376951,
-    49.71
+    null
    ],
    [
     "2026-09-11",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-02",
-   26032.2
-  ],
   [
    "2025-12-03",
    25986.0
@@ -2637,6 +2627,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-09",
+   "filed_at": "2026-12-09T18:45:00+05:30",
+   "tag": "Expansion",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "Scheme of Arrangement",
+   "subject": "Larsen & Toubro Limited has informed the Exchange about Updates with regard to Scheme of Amalgamation amongst the Company and L&T Power Development Limited, a wholly owned subsidiary of the Company",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/AB_09122026184434_LT_SE_Intimation_PDLMerger1stMotionOrder_091226.pdf"
+  },
+  {
    "date": "2026-12-08",
    "filed_at": "2026-12-08T13:29:00+05:30",
    "tag": "Other",
@@ -2973,7 +2973,7 @@
    "state": "usual",
    "facts": {
     "recent": 54.8535,
-    "usual": 56.6905,
+    "usual": 56.80881355932203,
     "months": 3
    }
   },
