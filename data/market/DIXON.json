@@ -1,31 +1,25 @@
 {
  "symbol": "DIXON",
- "generated_at": "2026-12-10T08:31:27Z",
+ "generated_at": "2026-12-10T18:49:12Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-09",
-  "close": 12895.0,
-  "change": -771.0,
-  "change_pct": -5.641738621396164,
+  "as_of": "2026-12-10",
+  "close": 12550.0,
+  "change": -345.0,
+  "change_pct": -2.6754556029468746,
   "high_52w": 15000.0,
   "low_52w": 9600.0,
-  "range_position": 0.6101851851851852,
-  "return_1y": -4.6016127839017535,
-  "nifty_return_1y": 0.47872165451157134,
-  "delivery_20d": 33.957499999999996,
-  "delivery_avg": 36.27338983050848,
+  "range_position": 0.5462962962962963,
+  "return_1y": 1.6112055703991546,
+  "nifty_return_1y": -0.1496622408572068,
+  "delivery_20d": 33.399,
+  "delivery_avg": 36.03067796610169,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-03",
-    14018.0,
-    348161,
-    null
-   ],
    [
     "2025-12-04",
     13707.0,
@@ -1170,7 +1164,7 @@
     "2026-09-11",
     13425.0,
     549928,
-    45.45
+    null
    ],
    [
     "2026-09-15",
@@ -1519,14 +1513,16 @@
     12895.0,
     808369,
     38.73
+   ],
+   [
+    "2026-12-10",
+    12550.0,
+    446860,
+    31.13
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-03",
-   25986.0
-  ],
   [
    "2025-12-04",
    26033.75
@@ -2522,6 +2518,10 @@
   [
    "2026-12-09",
    25963.35
+  ],
+  [
+   "2026-12-10",
+   25719.45
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 1747.23,
   "ttm_margin_pct": 2.98552373922226,
   "ttm_eps": 286.67,
-  "pe": 44.9820350926152,
+  "pe": 43.7785607144103,
   "pe_note": null,
-  "market_cap_cr": 78852.925,
+  "market_cap_cr": 76743.25,
   "revenue_yoy_pct": 46.70872646589979,
   "pat_yoy_pct": -44.90143489338876,
   "net_npa_pct": null,
@@ -3095,43 +3095,8 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_05112026163605_EarningCallTranscriptQ2Intimation.pdf"
   }
  ],
- "move": {
-  "date": "2026-12-09",
-  "change_pct": -5.641738621396164,
-  "typical_pct": 1.4459999545215152,
-  "times": 3.9016174265807835,
-  "volume_x": 2.3971396673861918,
-  "biggest_in_year": false,
-  "nifty_change_pct": 0.10796075626509083,
-  "filings": [
-   {
-    "date": "2026-12-09",
-    "tag": "Earnings call",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_09122026113454_InvestorMeetOutcome09122026.pdf"
-   }
-  ]
- },
+ "move": null,
  "signals": [
-  {
-   "key": "move",
-   "state": "down",
-   "facts": {
-    "date": "2026-12-09",
-    "change_pct": -5.641738621396164,
-    "typical_pct": 1.4459999545215152,
-    "times": 3.9016174265807835,
-    "volume_x": 2.3971396673861918,
-    "biggest_in_year": false,
-    "nifty_change_pct": 0.10796075626509083
-   },
-   "items": [
-    {
-     "date": "2026-12-09",
-     "tag": "Earnings call",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_09122026113454_InvestorMeetOutcome09122026.pdf"
-    }
-   ]
-  },
   {
    "key": "track",
    "state": "enough",
@@ -3146,9 +3111,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -4.6016127839017535,
-    "nifty_return_1y": 0.47872165451157134,
-    "close": 12895.0,
+    "return_1y": 1.6112055703991546,
+    "nifty_return_1y": -0.1496622408572068,
+    "close": 12550.0,
     "low_52w": 9600.0,
     "high_52w": 15000.0
    }
@@ -3157,8 +3122,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 33.957499999999996,
-    "usual": 36.27338983050848,
+    "recent": 33.399,
+    "usual": 36.03067796610169,
     "months": 3
    }
   },

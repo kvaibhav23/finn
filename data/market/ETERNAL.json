@@ -1,31 +1,25 @@
 {
  "symbol": "ETERNAL",
- "generated_at": "2026-12-10T08:31:35Z",
+ "generated_at": "2026-12-10T18:49:21Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-09",
-  "close": 402.35,
-  "change": 22.950000000000045,
-  "change_pct": 6.049024775962053,
-  "high_52w": 405.65,
+  "as_of": "2026-12-10",
+  "close": 406.65,
+  "change": 4.2999999999999545,
+  "change_pct": 1.0687212625823284,
+  "high_52w": 410.0,
   "low_52w": 212.6,
-  "range_position": 0.9829059829059832,
-  "return_1y": 37.93280767912239,
-  "nifty_return_1y": 0.47872165451157134,
-  "delivery_20d": 54.238,
-  "delivery_avg": 55.91135593220339,
+  "range_position": 0.9830293819655521,
+  "return_1y": 43.56575463371579,
+  "nifty_return_1y": -0.1496622408572068,
+  "delivery_20d": 53.955,
+  "delivery_avg": 55.74186440677966,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-03",
-    297.75,
-    18546982,
-    null
-   ],
    [
     "2025-12-04",
     295.75,
@@ -1170,7 +1164,7 @@
     "2026-09-11",
     323.5,
     22712054,
-    57.46
+    null
    ],
    [
     "2026-09-15",
@@ -1519,14 +1513,16 @@
     402.35,
     75918770,
     40.48
+   ],
+   [
+    "2026-12-10",
+    406.65,
+    33642003,
+    47.46
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-03",
-   25986.0
-  ],
   [
    "2025-12-04",
    26033.75
@@ -2522,6 +2518,10 @@
   [
    "2026-12-09",
    25963.35
+  ],
+  [
+   "2026-12-10",
+   25719.45
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 493.0,
   "ttm_margin_pct": 0.632408025039766,
   "ttm_eps": 0.53,
-  "pe": 759.1509433962265,
+  "pe": 767.2641509433961,
   "pe_note": null,
-  "market_cap_cr": 370564.35,
+  "market_cap_cr": 374524.65,
   "revenue_yoy_pct": 77.6158940397351,
   "pat_yoy_pct": 92.3076923076923,
   "net_npa_pct": null,
@@ -2636,6 +2636,16 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-10",
+   "filed_at": "2026-12-10T19:31:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "Eternal Limited has filed with exchange ESG rating assigned by CFC Finlease Private Limited.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_10122026193001_ESGRatingdisclosureCFCSigned.pdf"
+  },
   {
    "date": "2026-12-04",
    "filed_at": "2026-12-04T12:07:00+05:30",
@@ -2780,31 +2790,8 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_27102026165119_Transcript_of_the_earnings_conference_call_September_2026signed.pdf"
   }
  ],
- "move": {
-  "date": "2026-12-09",
-  "change_pct": 6.049024775962053,
-  "typical_pct": 1.3576328693445272,
-  "times": 4.455567416309356,
-  "volume_x": 3.1431632402474707,
-  "biggest_in_year": true,
-  "nifty_change_pct": 0.10796075626509083,
-  "filings": []
- },
+ "move": null,
  "signals": [
-  {
-   "key": "move",
-   "state": "up",
-   "facts": {
-    "date": "2026-12-09",
-    "change_pct": 6.049024775962053,
-    "typical_pct": 1.3576328693445272,
-    "times": 4.455567416309356,
-    "volume_x": 3.1431632402474707,
-    "biggest_in_year": true,
-    "nifty_change_pct": 0.10796075626509083
-   },
-   "items": []
-  },
   {
    "key": "track",
    "state": "none",
@@ -2814,19 +2801,19 @@
    "key": "price",
    "state": "high",
    "facts": {
-    "return_1y": 37.93280767912239,
-    "nifty_return_1y": 0.47872165451157134,
-    "close": 402.35,
+    "return_1y": 43.56575463371579,
+    "nifty_return_1y": -0.1496622408572068,
+    "close": 406.65,
     "low_52w": 212.6,
-    "high_52w": 405.65
+    "high_52w": 410.0
    }
   },
   {
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 54.238,
-    "usual": 55.91135593220339,
+    "recent": 53.955,
+    "usual": 55.74186440677966,
     "months": 3
    }
   },

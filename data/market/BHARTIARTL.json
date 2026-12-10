@@ -1,31 +1,25 @@
 {
  "symbol": "BHARTIARTL",
- "generated_at": "2026-12-10T08:31:18Z",
+ "generated_at": "2026-12-10T18:49:03Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-09",
-  "close": 2030.9,
-  "change": -2.8999999999998636,
-  "change_pct": -0.14259022519420572,
+  "as_of": "2026-12-10",
+  "close": 2000.0,
+  "change": -30.90000000000009,
+  "change_pct": -1.5214929341671235,
   "high_52w": 2172.9,
   "low_52w": 1726.3,
-  "range_position": 0.6820420958351994,
-  "return_1y": -2.813801024070428,
-  "nifty_return_1y": 0.47872165451157134,
-  "delivery_20d": 64.142,
-  "delivery_avg": 66.38220338983051,
+  "range_position": 0.6128526645768024,
+  "return_1y": -3.241412675374944,
+  "nifty_return_1y": -0.1496622408572068,
+  "delivery_20d": 63.7995,
+  "delivery_avg": 66.22610169491526,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-03",
-    2086.0,
-    4357641,
-    null
-   ],
    [
     "2025-12-04",
     2103.8,
@@ -1170,7 +1164,7 @@
     "2026-09-11",
     1831.1,
     4181325,
-    71.18
+    null
    ],
    [
     "2026-09-15",
@@ -1519,14 +1513,16 @@
     2030.9,
     7562417,
     66.47
+   ],
+   [
+    "2026-12-10",
+    2000.0,
+    8144854,
+    61.97
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-03",
-   25986.0
-  ],
   [
    "2025-12-04",
    26033.75
@@ -2522,6 +2518,10 @@
   [
    "2026-12-09",
    25963.35
+  ],
+  [
+   "2026-12-10",
+   25719.45
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 38472.2,
   "ttm_margin_pct": 16.816139773600476,
   "ttm_eps": 50.78,
-  "pe": 39.99409216226861,
+  "pe": 39.38558487593541,
   "pe_note": null,
-  "market_cap_cr": 1267444.072,
+  "market_cap_cr": 1248160.0,
   "revenue_yoy_pct": 16.745676512213926,
   "pat_yoy_pct": 23.808202709575998,
   "net_npa_pct": null,
@@ -3014,9 +3014,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -2.813801024070428,
-    "nifty_return_1y": 0.47872165451157134,
-    "close": 2030.9,
+    "return_1y": -3.241412675374944,
+    "nifty_return_1y": -0.1496622408572068,
+    "close": 2000.0,
     "low_52w": 1726.3,
     "high_52w": 2172.9
    }
@@ -3025,8 +3025,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 64.142,
-    "usual": 66.38220338983051,
+    "recent": 63.7995,
+    "usual": 66.22610169491526,
     "months": 3
    }
   },
@@ -3072,16 +3072,5 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": [
-  {
-   "id": "b5fa81f51a763f76",
-   "symbol": "BHARTIARTL",
-   "kind": "flag",
-   "date": "2026-12-09",
-   "facts": {
-    "tag": "Regulatory or legal",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_09122026160631_BhartiAirtelReg30disclosure.pdf"
-   }
-  }
- ]
+ "events": []
 }

@@ -1,31 +1,25 @@
 {
  "symbol": "ASIANPAINT",
- "generated_at": "2026-12-10T08:31:08Z",
+ "generated_at": "2026-12-10T18:48:53Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-09",
-  "close": 2575.8,
-  "change": -23.799999999999727,
-  "change_pct": -0.9155254654562128,
+  "as_of": "2026-12-10",
+  "close": 2572.7,
+  "change": -3.100000000000364,
+  "change_pct": -0.12035095892539704,
   "high_52w": 2914.5,
   "low_52w": 2115.0,
-  "range_position": 0.5763602251407132,
-  "return_1y": -7.8755364806866845,
-  "nifty_return_1y": 0.47872165451157134,
-  "delivery_20d": 51.814,
-  "delivery_avg": 54.325423728813554,
+  "range_position": 0.5724828017510942,
+  "return_1y": -8.265287930112331,
+  "nifty_return_1y": -0.1496622408572068,
+  "delivery_20d": 51.23049999999999,
+  "delivery_avg": 54.1935593220339,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-03",
-    2953.5,
-    1252456,
-    null
-   ],
    [
     "2025-12-04",
     2957.2,
@@ -1170,7 +1164,7 @@
     "2026-09-11",
     2472.5,
     653006,
-    54.05
+    null
    ],
    [
     "2026-09-15",
@@ -1519,14 +1513,16 @@
     2575.8,
     597881,
     61.45
+   ],
+   [
+    "2026-12-10",
+    2572.7,
+    299941,
+    46.27
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-03",
-   25986.0
-  ],
   [
    "2025-12-04",
    26033.75
@@ -2522,6 +2518,10 @@
   [
    "2026-12-09",
    25963.35
+  ],
+  [
+   "2026-12-10",
+   25719.45
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 4904.21,
   "ttm_margin_pct": 12.694627301546872,
   "ttm_eps": 50.46000000000001,
-  "pe": 51.04637336504161,
+  "pe": 50.984938565200146,
   "pe_note": null,
-  "market_cap_cr": 247070.736,
+  "market_cap_cr": 246773.384,
   "revenue_yoy_pct": 16.94050241054379,
   "pat_yoy_pct": 6.591830922286723,
   "net_npa_pct": null,
@@ -2636,6 +2636,16 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-10",
+   "filed_at": "2026-12-10T14:03:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "Find enclosed the communication pertaining to the ESG rating received by the Company from CFC Finlease Private Limited.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_10122026140244_ESG_Rating_CFC_Finlease_Signed.pdf"
+  },
   {
    "date": "2026-12-05",
    "filed_at": "2026-12-05T19:15:00+05:30",
@@ -2918,9 +2928,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -7.8755364806866845,
-    "nifty_return_1y": 0.47872165451157134,
-    "close": 2575.8,
+    "return_1y": -8.265287930112331,
+    "nifty_return_1y": -0.1496622408572068,
+    "close": 2572.7,
     "low_52w": 2115.0,
     "high_52w": 2914.5
    }
@@ -2929,8 +2939,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 51.814,
-    "usual": 54.325423728813554,
+    "recent": 51.23049999999999,
+    "usual": 54.1935593220339,
     "months": 3
    }
   },

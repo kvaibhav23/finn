@@ -1,31 +1,25 @@
 {
  "symbol": "RELIANCE",
- "generated_at": "2026-12-10T08:32:16Z",
+ "generated_at": "2026-12-10T18:50:02Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-09",
-  "close": 1324.9,
-  "change": -2.199999999999818,
-  "change_pct": -0.1657749981161749,
+  "as_of": "2026-12-10",
+  "close": 1278.8,
+  "change": -46.100000000000136,
+  "change_pct": -3.479507887387734,
   "high_52w": 1611.8,
   "low_52w": 1152.2,
-  "range_position": 0.37576153176675386,
-  "return_1y": -13.371256701974632,
-  "nifty_return_1y": 0.47872165451157134,
-  "delivery_20d": 52.077999999999996,
-  "delivery_avg": 54.519152542372886,
+  "range_position": 0.2754569190600521,
+  "return_1y": -16.793545448630365,
+  "nifty_return_1y": -0.1496622408572068,
+  "delivery_20d": 51.9125,
+  "delivery_avg": 54.42220338983051,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-03",
-    1538.8,
-    6090883,
-    null
-   ],
    [
     "2025-12-04",
     1535.6,
@@ -1170,7 +1164,7 @@
     "2026-09-11",
     1257.5,
     8777736,
-    54.5
+    null
    ],
    [
     "2026-09-15",
@@ -1519,14 +1513,16 @@
     1324.9,
     22520783,
     50.7
+   ],
+   [
+    "2026-12-10",
+    1278.8,
+    20770090,
+    48.78
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-03",
-   25986.0
-  ],
   [
    "2025-12-04",
    26033.75
@@ -2522,6 +2518,10 @@
   [
    "2026-12-09",
    25963.35
+  ],
+  [
+   "2026-12-10",
+   25719.45
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 95625.0,
   "ttm_margin_pct": 7.8844650684186055,
   "ttm_eps": 60.67999999999999,
-  "pe": 21.834212261041532,
+  "pe": 21.07448912326961,
   "pe_note": null,
-  "market_cap_cr": 1792987.17,
+  "market_cap_cr": 1730600.04,
   "revenue_yoy_pct": 28.568393730349406,
   "pat_yoy_pct": 33.758826724606195,
   "net_npa_pct": null,
@@ -3010,8 +3010,31 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_01112026230907_SE_01112026.pdf"
   }
  ],
- "move": null,
+ "move": {
+  "date": "2026-12-10",
+  "change_pct": -3.479507887387734,
+  "typical_pct": 0.8227222733401984,
+  "times": 4.229261805762423,
+  "volume_x": 1.1300770504631463,
+  "biggest_in_year": false,
+  "nifty_change_pct": -0.9394011173442518,
+  "filings": []
+ },
  "signals": [
+  {
+   "key": "move",
+   "state": "down",
+   "facts": {
+    "date": "2026-12-10",
+    "change_pct": -3.479507887387734,
+    "typical_pct": 0.8227222733401984,
+    "times": 4.229261805762423,
+    "volume_x": 1.1300770504631463,
+    "biggest_in_year": false,
+    "nifty_change_pct": -0.9394011173442518
+   },
+   "items": []
+  },
   {
    "key": "track",
    "state": "none",
@@ -3021,9 +3044,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -13.371256701974632,
-    "nifty_return_1y": 0.47872165451157134,
-    "close": 1324.9,
+    "return_1y": -16.793545448630365,
+    "nifty_return_1y": -0.1496622408572068,
+    "close": 1278.8,
     "low_52w": 1152.2,
     "high_52w": 1611.8
    }
@@ -3032,8 +3055,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 52.077999999999996,
-    "usual": 54.519152542372886,
+    "recent": 51.9125,
+    "usual": 54.42220338983051,
     "months": 3
    }
   },
@@ -3080,5 +3103,17 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": []
+ "events": [
+  {
+   "id": "f5b8e69b44c31c4e",
+   "symbol": "RELIANCE",
+   "kind": "move",
+   "date": "2026-12-10",
+   "facts": {
+    "change_pct": -3.479507887387734,
+    "times": 4.229261805762423,
+    "biggest_in_year": false
+   }
+  }
+ ]
 }

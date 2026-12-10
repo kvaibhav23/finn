@@ -1,31 +1,25 @@
 {
  "symbol": "HDFCBANK",
- "generated_at": "2026-12-10T08:31:40Z",
+ "generated_at": "2026-12-10T18:49:25Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-09",
-  "close": 866.5,
-  "change": -4.399999999999977,
-  "change_pct": -0.5052244804225503,
+  "as_of": "2026-12-10",
+  "close": 854.0,
+  "change": -12.5,
+  "change_pct": -1.4425851125216438,
   "high_52w": 1006.4,
   "low_52w": 669.2,
-  "range_position": 0.5851126927639383,
-  "return_1y": -13.097984154046738,
-  "nifty_return_1y": 0.47872165451157134,
-  "delivery_20d": 57.27,
-  "delivery_avg": 58.69610169491526,
+  "range_position": 0.5480427046263345,
+  "return_1y": -13.719943422913715,
+  "nifty_return_1y": -0.1496622408572068,
+  "delivery_20d": 56.7255,
+  "delivery_avg": 58.819830508474574,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-03",
-    1000.5,
-    15448777,
-    null
-   ],
    [
     "2025-12-04",
     997.2,
@@ -1170,7 +1164,7 @@
     "2026-09-11",
     708.25,
     31411934,
-    47.31
+    null
    ],
    [
     "2026-09-15",
@@ -1519,14 +1513,16 @@
     866.5,
     23014064,
     55.19
+   ],
+   [
+    "2026-12-10",
+    854.0,
+    23576197,
+    54.61
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-03",
-   25986.0
-  ],
   [
    "2025-12-04",
    26033.75
@@ -2522,6 +2518,10 @@
   [
    "2026-12-09",
    25963.35
+  ],
+  [
+   "2026-12-10",
+   25719.45
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 82124.52,
   "ttm_margin_pct": 16.220004469143458,
   "ttm_eps": 51.879999999999995,
-  "pe": 16.70200462606014,
+  "pe": 16.46106399383192,
   "pe_note": null,
-  "market_cap_cr": 1336021.69,
+  "market_cap_cr": 1316748.44,
   "revenue_yoy_pct": 9.10762704280501,
   "pat_yoy_pct": 5.554935145000139,
   "net_npa_pct": null,
@@ -2994,16 +2994,6 @@
    "category": "ESOP/ESOS/ESPS",
    "subject": "HDFC Bank Limited has informed the Exchange regarding Allotment of 2521106 Shares.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_16092026150152_SELetterESOP16092026.pdf"
-  },
-  {
-   "date": "2026-09-12",
-   "filed_at": "2026-09-12T16:24:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Disclosure of material issue",
-   "subject": "HDFC Bank Limited has informed regarding Disclosure of material information",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK1_12092026162117_SE_intimation_Reg30_12062026.pdf"
   }
  ],
  "routine": [
@@ -3043,9 +3033,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -13.097984154046738,
-    "nifty_return_1y": 0.47872165451157134,
-    "close": 866.5,
+    "return_1y": -13.719943422913715,
+    "nifty_return_1y": -0.1496622408572068,
+    "close": 854.0,
     "low_52w": 669.2,
     "high_52w": 1006.4
    }
@@ -3054,8 +3044,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 57.27,
-    "usual": 58.69610169491526,
+    "recent": 56.7255,
+    "usual": 58.819830508474574,
     "months": 3
    }
   },
