@@ -1,6 +1,6 @@
 {
  "symbol": "RELIANCE",
- "generated_at": "2026-12-10T18:50:02Z",
+ "generated_at": "2026-12-11T09:50:50Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-10",
@@ -3103,17 +3103,5 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": [
-  {
-   "id": "f5b8e69b44c31c4e",
-   "symbol": "RELIANCE",
-   "kind": "move",
-   "date": "2026-12-10",
-   "facts": {
-    "change_pct": -3.479507887387734,
-    "times": 4.229261805762423,
-    "biggest_in_year": false
-   }
-  }
- ]
+ "events": []
 }
