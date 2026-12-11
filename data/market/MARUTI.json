@@ -1,31 +1,25 @@
 {
  "symbol": "MARUTI",
- "generated_at": "2026-12-11T09:50:50Z",
+ "generated_at": "2026-12-11T20:01:29Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-10",
-  "close": 13659.0,
-  "change": 159.0,
-  "change_pct": 1.1777777777777887,
+  "as_of": "2026-12-11",
+  "close": 13750.0,
+  "change": 91.0,
+  "change_pct": 0.6662273958562226,
   "high_52w": 17370.0,
   "low_52w": 10985.0,
-  "range_position": 0.4187940485512921,
-  "return_1y": -14.732505150134212,
-  "nifty_return_1y": -0.1496622408572068,
-  "delivery_20d": 49.292500000000004,
-  "delivery_avg": 52.12457627118644,
-  "delivery_sessions": 59
+  "range_position": 0.4330462020360219,
+  "return_1y": -15.374199901526342,
+  "nifty_return_1y": 0.08977336569035987,
+  "delivery_20d": 48.178,
+  "delivery_avg": 51.91383333333333,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-04",
-    15994.0,
-    248812,
-    null
-   ],
    [
     "2025-12-05",
     16282.0,
@@ -1519,14 +1513,16 @@
     13659.0,
     383175,
     46.65
+   ],
+   [
+    "2026-12-11",
+    13750.0,
+    340329,
+    39.48
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-04",
-   26033.75
-  ],
   [
    "2025-12-05",
    26186.45
@@ -2522,6 +2518,10 @@
   [
    "2026-12-10",
    25719.45
+  ],
+  [
+   "2026-12-11",
+   25921.8
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 13451.1,
   "ttm_margin_pct": 6.460914185422199,
   "ttm_eps": 427.83,
-  "pe": 31.9262323820209,
+  "pe": 32.138933688614635,
   "pe_note": null,
-  "market_cap_cr": 429438.96,
+  "market_cap_cr": 432300.0,
   "revenue_yoy_pct": 26.004269770122,
   "pat_yoy_pct": -26.363093460734543,
   "net_npa_pct": null,
@@ -2636,6 +2636,26 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-11",
+   "filed_at": "2026-12-11T16:34:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "Maruti Suzuki India Limited has informed the Exchange about ESG rating by SES ESG Research Private Limited",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_11122026162747_STxIntimation_SESESGRating_11Dec2026.pdf"
+  },
+  {
+   "date": "2026-12-11",
+   "filed_at": "2026-12-11T15:17:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "Maruti Suzuki India Limited has informed the Exchange about Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_11122026150628_StxIntimation_CCI_11Dec2026.pdf"
+  },
   {
    "date": "2026-12-01",
    "filed_at": "2026-12-01T12:43:00+05:30",
@@ -2947,7 +2967,9 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_17092026183322_STxIntimation_InvestorMeet_22Sep2026.pdf"
   }
  ],
- "routine": [],
+ "routine": [
+  "2026-12-11T15:00:00+05:30"
+ ],
  "calls": [
   {
    "quarter": "Q3FY26",
@@ -2981,9 +3003,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -14.732505150134212,
-    "nifty_return_1y": -0.1496622408572068,
-    "close": 13659.0,
+    "return_1y": -15.374199901526342,
+    "nifty_return_1y": 0.08977336569035987,
+    "close": 13750.0,
     "low_52w": 10985.0,
     "high_52w": 17370.0
    }
@@ -2992,8 +3014,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 49.292500000000004,
-    "usual": 52.12457627118644,
+    "recent": 48.178,
+    "usual": 51.91383333333333,
     "months": 3
    }
   },

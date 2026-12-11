@@ -1,31 +1,25 @@
 {
  "symbol": "ICICIBANK",
- "generated_at": "2026-12-11T09:50:49Z",
+ "generated_at": "2026-12-11T20:01:06Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-10",
-  "close": 1660.0,
-  "change": -5.2999999999999545,
-  "change_pct": -0.31826097399867415,
+  "as_of": "2026-12-11",
+  "close": 1674.0,
+  "change": 14.0,
+  "change_pct": 0.8433734939758963,
   "high_52w": 1685.1,
   "low_52w": 1187.6,
-  "range_position": 0.9495477386934675,
-  "return_1y": 21.736579642123786,
-  "nifty_return_1y": -0.1496622408572068,
-  "delivery_20d": 58.7265,
-  "delivery_avg": 61.056101694915256,
-  "delivery_sessions": 59
+  "range_position": 0.9776884422110554,
+  "return_1y": 23.088235294117652,
+  "nifty_return_1y": 0.08977336569035987,
+  "delivery_20d": 58.854499999999994,
+  "delivery_avg": 61.04416666666667,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-04",
-    1386.7,
-    7373909,
-    null
-   ],
    [
     "2025-12-05",
     1392.5,
@@ -1519,14 +1513,16 @@
     1660.0,
     11109659,
     45.01
+   ],
+   [
+    "2026-12-11",
+    1674.0,
+    7872422,
+    60.34
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-04",
-   26033.75
-  ],
   [
    "2025-12-05",
    26186.45
@@ -2522,6 +2518,10 @@
   [
    "2026-12-10",
    25719.45
+  ],
+  [
+   "2026-12-11",
+   25921.8
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 62544.81,
   "ttm_margin_pct": 18.99636849197382,
   "ttm_eps": 81.42999999999999,
-  "pe": 20.385607270047895,
+  "pe": 20.557534078349505,
   "pe_note": null,
-  "market_cap_cr": 1191846.8,
+  "market_cap_cr": 1201898.52,
   "revenue_yoy_pct": 15.778237738551383,
   "pat_yoy_pct": 21.432269016020868,
   "net_npa_pct": 0.0032,
@@ -2636,6 +2636,16 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-11",
+   "filed_at": "2026-12-11T10:54:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "ESOP/ESOS/ESPS",
+   "subject": "ICICI Bank Limited has informed the Exchange regarding Allotment of 265199 Shares.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_11122026105354_Lettertoexchange.pdf"
+  },
   {
    "date": "2026-12-10",
    "filed_at": "2026-12-10T18:56:00+05:30",
@@ -3103,9 +3113,9 @@
    "key": "price",
    "state": "high",
    "facts": {
-    "return_1y": 21.736579642123786,
-    "nifty_return_1y": -0.1496622408572068,
-    "close": 1660.0,
+    "return_1y": 23.088235294117652,
+    "nifty_return_1y": 0.08977336569035987,
+    "close": 1674.0,
     "low_52w": 1187.6,
     "high_52w": 1685.1
    }
@@ -3114,8 +3124,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 58.7265,
-    "usual": 61.056101694915256,
+    "recent": 58.854499999999994,
+    "usual": 61.04416666666667,
     "months": 3
    }
   },

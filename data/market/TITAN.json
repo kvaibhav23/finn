@@ -1,31 +1,25 @@
 {
  "symbol": "TITAN",
- "generated_at": "2026-12-11T09:50:51Z",
+ "generated_at": "2026-12-11T20:01:55Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-10",
-  "close": 4813.7,
-  "change": 47.899999999999636,
-  "change_pct": 1.0050778463217114,
+  "as_of": "2026-12-11",
+  "close": 4811.8,
+  "change": -1.8999999999996362,
+  "change_pct": -0.039470677441466595,
   "high_52w": 5186.7,
-  "low_52w": 3777.0,
-  "range_position": 0.7354046960346172,
-  "return_1y": 25.1709701744806,
-  "nifty_return_1y": -0.1496622408572068,
-  "delivery_20d": 51.8325,
-  "delivery_avg": 54.78372881355932,
-  "delivery_sessions": 59
+  "low_52w": 3825.0,
+  "range_position": 0.7246823823162226,
+  "return_1y": 25.150853100291304,
+  "nifty_return_1y": 0.08977336569035987,
+  "delivery_20d": 51.8965,
+  "delivery_avg": 54.791333333333334,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-04",
-    3800.4,
-    776693,
-    null
-   ],
    [
     "2025-12-05",
     3813.3,
@@ -1519,14 +1513,16 @@
     4813.7,
     1042747,
     45.18
+   ],
+   [
+    "2026-12-11",
+    4811.8,
+    1239462,
+    55.24
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-04",
-   26033.75
-  ],
   [
    "2025-12-05",
    26186.45
@@ -2522,6 +2518,10 @@
   [
    "2026-12-10",
    25719.45
+  ],
+  [
+   "2026-12-11",
+   25921.8
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 7032.73,
   "ttm_margin_pct": 7.457351600110279,
   "ttm_eps": 78.94999999999999,
-  "pe": 60.97150094996834,
+  "pe": 60.94743508549716,
   "pe_note": null,
-  "market_cap_cr": 427360.286,
+  "market_cap_cr": 427191.604,
   "revenue_yoy_pct": 10.088117489986658,
   "pat_yoy_pct": 113.63660714285713,
   "net_npa_pct": null,
@@ -2636,6 +2636,16 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-11",
+   "filed_at": "2026-12-11T18:19:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "Titan Company Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015 - Issue of Listed, Unsecured, Rated, Redeemable Non-Convertible Debentures (NCDs) on private placement basis",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_11122026181852_SE_intimation__NCD_11Dec2026.pdf"
+  },
   {
    "date": "2026-12-07",
    "filed_at": "2026-12-07T17:49:00+05:30",
@@ -2861,8 +2871,7 @@
   "2026-12-11T00:00:00+05:30",
   "2026-12-07T17:51:00+05:30",
   "2026-12-03T16:59:00+05:30",
-  "2026-11-26T17:21:00+05:30",
-  "2026-11-12T18:45:00+05:30"
+  "2026-11-26T17:21:00+05:30"
  ],
  "calls": [
   {
@@ -2897,10 +2906,10 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": 25.1709701744806,
-    "nifty_return_1y": -0.1496622408572068,
-    "close": 4813.7,
-    "low_52w": 3777.0,
+    "return_1y": 25.150853100291304,
+    "nifty_return_1y": 0.08977336569035987,
+    "close": 4811.8,
+    "low_52w": 3825.0,
     "high_52w": 5186.7
    }
   },
@@ -2908,8 +2917,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 51.8325,
-    "usual": 54.78372881355932,
+    "recent": 51.8965,
+    "usual": 54.791333333333334,
     "months": 3
    }
   },

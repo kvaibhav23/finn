@@ -1,31 +1,25 @@
 {
  "symbol": "RELIANCE",
- "generated_at": "2026-12-11T09:50:50Z",
+ "generated_at": "2026-12-11T20:01:38Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-10",
-  "close": 1278.8,
-  "change": -46.100000000000136,
-  "change_pct": -3.479507887387734,
+  "as_of": "2026-12-11",
+  "close": 1284.7,
+  "change": 5.900000000000091,
+  "change_pct": 0.4613700344072713,
   "high_52w": 1611.8,
   "low_52w": 1152.2,
-  "range_position": 0.2754569190600521,
-  "return_1y": -16.793545448630365,
-  "nifty_return_1y": -0.1496622408572068,
-  "delivery_20d": 51.9125,
-  "delivery_avg": 54.42220338983051,
-  "delivery_sessions": 59
+  "range_position": 0.2882941688424718,
+  "return_1y": -16.84789644012945,
+  "nifty_return_1y": 0.08977336569035987,
+  "delivery_20d": 51.688,
+  "delivery_avg": 54.3285,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-04",
-    1535.6,
-    11867930,
-    null
-   ],
    [
     "2025-12-05",
     1540.6,
@@ -1519,14 +1513,16 @@
     1278.8,
     20770090,
     48.78
+   ],
+   [
+    "2026-12-11",
+    1284.7,
+    13572546,
+    48.8
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-04",
-   26033.75
-  ],
   [
    "2025-12-05",
    26186.45
@@ -2522,6 +2518,10 @@
   [
    "2026-12-10",
    25719.45
+  ],
+  [
+   "2026-12-11",
+   25921.8
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 95625.0,
   "ttm_margin_pct": 7.8844650684186055,
   "ttm_eps": 60.67999999999999,
-  "pe": 21.07448912326961,
+  "pe": 21.171720500988798,
   "pe_note": null,
-  "market_cap_cr": 1730600.04,
+  "market_cap_cr": 1738584.51,
   "revenue_yoy_pct": 28.568393730349406,
   "pat_yoy_pct": 33.758826724606195,
   "net_npa_pct": null,
@@ -2636,6 +2636,26 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-11",
+   "filed_at": "2026-12-11T12:09:00+05:30",
+   "tag": "Regulatory or legal",
+   "priority": 1,
+   "worth_a_look": true,
+   "category": "Press Release",
+   "subject": "Reliance Industries Limited has informed the Exchange regarding a press release dated December 11, 2026, titled Gas Migration Dispute Settlement Agreement with RIL restores Govt. with principal and interest at current exchange rate .",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_11122026120916_SE_11122026MR_signed.pdf"
+  },
+  {
+   "date": "2026-12-11",
+   "filed_at": "2026-12-11T11:57:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "Update to disclosure dated March 4, 2025 on the KG D6 Gas Migration Claims against RelianceIndustries Limited (RIL) by Government of India (GoI)",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_11122026115709_SE_11122026Reg30_signed.pdf"
+  },
   {
    "date": "2026-12-01",
    "filed_at": "2026-12-01T16:23:00+05:30",
@@ -3010,31 +3030,8 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_01112026230907_SE_01112026.pdf"
   }
  ],
- "move": {
-  "date": "2026-12-10",
-  "change_pct": -3.479507887387734,
-  "typical_pct": 0.8227222733401984,
-  "times": 4.229261805762423,
-  "volume_x": 1.1300770504631463,
-  "biggest_in_year": false,
-  "nifty_change_pct": -0.9394011173442518,
-  "filings": []
- },
+ "move": null,
  "signals": [
-  {
-   "key": "move",
-   "state": "down",
-   "facts": {
-    "date": "2026-12-10",
-    "change_pct": -3.479507887387734,
-    "typical_pct": 0.8227222733401984,
-    "times": 4.229261805762423,
-    "volume_x": 1.1300770504631463,
-    "biggest_in_year": false,
-    "nifty_change_pct": -0.9394011173442518
-   },
-   "items": []
-  },
   {
    "key": "track",
    "state": "none",
@@ -3044,9 +3041,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -16.793545448630365,
-    "nifty_return_1y": -0.1496622408572068,
-    "close": 1278.8,
+    "return_1y": -16.84789644012945,
+    "nifty_return_1y": 0.08977336569035987,
+    "close": 1284.7,
     "low_52w": 1152.2,
     "high_52w": 1611.8
    }
@@ -3055,8 +3052,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 51.9125,
-    "usual": 54.42220338983051,
+    "recent": 51.688,
+    "usual": 54.3285,
     "months": 3
    }
   },
@@ -3064,7 +3061,7 @@
    "key": "filings",
    "state": "flagged",
    "facts": {
-    "count": 6,
+    "count": 7,
     "days": 90,
     "tags": [
      "Regulatory or legal",
@@ -3072,6 +3069,11 @@
     ]
    },
    "items": [
+    {
+     "date": "2026-12-11",
+     "tag": "Regulatory or legal",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_11122026120916_SE_11122026MR_signed.pdf"
+    },
     {
      "date": "2026-12-01",
      "tag": "Regulatory or legal",
@@ -3091,11 +3093,6 @@
      "date": "2026-10-07",
      "tag": "Regulatory or legal",
      "pdf_url": "https://nsearchives.nseindia.in/corporate/PVIVINMA_07102026223504_RIL_SEletter07102026.pdf"
-    },
-    {
-     "date": "2026-09-25",
-     "tag": "Credit rating",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/PVIVINMA_25092026224843_SE.pdf"
     }
    ]
   }
@@ -3103,5 +3100,16 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": []
+ "events": [
+  {
+   "id": "df5bf20095a5e53b",
+   "symbol": "RELIANCE",
+   "kind": "flag",
+   "date": "2026-12-11",
+   "facts": {
+    "tag": "Regulatory or legal",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_11122026120916_SE_11122026MR_signed.pdf"
+   }
+  }
+ ]
 }

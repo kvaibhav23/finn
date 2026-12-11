@@ -1,31 +1,25 @@
 {
  "symbol": "INFY",
- "generated_at": "2026-12-11T09:50:49Z",
+ "generated_at": "2026-12-11T20:01:10Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-10",
-  "close": 1228.0,
-  "change": -24.799999999999955,
-  "change_pct": -1.9795657726692228,
+  "as_of": "2026-12-11",
+  "close": 1204.0,
+  "change": -24.0,
+  "change_pct": -1.9543973941368087,
   "high_52w": 1728.0,
   "low_52w": 980.4,
-  "range_position": 0.33119315141787053,
-  "return_1y": -22.51388187783947,
-  "nifty_return_1y": -0.1496622408572068,
-  "delivery_20d": 51.824,
-  "delivery_avg": 53.12508474576271,
-  "delivery_sessions": 59
+  "range_position": 0.29909042268592834,
+  "return_1y": -24.655819774718402,
+  "nifty_return_1y": 0.08977336569035987,
+  "delivery_20d": 52.778999999999996,
+  "delivery_avg": 53.41733333333333,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-04",
-    1597.6,
-    12609619,
-    null
-   ],
    [
     "2025-12-05",
     1616.2,
@@ -1519,14 +1513,16 @@
     1228.0,
     8234536,
     56.71
+   ],
+   [
+    "2026-12-11",
+    1204.0,
+    17554732,
+    70.66
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-04",
-   26033.75
-  ],
   [
    "2025-12-05",
    26186.45
@@ -2522,6 +2518,10 @@
   [
    "2026-12-10",
    25719.45
+  ],
+  [
+   "2026-12-11",
+   25921.8
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 30788.0,
   "ttm_margin_pct": 16.261038576921454,
   "ttm_eps": 75.59,
-  "pe": 16.24553512369361,
+  "pe": 15.928032808572562,
   "pe_note": null,
-  "market_cap_cr": 497585.6,
+  "market_cap_cr": 487860.8,
   "revenue_yoy_pct": 10.685547314003152,
   "pat_yoy_pct": 6.2779661016949095,
   "net_npa_pct": null,
@@ -2897,7 +2897,9 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/Infosys_16092026181805_PR_16092026.pdf"
   }
  ],
- "routine": [],
+ "routine": [
+  "2026-12-11T20:28:00+05:30"
+ ],
  "calls": [
   {
    "quarter": "Q3FY26",
@@ -2931,9 +2933,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -22.51388187783947,
-    "nifty_return_1y": -0.1496622408572068,
-    "close": 1228.0,
+    "return_1y": -24.655819774718402,
+    "nifty_return_1y": 0.08977336569035987,
+    "close": 1204.0,
     "low_52w": 980.4,
     "high_52w": 1728.0
    }
@@ -2942,8 +2944,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 51.824,
-    "usual": 53.12508474576271,
+    "recent": 52.778999999999996,
+    "usual": 53.41733333333333,
     "months": 3
    }
   },
