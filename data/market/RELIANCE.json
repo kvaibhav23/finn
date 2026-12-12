@@ -1,6 +1,6 @@
 {
  "symbol": "RELIANCE",
- "generated_at": "2026-12-11T20:01:38Z",
+ "generated_at": "2026-12-12T10:15:36Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-11",
@@ -3100,16 +3100,5 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": [
-  {
-   "id": "df5bf20095a5e53b",
-   "symbol": "RELIANCE",
-   "kind": "flag",
-   "date": "2026-12-11",
-   "facts": {
-    "tag": "Regulatory or legal",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_11122026120916_SE_11122026MR_signed.pdf"
-   }
-  }
- ]
+ "events": []
 }
