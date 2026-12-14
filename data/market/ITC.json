@@ -1,31 +1,25 @@
 {
  "symbol": "ITC",
- "generated_at": "2026-12-12T10:15:35Z",
+ "generated_at": "2026-12-14T19:57:56Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-11",
-  "close": 305.5,
-  "change": 4.399999999999977,
-  "change_pct": 1.4613085353702981,
+  "as_of": "2026-12-14",
+  "close": 300.6,
+  "change": -4.899999999999977,
+  "change_pct": -1.6039279869067058,
   "high_52w": 409.5,
   "low_52w": 252.8,
-  "range_position": 0.3363114231014677,
-  "return_1y": -24.174733184413,
-  "nifty_return_1y": 0.08977336569035987,
-  "delivery_20d": 53.5535,
-  "delivery_avg": 54.405166666666666,
+  "range_position": 0.30504148053605623,
+  "return_1y": -24.868782804298927,
+  "nifty_return_1y": -0.44323807585917585,
+  "delivery_20d": 53.977,
+  "delivery_avg": 54.410999999999994,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-05",
-    404.95,
-    4419747,
-    null
-   ],
    [
     "2025-12-08",
     402.3,
@@ -1164,7 +1158,7 @@
     "2026-09-15",
     258.0,
     12133201,
-    54.24
+    null
    ],
    [
     "2026-09-16",
@@ -1519,14 +1513,16 @@
     305.5,
     15176116,
     50.72
+   ],
+   [
+    "2026-12-14",
+    300.6,
+    11094716,
+    54.59
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-05",
-   26186.45
-  ],
   [
    "2025-12-08",
    25960.55
@@ -2522,6 +2518,10 @@
   [
    "2026-12-11",
    25921.8
+  ],
+  [
+   "2026-12-14",
+   25931.5
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 19226.31,
   "ttm_margin_pct": 18.20159307286522,
   "ttm_eps": 15.07,
-  "pe": 20.272063702720637,
+  "pe": 19.946914399469144,
   "pe_note": null,
-  "market_cap_cr": 382806.775,
+  "market_cap_cr": 376666.8300000001,
   "revenue_yoy_pct": 43.85868179410291,
   "pat_yoy_pct": -18.455813594778803,
   "net_npa_pct": null,
@@ -2636,6 +2636,16 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-14",
+   "filed_at": "2026-12-14T19:05:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "ITC Limited has informed the Exchange about Strategic combination of ITC Infotech India Limited and Happiest Minds Technologies Limited Update",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ITC_14122026184925_SE_HMTL_.pdf"
+  },
   {
    "date": "2026-11-13",
    "filed_at": "2026-11-13T15:19:00+05:30",
@@ -2740,9 +2750,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -24.174733184413,
-    "nifty_return_1y": 0.08977336569035987,
-    "close": 305.5,
+    "return_1y": -24.868782804298927,
+    "nifty_return_1y": -0.44323807585917585,
+    "close": 300.6,
     "low_52w": 252.8,
     "high_52w": 409.5
    }
@@ -2751,8 +2761,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 53.5535,
-    "usual": 54.405166666666666,
+    "recent": 53.977,
+    "usual": 54.410999999999994,
     "months": 3
    }
   },

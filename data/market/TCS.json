@@ -1,31 +1,25 @@
 {
  "symbol": "TCS",
- "generated_at": "2026-12-12T10:15:36Z",
+ "generated_at": "2026-12-14T19:58:33Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-11",
-  "close": 2646.6,
-  "change": -23.5,
-  "change_pct": -0.8801168495562006,
+  "as_of": "2026-12-14",
+  "close": 2614.5,
+  "change": -32.09999999999991,
+  "change_pct": -1.2128768986624294,
   "high_52w": 3350.0,
   "low_52w": 1976.8,
-  "range_position": 0.48776580250509755,
-  "return_1y": -17.083868542247572,
-  "nifty_return_1y": 0.08977336569035987,
-  "delivery_20d": 43.2325,
-  "delivery_avg": 46.7115,
+  "range_position": 0.4643897465773376,
+  "return_1y": -18.816953889147648,
+  "nifty_return_1y": -0.44323807585917585,
+  "delivery_20d": 43.2455,
+  "delivery_avg": 46.9315,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-05",
-    3238.2,
-    5244013,
-    null
-   ],
    [
     "2025-12-08",
     3236.5,
@@ -1164,7 +1158,7 @@
     "2026-09-15",
     2251.0,
     5406210,
-    43.41
+    null
    ],
    [
     "2026-09-16",
@@ -1519,14 +1513,16 @@
     2646.6,
     2690706,
     45.27
+   ],
+   [
+    "2026-12-14",
+    2614.5,
+    2379418,
+    56.61
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-05",
-   26186.45
-  ],
   [
    "2025-12-08",
    25960.55
@@ -2522,6 +2518,10 @@
   [
    "2026-12-11",
    25921.8
+  ],
+  [
+   "2026-12-14",
+   25931.5
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 51858.0,
   "ttm_margin_pct": 18.308337569903408,
   "ttm_eps": 142.64000000000001,
-  "pe": 18.554402692091976,
+  "pe": 18.329360628154795,
   "pe_note": null,
-  "market_cap_cr": 958069.2,
+  "market_cap_cr": 946449.0,
   "revenue_yoy_pct": 11.229653946108598,
   "pat_yoy_pct": 14.86274833072294,
   "net_npa_pct": null,
@@ -2636,6 +2636,26 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-14",
+   "filed_at": "2026-12-14T18:13:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Updates",
+   "subject": "TCS: Tata Consultancy Services Limited has informed the Exchange regarding 'Enterprise Cyber Resilience TCS PoV'.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_14122026181337_SEInt14122026.pdf"
+  },
+  {
+   "date": "2026-12-14",
+   "filed_at": "2026-12-14T11:30:00+05:30",
+   "tag": "Press release",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Updates",
+   "subject": "Tata Consultancy Services Limited has informed the Exchange regarding 'Press Release - TCS launches 10th Gemini Experience Center globally and first in UK&I and Europe to help accelerate agentic AI transformation'.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_14122026112426_PR_14Dec26_Signed.pdf"
+  },
   {
    "date": "2026-12-10",
    "filed_at": "2026-12-10T12:00:00+05:30",
@@ -2895,26 +2915,6 @@
    "category": "Record Date",
    "subject": "Tata Consultancy Services Limited has informed the Exchange that Record date for the purpose of Dividend is 14-Oct-2026.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_22092026182548_Pre_Board_meeting_intimation_signed.pdf"
-  },
-  {
-   "date": "2026-09-15",
-   "filed_at": "2026-09-15T14:30:00+05:30",
-   "tag": "Press release",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Updates",
-   "subject": "Tata Consultancy Services Limited has informed the Exchange regarding 'Press Release - TCS to Accelerate AI-Led Technology Transformation for Germany's Aareal Bank'.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_15092026142406_PR_15Sep26230pm_signed.pdf"
-  },
-  {
-   "date": "2026-09-15",
-   "filed_at": "2026-09-15T11:30:00+05:30",
-   "tag": "Press release",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Updates",
-   "subject": "Tata Consultancy Services Limited has informed the Exchange regarding 'Press Release - DGCX partners with TCS to advance and upgrade derivatives market infrastructure'.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_15092026112128_PR_15Sep26_signed.pdf"
   }
  ],
  "routine": [
@@ -2964,9 +2964,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -17.083868542247572,
-    "nifty_return_1y": 0.08977336569035987,
-    "close": 2646.6,
+    "return_1y": -18.816953889147648,
+    "nifty_return_1y": -0.44323807585917585,
+    "close": 2614.5,
     "low_52w": 1976.8,
     "high_52w": 3350.0
    }
@@ -2975,8 +2975,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 43.2325,
-    "usual": 46.7115,
+    "recent": 43.2455,
+    "usual": 46.9315,
     "months": 3
    }
   },

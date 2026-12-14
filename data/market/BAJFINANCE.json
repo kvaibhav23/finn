@@ -1,31 +1,25 @@
 {
  "symbol": "BAJFINANCE",
- "generated_at": "2026-12-12T10:15:34Z",
+ "generated_at": "2026-12-14T19:57:14Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-11",
-  "close": 1096.0,
-  "change": 22.59999999999991,
-  "change_pct": 2.10545928824295,
+  "as_of": "2026-12-14",
+  "close": 1103.5,
+  "change": 7.5,
+  "change_pct": 0.6843065693430628,
   "high_52w": 1176.4,
   "low_52w": 787.9,
-  "range_position": 0.7930501930501929,
-  "return_1y": 8.903020667726548,
-  "nifty_return_1y": 0.08977336569035987,
-  "delivery_20d": 60.3845,
-  "delivery_avg": 61.14033333333334,
+  "range_position": 0.8123552123552121,
+  "return_1y": 8.473410006880954,
+  "nifty_return_1y": -0.44323807585917585,
+  "delivery_20d": 60.45,
+  "delivery_avg": 61.00333333333333,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-05",
-    1048.0,
-    13123572,
-    null
-   ],
    [
     "2025-12-08",
     1026.4,
@@ -1164,7 +1158,7 @@
     "2026-09-15",
     1009.2,
     5792124,
-    70.1
+    null
    ],
    [
     "2026-09-16",
@@ -1519,14 +1513,16 @@
     1096.0,
     5974095,
     53.2
+   ],
+   [
+    "2026-12-14",
+    1103.5,
+    6416789,
+    61.88
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-05",
-   26186.45
-  ],
   [
    "2025-12-08",
    25960.55
@@ -2522,6 +2518,10 @@
   [
    "2026-12-11",
    25921.8
+  ],
+  [
+   "2026-12-14",
+   25931.5
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 22066.48,
   "ttm_margin_pct": 24.37436693305645,
   "ttm_eps": 34.790000000000006,
-  "pe": 31.503305547571134,
+  "pe": 31.718884736993385,
   "pe_note": null,
-  "market_cap_cr": 682139.44,
+  "market_cap_cr": 686807.365,
   "revenue_yoy_pct": 21.643746685894683,
   "pat_yoy_pct": 28.67580480864067,
   "net_npa_pct": null,
@@ -2935,26 +2935,6 @@
    "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "subject": "Bajaj Finance Limited has informed the Exchange about Schedule of meet",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_17092026124341_BSENSE_Intimation_Investor_meet.pdf"
-  },
-  {
-   "date": "2026-09-15",
-   "filed_at": "2026-09-15T18:38:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Bajaj Finance Limited has informed the Exchange about Schedule of meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_15092026183743_BSENSE_Intimation_Investor_meet.pdf"
-  },
-  {
-   "date": "2026-09-15",
-   "filed_at": "2026-09-15T18:35:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Bajaj Finance Limited has informed the Exchange about Schedule of meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_15092026183500_BSENSE_Intimation_Investor_meet.pdf"
   }
  ],
  "routine": [
@@ -2964,11 +2944,6 @@
   "2026-11-17T08:25:00+05:30"
  ],
  "calls": [
-  {
-   "quarter": "Q2FY26",
-   "date": "2025-12-05",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_05122025200709_BFLInvestordayaudio05122025.pdf"
-  },
   {
    "quarter": "Q3FY26",
    "date": "2026-02-03",
@@ -3001,9 +2976,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": 8.903020667726548,
-    "nifty_return_1y": 0.08977336569035987,
-    "close": 1096.0,
+    "return_1y": 8.473410006880954,
+    "nifty_return_1y": -0.44323807585917585,
+    "close": 1103.5,
     "low_52w": 787.9,
     "high_52w": 1176.4
    }
@@ -3012,8 +2987,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 60.3845,
-    "usual": 61.14033333333334,
+    "recent": 60.45,
+    "usual": 61.00333333333333,
     "months": 3
    }
   },

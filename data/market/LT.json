@@ -1,31 +1,25 @@
 {
  "symbol": "LT",
- "generated_at": "2026-12-12T10:15:35Z",
+ "generated_at": "2026-12-14T19:58:05Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-11",
-  "close": 4163.5,
-  "change": 50.5,
-  "change_pct": 1.227814247507908,
+  "as_of": "2026-12-14",
+  "close": 4175.5,
+  "change": 12.0,
+  "change_pct": 0.28821904647531316,
   "high_52w": 4440.0,
   "low_52w": 3288.1,
-  "range_position": 0.7599618022397778,
-  "return_1y": 3.9861135392991853,
-  "nifty_return_1y": 0.08977336569035987,
-  "delivery_20d": 53.7845,
-  "delivery_avg": 56.8045,
+  "range_position": 0.77037937320948,
+  "return_1y": 2.4888932524974816,
+  "nifty_return_1y": -0.44323807585917585,
+  "delivery_20d": 53.8605,
+  "delivery_avg": 56.872,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-05",
-    4038.2,
-    1073758,
-    null
-   ],
    [
     "2025-12-08",
     3996.7,
@@ -1164,7 +1158,7 @@
     "2026-09-15",
     3850.7,
     1848703,
-    58.82
+    null
    ],
    [
     "2026-09-16",
@@ -1519,14 +1513,16 @@
     4163.5,
     1565270,
     57.73
+   ],
+   [
+    "2026-12-14",
+    4175.5,
+    977267,
+    62.87
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-05",
-   26186.45
-  ],
   [
    "2025-12-08",
    25960.55
@@ -2522,6 +2518,10 @@
   [
    "2026-12-11",
    25921.8
+  ],
+  [
+   "2026-12-14",
+   25931.5
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 20894.89,
   "ttm_margin_pct": 6.944049245814789,
   "ttm_eps": 129.82,
-  "pe": 32.071329533199815,
+  "pe": 32.163765213372365,
   "pe_note": null,
-  "market_cap_cr": 572855.965,
+  "market_cap_cr": 574507.045,
   "revenue_yoy_pct": 15.836791646447313,
   "pat_yoy_pct": 27.172665299988672,
   "net_npa_pct": null,
@@ -2626,6 +2626,26 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-14",
+   "filed_at": "2026-12-14T20:08:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Arrangements for strategic, technical, manufacturing, or marketing tie up",
+   "subject": "Larsen & Toubro Limited has informed the Exchange about Execution of Shareholders Agreement and Share Subscription Agreement by Vyoma.AI Limited and its subsidiary, LTN Compute Private Limited, with NVIDIA Corporation and allotment of shares subscribed",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/AB_14122026200800_SEIntimation_Saleofdisposal_LTNCPL.pdf"
+  },
+  {
+   "date": "2026-12-14",
+   "filed_at": "2026-12-14T13:29:00+05:30",
+   "tag": "Credit rating",
+   "priority": 1,
+   "worth_a_look": true,
+   "category": "Credit Rating- New",
+   "subject": "Larsen & Toubro Limited has informed the Exchange about Credit Rating- New",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/AB_14122026132556_ESGRatingIntimtion14122026.pdf"
+  },
   {
    "date": "2026-12-09",
    "filed_at": "2026-12-09T18:45:00+05:30",
@@ -2915,16 +2935,6 @@
    "category": "Credit Rating",
    "subject": "Larsen & Toubro Limited has informed the Exchange about Credit Rating",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_17092026142102_ESGRating17092026.pdf"
-  },
-  {
-   "date": "2026-09-16",
-   "filed_at": "2026-09-16T17:24:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Larsen & Toubro Limited has informed the Exchange about Schedule of meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_16092026172400_Intimation16092026.pdf"
   }
  ],
  "routine": [],
@@ -2961,9 +2971,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": 3.9861135392991853,
-    "nifty_return_1y": 0.08977336569035987,
-    "close": 4163.5,
+    "return_1y": 2.4888932524974816,
+    "nifty_return_1y": -0.44323807585917585,
+    "close": 4175.5,
     "low_52w": 3288.1,
     "high_52w": 4440.0
    }
@@ -2972,8 +2982,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 53.7845,
-    "usual": 56.8045,
+    "recent": 53.8605,
+    "usual": 56.872,
     "months": 3
    }
   },
@@ -2981,13 +2991,18 @@
    "key": "filings",
    "state": "flagged",
    "facts": {
-    "count": 1,
+    "count": 2,
     "days": 90,
     "tags": [
      "Credit rating"
     ]
    },
    "items": [
+    {
+     "date": "2026-12-14",
+     "tag": "Credit rating",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/AB_14122026132556_ESGRatingIntimtion14122026.pdf"
+    },
     {
      "date": "2026-09-17",
      "tag": "Credit rating",
@@ -2999,5 +3014,16 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": []
+ "events": [
+  {
+   "id": "bd17247f28643938",
+   "symbol": "LT",
+   "kind": "flag",
+   "date": "2026-12-14",
+   "facts": {
+    "tag": "Credit rating",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/AB_14122026132556_ESGRatingIntimtion14122026.pdf"
+   }
+  }
+ ]
 }

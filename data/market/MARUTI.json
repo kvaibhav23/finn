@@ -1,31 +1,25 @@
 {
  "symbol": "MARUTI",
- "generated_at": "2026-12-12T10:15:36Z",
+ "generated_at": "2026-12-14T19:58:10Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-11",
-  "close": 13750.0,
-  "change": 91.0,
-  "change_pct": 0.6662273958562226,
+  "as_of": "2026-12-14",
+  "close": 13655.0,
+  "change": -95.0,
+  "change_pct": -0.6909090909090865,
   "high_52w": 17370.0,
   "low_52w": 10985.0,
-  "range_position": 0.4330462020360219,
-  "return_1y": -15.374199901526342,
-  "nifty_return_1y": 0.08977336569035987,
-  "delivery_20d": 48.178,
-  "delivery_avg": 51.91383333333333,
+  "range_position": 0.418167580266249,
+  "return_1y": -17.35262074809345,
+  "nifty_return_1y": -0.44323807585917585,
+  "delivery_20d": 47.1415,
+  "delivery_avg": 51.574666666666666,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-05",
-    16282.0,
-    332032,
-    null
-   ],
    [
     "2025-12-08",
     16187.0,
@@ -1164,7 +1158,7 @@
     "2026-09-15",
     12231.0,
     286167,
-    55.99
+    null
    ],
    [
     "2026-09-16",
@@ -1519,14 +1513,16 @@
     13750.0,
     340329,
     39.48
+   ],
+   [
+    "2026-12-14",
+    13655.0,
+    286475,
+    35.64
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-05",
-   26186.45
-  ],
   [
    "2025-12-08",
    25960.55
@@ -2522,6 +2518,10 @@
   [
    "2026-12-11",
    25921.8
+  ],
+  [
+   "2026-12-14",
+   25931.5
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 13451.1,
   "ttm_margin_pct": 6.460914185422199,
   "ttm_eps": 427.83,
-  "pe": 32.138933688614635,
+  "pe": 31.916882874038755,
   "pe_note": null,
-  "market_cap_cr": 432300.0,
+  "market_cap_cr": 429313.2,
   "revenue_yoy_pct": 26.004269770122,
   "pat_yoy_pct": -26.363093460734543,
   "net_npa_pct": null,
@@ -2636,6 +2636,16 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-12",
+   "filed_at": "2026-12-12T22:05:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Disruption of Operations",
+   "subject": "Maruti Suzuki India Limited has informed the Exchange about Disruption of Operations",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_12122026215643_StxIntimation_Fireincident_MSILSupplier_12Dec2026.pdf"
+  },
   {
    "date": "2026-12-11",
    "filed_at": "2026-12-11T16:34:00+05:30",
@@ -3003,9 +3013,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -15.374199901526342,
-    "nifty_return_1y": 0.08977336569035987,
-    "close": 13750.0,
+    "return_1y": -17.35262074809345,
+    "nifty_return_1y": -0.44323807585917585,
+    "close": 13655.0,
     "low_52w": 10985.0,
     "high_52w": 17370.0
    }
@@ -3014,8 +3024,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 48.178,
-    "usual": 51.91383333333333,
+    "recent": 47.1415,
+    "usual": 51.574666666666666,
     "months": 3
    }
   },

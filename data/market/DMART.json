@@ -1,31 +1,25 @@
 {
  "symbol": "DMART",
- "generated_at": "2026-12-12T10:15:34Z",
+ "generated_at": "2026-12-14T19:57:32Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-11",
-  "close": 3535.0,
-  "change": -3.0,
-  "change_pct": -0.08479366873940242,
+  "as_of": "2026-12-14",
+  "close": 3519.8,
+  "change": -15.199999999999818,
+  "change_pct": -0.42998585572842085,
   "high_52w": 4644.0,
   "low_52w": 3102.3,
-  "range_position": 0.28066420185509494,
-  "return_1y": -7.7216247259058175,
-  "nifty_return_1y": 0.08977336569035987,
-  "delivery_20d": 49.077,
-  "delivery_avg": 52.3615,
+  "range_position": 0.2708049555685283,
+  "return_1y": -8.410096278948732,
+  "nifty_return_1y": -0.44323807585917585,
+  "delivery_20d": 48.6005,
+  "delivery_avg": 51.975833333333334,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-05",
-    3952.1,
-    184255,
-    null
-   ],
    [
     "2025-12-08",
     3867.6,
@@ -1164,7 +1158,7 @@
     "2026-09-15",
     3680.0,
     496744,
-    63.27
+    null
    ],
    [
     "2026-09-16",
@@ -1519,14 +1513,16 @@
     3535.0,
     287284,
     53.09
+   ],
+   [
+    "2026-12-14",
+    3519.8,
+    364964,
+    40.13
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-05",
-   26186.45
-  ],
   [
    "2025-12-08",
    25960.55
@@ -2522,6 +2518,10 @@
   [
    "2026-12-11",
    25921.8
+  ],
+  [
+   "2026-12-14",
+   25931.5
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 3115.62,
   "ttm_margin_pct": 4.197631794229519,
   "ttm_eps": 47.82,
-  "pe": 73.92304475115014,
+  "pe": 73.6051861145964,
   "pe_note": null,
-  "market_cap_cr": 230570.375,
+  "market_cap_cr": 229578.955,
   "revenue_yoy_pct": 17.79597392707015,
   "pat_yoy_pct": 8.48799007081842,
   "net_npa_pct": null,
@@ -2674,19 +2674,7 @@
    "worth_a_look": false,
    "category": "Change in Management",
    "subject": "Avenue Supermarts Limited has informed the Exchange about Changes in Senior Management Personnel of the Company",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_13112026131650_ChangeinManagement13112026.pdf",
-   "profile": {
-    "page": 2,
-    "excerpt": "Mr. Sanjeev Shankaran is a commerce graduate and completed his PGDM (part time) from AIMA Delhi in 2005. He joined Dmart in September 2021 with over two decades of prior work experience, having worked with major FMCG companies such as Dabur & Kellogs. In his last role at Dabur, he was National Key Account Manager, MT & Ecom Head, Dabur India Ltd",
-    "name": "Sanjeev Shankaran",
-    "role": "Vice President - General Merchandising",
-    "effective": "16th November, 2026",
-    "previous": [
-     "National Key Account Manager, MT & Ecom Head, Dabur India Ltd",
-     "Dabur",
-     "Kellogs"
-    ]
-   }
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_13112026131650_ChangeinManagement13112026.pdf"
   },
   {
    "date": "2026-11-03",
@@ -2864,9 +2852,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -7.7216247259058175,
-    "nifty_return_1y": 0.08977336569035987,
-    "close": 3535.0,
+    "return_1y": -8.410096278948732,
+    "nifty_return_1y": -0.44323807585917585,
+    "close": 3519.8,
     "low_52w": 3102.3,
     "high_52w": 4644.0
    }
@@ -2875,8 +2863,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 49.077,
-    "usual": 52.3615,
+    "recent": 48.6005,
+    "usual": 51.975833333333334,
     "months": 3
    }
   },

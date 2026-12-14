@@ -1,31 +1,25 @@
 {
  "symbol": "HDFCBANK",
- "generated_at": "2026-12-12T10:15:34Z",
+ "generated_at": "2026-12-14T19:57:41Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-11",
-  "close": 867.65,
-  "change": 13.649999999999977,
-  "change_pct": 1.5983606557377072,
+  "as_of": "2026-12-14",
+  "close": 875.0,
+  "change": 7.350000000000023,
+  "change_pct": 0.8471157724889045,
   "high_52w": 1006.4,
   "low_52w": 669.2,
-  "range_position": 0.5885231316725977,
-  "return_1y": -13.261021693491948,
-  "nifty_return_1y": 0.08977336569035987,
-  "delivery_20d": 56.473,
-  "delivery_avg": 58.84183333333333,
+  "range_position": 0.6103202846975089,
+  "return_1y": -12.631053419870197,
+  "nifty_return_1y": -0.44323807585917585,
+  "delivery_20d": 56.3605,
+  "delivery_avg": 58.939166666666665,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-05",
-    1003.3,
-    12843366,
-    null
-   ],
    [
     "2025-12-08",
     1003.1,
@@ -1164,7 +1158,7 @@
     "2026-09-15",
     716.55,
     50387632,
-    54.08
+    null
    ],
    [
     "2026-09-16",
@@ -1519,14 +1513,16 @@
     867.65,
     26261620,
     60.14
+   ],
+   [
+    "2026-12-14",
+    875.0,
+    14578449,
+    59.92
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-05",
-   26186.45
-  ],
   [
    "2025-12-08",
    25960.55
@@ -2522,6 +2518,10 @@
   [
    "2026-12-11",
    25921.8
+  ],
+  [
+   "2026-12-14",
+   25931.5
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 82124.52,
   "ttm_margin_pct": 16.220004469143458,
   "ttm_eps": 51.879999999999995,
-  "pe": 16.724171164225137,
+  "pe": 16.86584425597533,
   "pe_note": null,
-  "market_cap_cr": 1337794.829,
+  "market_cap_cr": 1349127.5,
   "revenue_yoy_pct": 9.10762704280501,
   "pat_yoy_pct": 5.554935145000139,
   "net_npa_pct": null,
@@ -2637,6 +2637,26 @@
  },
  "filings": [
   {
+   "date": "2026-12-14",
+   "filed_at": "2026-12-14T20:06:00+05:30",
+   "tag": "Appointment",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "Change in Management",
+   "subject": "HDFC Bank Limited has informed the Exchange about change in Management",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_14122026200527_SE_Intimation-_N_Srinivasan.pdf",
+   "profile": {
+    "page": 1,
+    "excerpt": "Mr. N Srinivasan is enclosed herewith as Annexure I. This is for your information and appropriate dissemination. Thank you. Yours faithfully, For HDFC Bank Limited Ajay Agarwal Company Secretary Group Head - Secretarial & Group Oversight Copy to: 1. New York Stock Exchange 2. Singapore Exchange Securities Trading Limited 11, Wall Street, New York 2 Shenton Way 068804 NY 10005, USA # 02-00 SGX Centre 1 Singapore CIN: L65920MH1994PLC080618 Email: shareholder.grievances@hdfc.bank.in Website: www.hdfc.bank.in HDFC Bank Limited, HDFC House, H.T.",
+    "name": "Mr. N. Srinivasan",
+    "role": "Group Head - Operations, ATM and Administration",
+    "effective": "January 1, 2027",
+    "previous": [
+     "Group Head - Lending Operations & Transaction Banking Operations"
+    ]
+   }
+  },
+  {
    "date": "2026-12-09",
    "filed_at": "2026-12-09T16:08:00+05:30",
    "tag": "Other",
@@ -2734,15 +2754,7 @@
    "worth_a_look": false,
    "category": "Change in Director(s)",
    "subject": "HDFC Bank Limited has informed the Exchange regarding Change in Director(s) of the company.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_13112026163422_SE_Intimation-_VSR.pdf",
-   "profile": {
-    "page": 3,
-    "excerpt": "As provided in Annexure II. 4. Disclosure of relationships between directors (in case of appointment of a director) Not related to any other Director or Key Managerial Personnel of the Bank.",
-    "name": "Mr. V. Srinivasa Rangan",
-    "role": "Whole-time Director (designated as Executive Director)",
-    "effective": "November 23, 2026",
-    "previous": []
-   }
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_13112026163422_SE_Intimation-_VSR.pdf"
   },
   {
    "date": "2026-11-12",
@@ -2752,8 +2764,7 @@
    "worth_a_look": false,
    "category": "General Updates",
    "subject": "HDFC Bank Limited has informed the Exchange about Approval from the Reserve Bank of India for re-appointment of Mr. V. Srinivasa Rangan asthe Whole-time Director (designated as Executive Director) of HDFC Bank Limited",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_12112026173223_SE_Intimation-_VSR.pdf",
-   "profile": null
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_12112026173223_SE_Intimation-_VSR.pdf"
   },
   {
    "date": "2026-11-12",
@@ -2984,19 +2995,10 @@
    "category": "ESOP/ESOS/ESPS",
    "subject": "HDFC Bank Limited has informed the Exchange regarding Allotment of 1897180 Shares.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_25092026121829_SELetterESOP23092026.pdf"
-  },
-  {
-   "date": "2026-09-16",
-   "filed_at": "2026-09-16T15:02:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "ESOP/ESOS/ESPS",
-   "subject": "HDFC Bank Limited has informed the Exchange regarding Allotment of 2521106 Shares.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_16092026150152_SELetterESOP16092026.pdf"
   }
  ],
  "routine": [
+  "2026-12-14T19:52:00+05:30",
   "2026-12-10T12:10:00+05:30",
   "2026-11-27T16:12:00+05:30"
  ],
@@ -3033,9 +3035,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -13.261021693491948,
-    "nifty_return_1y": 0.08977336569035987,
-    "close": 867.65,
+    "return_1y": -12.631053419870197,
+    "nifty_return_1y": -0.44323807585917585,
+    "close": 875.0,
     "low_52w": 669.2,
     "high_52w": 1006.4
    }
@@ -3044,8 +3046,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 56.473,
-    "usual": 58.84183333333333,
+    "recent": 56.3605,
+    "usual": 58.939166666666665,
     "months": 3
    }
   },

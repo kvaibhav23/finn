@@ -1,31 +1,25 @@
 {
  "symbol": "SUNPHARMA",
- "generated_at": "2026-12-12T10:15:36Z",
+ "generated_at": "2026-12-14T19:58:24Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-11",
-  "close": 1927.0,
-  "change": 9.0,
-  "change_pct": 0.4692387904066786,
+  "as_of": "2026-12-14",
+  "close": 1991.0,
+  "change": 64.0,
+  "change_pct": 3.321224701608716,
   "high_52w": 2046.9,
   "low_52w": 1583.7,
-  "range_position": 0.7411485319516405,
-  "return_1y": 6.6290393979636875,
-  "nifty_return_1y": 0.08977336569035987,
-  "delivery_20d": 60.5225,
-  "delivery_avg": 61.426500000000004,
+  "range_position": 0.8793177892918824,
+  "return_1y": 11.01198773348202,
+  "nifty_return_1y": -0.44323807585917585,
+  "delivery_20d": 59.795500000000004,
+  "delivery_avg": 60.895833333333336,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-05",
-    1805.3,
-    1777401,
-    null
-   ],
    [
     "2025-12-08",
     1796.2,
@@ -1164,7 +1158,7 @@
     "2026-09-15",
     1835.0,
     1437151,
-    70.25
+    null
    ],
    [
     "2026-09-16",
@@ -1519,14 +1513,16 @@
     1927.0,
     1809492,
     59.27
+   ],
+   [
+    "2026-12-14",
+    1991.0,
+    5133683,
+    38.41
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-05",
-   26186.45
-  ],
   [
    "2025-12-08",
    25960.55
@@ -2522,6 +2518,10 @@
   [
    "2026-12-11",
    25921.8
+  ],
+  [
+   "2026-12-14",
+   25931.5
   ]
  ],
  "results": {
@@ -2535,9 +2535,9 @@
   "ttm_pat_cr": 10987.13,
   "ttm_margin_pct": 17.827301620680007,
   "ttm_eps": 45.7,
-  "pe": 42.16630196936542,
+  "pe": 43.56673960612691,
   "pe_note": null,
-  "market_cap_cr": 462345.11,
+  "market_cap_cr": 477700.63,
   "revenue_yoy_pct": 11.88260232029843,
   "pat_yoy_pct": -36.15673850781612,
   "net_npa_pct": null,
@@ -2981,8 +2981,53 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_04112026191520_IntimationSE20261104EarningsCallTranscriptQ2FY27_Signed.pdf"
   }
  ],
- "move": null,
+ "move": {
+  "date": "2026-12-14",
+  "change_pct": 3.321224701608716,
+  "typical_pct": 0.6952093220975897,
+  "times": 4.77730173638624,
+  "volume_x": 2.502167184099092,
+  "biggest_in_year": false,
+  "nifty_change_pct": 0.03742024087833862,
+  "filings": [
+   {
+    "date": "2026-12-11",
+    "tag": "Other",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_11122026204547_SE_Intimation_update_on_subsidiary_company.pdf"
+   },
+   {
+    "date": "2026-12-11",
+    "tag": "Expansion",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_11122026191730_Sun_Organon_Completion_SE_Intimation.pdf"
+   }
+  ]
+ },
  "signals": [
+  {
+   "key": "move",
+   "state": "up",
+   "facts": {
+    "date": "2026-12-14",
+    "change_pct": 3.321224701608716,
+    "typical_pct": 0.6952093220975897,
+    "times": 4.77730173638624,
+    "volume_x": 2.502167184099092,
+    "biggest_in_year": false,
+    "nifty_change_pct": 0.03742024087833862
+   },
+   "items": [
+    {
+     "date": "2026-12-11",
+     "tag": "Other",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_11122026204547_SE_Intimation_update_on_subsidiary_company.pdf"
+    },
+    {
+     "date": "2026-12-11",
+     "tag": "Expansion",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_11122026191730_Sun_Organon_Completion_SE_Intimation.pdf"
+    }
+   ]
+  },
   {
    "key": "track",
    "state": "none",
@@ -2990,11 +3035,11 @@
   },
   {
    "key": "price",
-   "state": "middle",
+   "state": "high",
    "facts": {
-    "return_1y": 6.6290393979636875,
-    "nifty_return_1y": 0.08977336569035987,
-    "close": 1927.0,
+    "return_1y": 11.01198773348202,
+    "nifty_return_1y": -0.44323807585917585,
+    "close": 1991.0,
     "low_52w": 1583.7,
     "high_52w": 2046.9
    }
@@ -3003,8 +3048,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 60.5225,
-    "usual": 61.426500000000004,
+    "recent": 59.795500000000004,
+    "usual": 60.895833333333336,
     "months": 3
    }
   },
@@ -3053,5 +3098,17 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": []
+ "events": [
+  {
+   "id": "d0814284bb947d5a",
+   "symbol": "SUNPHARMA",
+   "kind": "move",
+   "date": "2026-12-14",
+   "facts": {
+    "change_pct": 3.321224701608716,
+    "times": 4.77730173638624,
+    "biggest_in_year": false
+   }
+  }
+ ]
 }
