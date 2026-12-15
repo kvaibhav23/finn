@@ -1,20 +1,20 @@
 {
  "symbol": "KPITTECH",
- "generated_at": "2026-12-14T19:58:01Z",
+ "generated_at": "2026-12-15T14:46:54Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-14",
-  "close": 543.2,
-  "change": -15.299999999999955,
-  "change_pct": -2.7394807520143116,
+  "as_of": "2026-12-15",
+  "close": 551.45,
+  "change": 8.25,
+  "change_pct": 1.5187776141384335,
   "high_52w": 1242.7,
   "low_52w": 470.1,
-  "range_position": 0.09461558374320479,
-  "return_1y": -56.119234186929475,
-  "nifty_return_1y": -0.44323807585917585,
-  "delivery_20d": 31.3365,
-  "delivery_avg": 32.58483333333333,
-  "delivery_sessions": 60
+  "range_position": 0.10529381309862804,
+  "return_1y": -54.32748053669041,
+  "nifty_return_1y": -0.486796555923974,
+  "delivery_20d": 30.698500000000003,
+  "delivery_avg": 32.454918032786885,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     543.2,
     1613969,
     34.86
+   ],
+   [
+    "2026-12-15",
+    551.45,
+    1418427,
+    24.66
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-14",
    25931.5
+  ],
+  [
+   "2026-12-15",
+   25900.6
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 533.453,
   "ttm_margin_pct": 7.968622818500007,
   "ttm_eps": 19.5,
-  "pe": 27.85641025641026,
+  "pe": 28.27948717948718,
   "pe_note": null,
-  "market_cap_cr": 14805.13328,
+  "market_cap_cr": 15029.99033,
   "revenue_yoy_pct": 6.50338758124116,
   "pat_yoy_pct": -28.64206000461301,
   "net_npa_pct": null,
@@ -2878,9 +2888,9 @@
    "key": "price",
    "state": "low",
    "facts": {
-    "return_1y": -56.119234186929475,
-    "nifty_return_1y": -0.44323807585917585,
-    "close": 543.2,
+    "return_1y": -54.32748053669041,
+    "nifty_return_1y": -0.486796555923974,
+    "close": 551.45,
     "low_52w": 470.1,
     "high_52w": 1242.7
    }
@@ -2889,8 +2899,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 31.3365,
-    "usual": 32.58483333333333,
+    "recent": 30.698500000000003,
+    "usual": 32.454918032786885,
     "months": 3
    }
   },

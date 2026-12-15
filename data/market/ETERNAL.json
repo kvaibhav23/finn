@@ -1,20 +1,20 @@
 {
  "symbol": "ETERNAL",
- "generated_at": "2026-12-14T19:57:36Z",
+ "generated_at": "2026-12-15T14:46:53Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-14",
-  "close": 405.3,
-  "change": -2.6999999999999886,
-  "change_pct": -0.6617647058823506,
+  "as_of": "2026-12-15",
+  "close": 408.6,
+  "change": 3.3000000000000114,
+  "change_pct": 0.814211695040723,
   "high_52w": 412.65,
   "low_52w": 212.6,
-  "range_position": 0.9632591852036992,
-  "return_1y": 35.98389531957724,
-  "nifty_return_1y": -0.44323807585917585,
-  "delivery_20d": 53.3865,
-  "delivery_avg": 55.7175,
-  "delivery_sessions": 60
+  "range_position": 0.9797550612346916,
+  "return_1y": 36.90735466577317,
+  "nifty_return_1y": -0.486796555923974,
+  "delivery_20d": 53.229,
+  "delivery_avg": 55.64147540983607,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     405.3,
     16832722,
     54.75
+   ],
+   [
+    "2026-12-15",
+    408.6,
+    14353664,
+    51.08
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-14",
    25931.5
+  ],
+  [
+   "2026-12-15",
+   25900.6
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 493.0,
   "ttm_margin_pct": 0.632408025039766,
   "ttm_eps": 0.53,
-  "pe": 764.7169811320755,
+  "pe": 770.9433962264151,
   "pe_note": null,
-  "market_cap_cr": 373281.3,
+  "market_cap_cr": 376320.6,
   "revenue_yoy_pct": 77.6158940397351,
   "pat_yoy_pct": 92.3076923076923,
   "net_npa_pct": null,
@@ -2801,9 +2811,9 @@
    "key": "price",
    "state": "high",
    "facts": {
-    "return_1y": 35.98389531957724,
-    "nifty_return_1y": -0.44323807585917585,
-    "close": 405.3,
+    "return_1y": 36.90735466577317,
+    "nifty_return_1y": -0.486796555923974,
+    "close": 408.6,
     "low_52w": 212.6,
     "high_52w": 412.65
    }
@@ -2812,8 +2822,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 53.3865,
-    "usual": 55.7175,
+    "recent": 53.229,
+    "usual": 55.64147540983607,
     "months": 3
    }
   },

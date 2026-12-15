@@ -1,20 +1,20 @@
 {
  "symbol": "BAJFINANCE",
- "generated_at": "2026-12-14T19:57:14Z",
+ "generated_at": "2026-12-15T14:46:53Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-14",
-  "close": 1103.5,
-  "change": 7.5,
-  "change_pct": 0.6843065693430628,
+  "as_of": "2026-12-15",
+  "close": 1094.7,
+  "change": -8.799999999999955,
+  "change_pct": -0.7974626189397371,
   "high_52w": 1176.4,
   "low_52w": 787.9,
-  "range_position": 0.8123552123552121,
-  "return_1y": 8.473410006880954,
-  "nifty_return_1y": -0.44323807585917585,
-  "delivery_20d": 60.45,
-  "delivery_avg": 61.00333333333333,
-  "delivery_sessions": 60
+  "range_position": 0.7897039897039897,
+  "return_1y": 8.097165991902845,
+  "nifty_return_1y": -0.486796555923974,
+  "delivery_20d": 60.271,
+  "delivery_avg": 61.06147540983606,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     1103.5,
     6416789,
     61.88
+   ],
+   [
+    "2026-12-15",
+    1094.7,
+    3960028,
+    64.55
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-14",
    25931.5
+  ],
+  [
+   "2026-12-15",
+   25900.6
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 22066.48,
   "ttm_margin_pct": 24.37436693305645,
   "ttm_eps": 34.790000000000006,
-  "pe": 31.718884736993385,
+  "pe": 31.46593848807128,
   "pe_note": null,
-  "market_cap_cr": 686807.365,
+  "market_cap_cr": 681330.333,
   "revenue_yoy_pct": 21.643746685894683,
   "pat_yoy_pct": 28.67580480864067,
   "net_npa_pct": null,
@@ -2976,9 +2986,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": 8.473410006880954,
-    "nifty_return_1y": -0.44323807585917585,
-    "close": 1103.5,
+    "return_1y": 8.097165991902845,
+    "nifty_return_1y": -0.486796555923974,
+    "close": 1094.7,
     "low_52w": 787.9,
     "high_52w": 1176.4
    }
@@ -2987,8 +2997,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 60.45,
-    "usual": 61.00333333333333,
+    "recent": 60.271,
+    "usual": 61.06147540983606,
     "months": 3
    }
   },

@@ -1,20 +1,20 @@
 {
  "symbol": "ITC",
- "generated_at": "2026-12-14T19:57:56Z",
+ "generated_at": "2026-12-15T14:46:54Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-14",
-  "close": 300.6,
-  "change": -4.899999999999977,
-  "change_pct": -1.6039279869067058,
+  "as_of": "2026-12-15",
+  "close": 299.1,
+  "change": -1.5,
+  "change_pct": -0.4990019960079861,
   "high_52w": 409.5,
   "low_52w": 252.8,
-  "range_position": 0.30504148053605623,
-  "return_1y": -24.868782804298927,
-  "nifty_return_1y": -0.44323807585917585,
-  "delivery_20d": 53.977,
-  "delivery_avg": 54.410999999999994,
-  "delivery_sessions": 60
+  "range_position": 0.29546904913848127,
+  "return_1y": -25.652498135719604,
+  "nifty_return_1y": -0.486796555923974,
+  "delivery_20d": 54.371,
+  "delivery_avg": 54.4116393442623,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     300.6,
     11094716,
     54.59
+   ],
+   [
+    "2026-12-15",
+    299.1,
+    12510544,
+    54.45
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-14",
    25931.5
+  ],
+  [
+   "2026-12-15",
+   25900.6
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 19226.31,
   "ttm_margin_pct": 18.20159307286522,
   "ttm_eps": 15.07,
-  "pe": 19.946914399469144,
+  "pe": 19.84737889847379,
   "pe_note": null,
-  "market_cap_cr": 376666.8300000001,
+  "market_cap_cr": 374787.25500000006,
   "revenue_yoy_pct": 43.85868179410291,
   "pat_yoy_pct": -18.455813594778803,
   "net_npa_pct": null,
@@ -2750,9 +2760,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -24.868782804298927,
-    "nifty_return_1y": -0.44323807585917585,
-    "close": 300.6,
+    "return_1y": -25.652498135719604,
+    "nifty_return_1y": -0.486796555923974,
+    "close": 299.1,
     "low_52w": 252.8,
     "high_52w": 409.5
    }
@@ -2761,8 +2771,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 53.977,
-    "usual": 54.410999999999994,
+    "recent": 54.371,
+    "usual": 54.4116393442623,
     "months": 3
    }
   },

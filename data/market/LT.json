@@ -1,20 +1,20 @@
 {
  "symbol": "LT",
- "generated_at": "2026-12-14T19:58:05Z",
+ "generated_at": "2026-12-15T14:46:54Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-14",
-  "close": 4175.5,
-  "change": 12.0,
-  "change_pct": 0.28821904647531316,
+  "as_of": "2026-12-15",
+  "close": 4261.0,
+  "change": 85.5,
+  "change_pct": 2.047658962998433,
   "high_52w": 4440.0,
   "low_52w": 3288.1,
-  "range_position": 0.77037937320948,
-  "return_1y": 2.4888932524974816,
-  "nifty_return_1y": -0.44323807585917585,
-  "delivery_20d": 53.8605,
-  "delivery_avg": 56.872,
-  "delivery_sessions": 60
+  "range_position": 0.8446045663686084,
+  "return_1y": 4.122376169880004,
+  "nifty_return_1y": -0.486796555923974,
+  "delivery_20d": 53.573,
+  "delivery_avg": 56.80934426229508,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     4175.5,
     977267,
     62.87
+   ],
+   [
+    "2026-12-15",
+    4261.0,
+    3204156,
+    53.05
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-14",
    25931.5
+  ],
+  [
+   "2026-12-15",
+   25900.6
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 20894.89,
   "ttm_margin_pct": 6.944049245814789,
   "ttm_eps": 129.82,
-  "pe": 32.163765213372365,
+  "pe": 32.82236943460176,
   "pe_note": null,
-  "market_cap_cr": 574507.045,
+  "market_cap_cr": 586270.99,
   "revenue_yoy_pct": 15.836791646447313,
   "pat_yoy_pct": 27.172665299988672,
   "net_npa_pct": null,
@@ -2971,9 +2981,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": 2.4888932524974816,
-    "nifty_return_1y": -0.44323807585917585,
-    "close": 4175.5,
+    "return_1y": 4.122376169880004,
+    "nifty_return_1y": -0.486796555923974,
+    "close": 4261.0,
     "low_52w": 3288.1,
     "high_52w": 4440.0
    }
@@ -2982,8 +2992,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 53.8605,
-    "usual": 56.872,
+    "recent": 53.573,
+    "usual": 56.80934426229508,
     "months": 3
    }
   },
@@ -3014,16 +3024,5 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": [
-  {
-   "id": "bd17247f28643938",
-   "symbol": "LT",
-   "kind": "flag",
-   "date": "2026-12-14",
-   "facts": {
-    "tag": "Credit rating",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/AB_14122026132556_ESGRatingIntimtion14122026.pdf"
-   }
-  }
- ]
+ "events": []
 }

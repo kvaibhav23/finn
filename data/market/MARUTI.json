@@ -1,20 +1,20 @@
 {
  "symbol": "MARUTI",
- "generated_at": "2026-12-14T19:58:10Z",
+ "generated_at": "2026-12-15T14:46:55Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-14",
-  "close": 13655.0,
-  "change": -95.0,
-  "change_pct": -0.6909090909090865,
+  "as_of": "2026-12-15",
+  "close": 13653.0,
+  "change": -2.0,
+  "change_pct": -0.014646649578908821,
   "high_52w": 17370.0,
   "low_52w": 10985.0,
-  "range_position": 0.418167580266249,
-  "return_1y": -17.35262074809345,
-  "nifty_return_1y": -0.44323807585917585,
-  "delivery_20d": 47.1415,
-  "delivery_avg": 51.574666666666666,
-  "delivery_sessions": 60
+  "range_position": 0.41785434612372746,
+  "return_1y": -16.826073713067313,
+  "nifty_return_1y": -0.486796555923974,
+  "delivery_20d": 46.8215,
+  "delivery_avg": 51.61639344262295,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     13655.0,
     286475,
     35.64
+   ],
+   [
+    "2026-12-15",
+    13653.0,
+    505528,
+    54.12
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-14",
    25931.5
+  ],
+  [
+   "2026-12-15",
+   25900.6
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 13451.1,
   "ttm_margin_pct": 6.460914185422199,
   "ttm_eps": 427.83,
-  "pe": 31.916882874038755,
+  "pe": 31.912208120047683,
   "pe_note": null,
-  "market_cap_cr": 429313.2,
+  "market_cap_cr": 429250.32,
   "revenue_yoy_pct": 26.004269770122,
   "pat_yoy_pct": -26.363093460734543,
   "net_npa_pct": null,
@@ -3013,9 +3023,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -17.35262074809345,
-    "nifty_return_1y": -0.44323807585917585,
-    "close": 13655.0,
+    "return_1y": -16.826073713067313,
+    "nifty_return_1y": -0.486796555923974,
+    "close": 13653.0,
     "low_52w": 10985.0,
     "high_52w": 17370.0
    }
@@ -3024,8 +3034,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 47.1415,
-    "usual": 51.574666666666666,
+    "recent": 46.8215,
+    "usual": 51.61639344262295,
     "months": 3
    }
   },
