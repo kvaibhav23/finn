@@ -1,6 +1,6 @@
 {
  "symbol": "ITC",
- "generated_at": "2026-12-15T14:46:54Z",
+ "generated_at": "2026-12-15T23:43:41Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-15",
@@ -13,19 +13,13 @@
   "return_1y": -25.652498135719604,
   "nifty_return_1y": -0.486796555923974,
   "delivery_20d": 54.371,
-  "delivery_avg": 54.4116393442623,
-  "delivery_sessions": 61
+  "delivery_avg": 54.542,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-08",
-    402.3,
-    6056866,
-    null
-   ],
    [
     "2025-12-09",
     401.05,
@@ -1164,7 +1158,7 @@
     "2026-09-16",
     264.15,
     15199856,
-    46.59
+    null
    ],
    [
     "2026-09-17",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-08",
-   25960.55
-  ],
   [
    "2025-12-09",
    25839.65
@@ -2735,16 +2725,6 @@
    "category": "Acquisition",
    "subject": "ITC Limited has informed the Exchange about Acquisition of shares of Sproutlife Foods Private Limited",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ITC_28092026202850_SE_SFPL_.pdf"
-  },
-  {
-   "date": "2026-09-17",
-   "filed_at": "2026-09-17T11:20:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "ESOP/ESOS/ESPS",
-   "subject": "ITC Limited has informed the Exchange regarding Allotment of 735050 Shares.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ITC_17092026112029_SE.pdf"
   }
  ],
  "routine": [],
@@ -2772,7 +2752,7 @@
    "state": "usual",
    "facts": {
     "recent": 54.371,
-    "usual": 54.4116393442623,
+    "usual": 54.542,
     "months": 3
    }
   },

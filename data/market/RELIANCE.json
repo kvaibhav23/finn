@@ -1,6 +1,6 @@
 {
  "symbol": "RELIANCE",
- "generated_at": "2026-12-15T14:46:55Z",
+ "generated_at": "2026-12-15T23:44:04Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-15",
@@ -13,19 +13,13 @@
   "return_1y": -18.32669322709164,
   "nifty_return_1y": -0.486796555923974,
   "delivery_20d": 51.0355,
-  "delivery_avg": 53.76245901639344,
-  "delivery_sessions": 61
+  "delivery_avg": 53.640166666666666,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-08",
-    1543.0,
-    11301491,
-    null
-   ],
    [
     "2025-12-09",
     1529.4,
@@ -1164,7 +1158,7 @@
     "2026-09-16",
     1240.0,
     10023997,
-    61.1
+    null
    ],
    [
     "2026-09-17",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-08",
-   25960.55
-  ],
   [
    "2025-12-09",
    25839.65
@@ -2975,26 +2965,6 @@
    "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "subject": "Please note that the Company executives will be participating in the Institutional Investors' Meeting - BofA Asia Pacific Conference 2026, scheduled to be held on September 24, 2026 at Hong Kong. It is expected that the meeting with the investors will be on one-on-one basis.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_21092026190211_SE_21092026.pdf"
-  },
-  {
-   "date": "2026-09-17",
-   "filed_at": "2026-09-17T19:50:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Updates",
-   "subject": "This is further to the disclosure dated September 11, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - Jefferies India Forum 2026 and no unpublished price sensitive information was shared/discussed ",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_17092026195021_SE_17092026.pdf"
-  },
-  {
-   "date": "2026-09-17",
-   "filed_at": "2026-09-17T19:40:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Please note that the Company executives will be participating in the Institutional Investors' Meeting - CITIC CLSA Investors' Forum 2026, scheduled to be held on September 22 & 23, 2026 at Hong Kong. It is expected that the meeting with the investors will be on one-on-one basis.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_17092026194017_SE_17092026__002_.pdf"
   }
  ],
  "routine": [],
@@ -3043,7 +3013,7 @@
    "state": "usual",
    "facts": {
     "recent": 51.0355,
-    "usual": 53.76245901639344,
+    "usual": 53.640166666666666,
     "months": 3
    }
   },

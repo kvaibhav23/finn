@@ -1,6 +1,6 @@
 {
  "symbol": "COCHINSHIP",
- "generated_at": "2026-12-15T14:46:53Z",
+ "generated_at": "2026-12-15T23:43:07Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-15",
@@ -13,19 +13,13 @@
   "return_1y": -29.83119173595363,
   "nifty_return_1y": -0.486796555923974,
   "delivery_20d": 36.372,
-  "delivery_avg": 36.610491803278684,
-  "delivery_sessions": 61
+  "delivery_avg": 36.8795,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-08",
-    1616.0,
-    1002488,
-    null
-   ],
    [
     "2025-12-09",
     1617.9,
@@ -1164,7 +1158,7 @@
     "2026-09-16",
     1319.0,
     1223182,
-    20.47
+    null
    ],
    [
     "2026-09-17",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-08",
-   25960.55
-  ],
   [
    "2025-12-09",
    25839.65
@@ -2848,7 +2838,7 @@
    "state": "usual",
    "facts": {
     "recent": 36.372,
-    "usual": 36.610491803278684,
+    "usual": 36.8795,
     "months": 3
    }
   },

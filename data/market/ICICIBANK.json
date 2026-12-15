@@ -1,6 +1,6 @@
 {
  "symbol": "ICICIBANK",
- "generated_at": "2026-12-15T14:46:54Z",
+ "generated_at": "2026-12-15T23:43:33Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-15",
@@ -13,19 +13,13 @@
   "return_1y": 22.143275710518594,
   "nifty_return_1y": -0.486796555923974,
   "delivery_20d": 56.814499999999995,
-  "delivery_avg": 60.54868852459016,
-  "delivery_sessions": 61
+  "delivery_avg": 60.47683333333334,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-08",
-    1389.6,
-    7826227,
-    null
-   ],
    [
     "2025-12-09",
     1375.2,
@@ -1164,7 +1158,7 @@
     "2026-09-16",
     1358.8,
     9625762,
-    64.86
+    null
    ],
    [
     "2026-09-17",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-08",
-   25960.55
-  ],
   [
    "2025-12-09",
    25839.65
@@ -2647,6 +2637,36 @@
  },
  "filings": [
   {
+   "date": "2026-12-15",
+   "filed_at": "2026-12-15T21:35:00+05:30",
+   "tag": "Credit rating",
+   "priority": 1,
+   "worth_a_look": true,
+   "category": "Credit Rating",
+   "subject": "ICICI Bank Limited has informed the Exchange about Credit Rating",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_15122026213500_NSEBSE_15122026.pdf"
+  },
+  {
+   "date": "2026-12-15",
+   "filed_at": "2026-12-15T20:42:00+05:30",
+   "tag": "Credit rating",
+   "priority": 1,
+   "worth_a_look": true,
+   "category": "Credit Rating",
+   "subject": "ICICI Bank Limited has informed the Exchange about Credit Rating",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_15122026204203_NSEBSE_15122026.pdf"
+  },
+  {
+   "date": "2026-12-15",
+   "filed_at": "2026-12-15T10:43:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "ESOP/ESOS/ESPS",
+   "subject": "ICICI Bank Limited has informed the Exchange regarding Allotment of 174181 Shares.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_15122026104313_Lettertoexchange.pdf"
+  },
+  {
    "date": "2026-12-11",
    "filed_at": "2026-12-11T10:54:00+05:30",
    "tag": "Other",
@@ -3055,26 +3075,6 @@
    "category": "Updates",
    "subject": "ICICI Bank Limited has informed the Exchange regarding 'Filing of Annual Securities Report with Director of Kanto Regional Finance Bureau'.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_18092026183227_BSENSE.pdf"
-  },
-  {
-   "date": "2026-09-17",
-   "filed_at": "2026-09-17T17:22:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "ESOP/ESOS/ESPS",
-   "subject": "ICICI Bank Limited has informed the Exchange regarding Allotment of 66896 Shares.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_17092026172156_Lettertoexchange.pdf"
-  },
-  {
-   "date": "2026-09-17",
-   "filed_at": "2026-09-17T10:38:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "ICICI Bank Limited has informed the Exchange about Disclosure under Regulation 30 read with para A of Schedule III and Regulation 46(2) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_17092026103753_BSENSE.pdf"
   }
  ],
  "routine": [
@@ -3125,7 +3125,7 @@
    "state": "usual",
    "facts": {
     "recent": 56.814499999999995,
-    "usual": 60.54868852459016,
+    "usual": 60.47683333333334,
     "months": 3
    }
   },
@@ -3133,13 +3133,23 @@
    "key": "filings",
    "state": "flagged",
    "facts": {
-    "count": 3,
+    "count": 5,
     "days": 90,
     "tags": [
      "Credit rating"
     ]
    },
    "items": [
+    {
+     "date": "2026-12-15",
+     "tag": "Credit rating",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_15122026213500_NSEBSE_15122026.pdf"
+    },
+    {
+     "date": "2026-12-15",
+     "tag": "Credit rating",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_15122026204203_NSEBSE_15122026.pdf"
+    },
     {
      "date": "2026-11-27",
      "tag": "Credit rating",
@@ -3161,5 +3171,26 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": []
+ "events": [
+  {
+   "id": "0ebf4643ba0af73d",
+   "symbol": "ICICIBANK",
+   "kind": "flag",
+   "date": "2026-12-15",
+   "facts": {
+    "tag": "Credit rating",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_15122026213500_NSEBSE_15122026.pdf"
+   }
+  },
+  {
+   "id": "4cd61ee587406029",
+   "symbol": "ICICIBANK",
+   "kind": "flag",
+   "date": "2026-12-15",
+   "facts": {
+    "tag": "Credit rating",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_15122026204203_NSEBSE_15122026.pdf"
+   }
+  }
+ ]
 }

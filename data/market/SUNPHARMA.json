@@ -1,6 +1,6 @@
 {
  "symbol": "SUNPHARMA",
- "generated_at": "2026-12-15T14:46:55Z",
+ "generated_at": "2026-12-15T23:44:08Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-15",
@@ -13,19 +13,13 @@
   "return_1y": 13.660898113627518,
   "nifty_return_1y": -0.486796555923974,
   "delivery_20d": 59.5745,
-  "delivery_avg": 60.707868852459015,
-  "delivery_sessions": 61
+  "delivery_avg": 60.553666666666665,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-08",
-    1796.2,
-    2410074,
-    null
-   ],
    [
     "2025-12-09",
     1776.0,
@@ -1164,7 +1158,7 @@
     "2026-09-16",
     1853.5,
     1370607,
-    69.96
+    null
    ],
    [
     "2026-09-17",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-08",
-   25960.55
-  ],
   [
    "2025-12-09",
    25839.65
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-15",
+   "filed_at": "2026-12-15T17:56:00+05:30",
+   "tag": "Credit rating",
+   "priority": 1,
+   "worth_a_look": true,
+   "category": "Credit Rating",
+   "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange about Credit Rating",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_15122026175603_Intimation_to_SE_-_SPILGTC_SP_Credit_Rating.pdf"
+  },
+  {
    "date": "2026-12-11",
    "filed_at": "2026-12-11T20:46:00+05:30",
    "tag": "Other",
@@ -2994,12 +2994,18 @@
  "move": {
   "date": "2026-12-15",
   "change_pct": 2.5916624811652467,
-  "typical_pct": 0.72263901147398,
-  "times": 3.586386065539121,
+  "typical_pct": 0.6952093220975897,
+  "times": 3.727887988247435,
   "volume_x": 1.810496955273196,
   "biggest_in_year": false,
   "nifty_change_pct": -0.11916009486532264,
-  "filings": []
+  "filings": [
+   {
+    "date": "2026-12-15",
+    "tag": "Credit rating",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_15122026175603_Intimation_to_SE_-_SPILGTC_SP_Credit_Rating.pdf"
+   }
+  ]
  },
  "signals": [
   {
@@ -3008,13 +3014,19 @@
    "facts": {
     "date": "2026-12-15",
     "change_pct": 2.5916624811652467,
-    "typical_pct": 0.72263901147398,
-    "times": 3.586386065539121,
+    "typical_pct": 0.6952093220975897,
+    "times": 3.727887988247435,
     "volume_x": 1.810496955273196,
     "biggest_in_year": false,
     "nifty_change_pct": -0.11916009486532264
    },
-   "items": []
+   "items": [
+    {
+     "date": "2026-12-15",
+     "tag": "Credit rating",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_15122026175603_Intimation_to_SE_-_SPILGTC_SP_Credit_Rating.pdf"
+    }
+   ]
   },
   {
    "key": "track",
@@ -3037,7 +3049,7 @@
    "state": "usual",
    "facts": {
     "recent": 59.5745,
-    "usual": 60.707868852459015,
+    "usual": 60.553666666666665,
     "months": 3
    }
   },
@@ -3045,16 +3057,21 @@
    "key": "filings",
    "state": "flagged",
    "facts": {
-    "count": 10,
+    "count": 11,
     "days": 90,
     "tags": [
-     "Resignation",
      "Credit rating",
+     "Resignation",
      "Clarification",
      "Auditor change"
     ]
    },
    "items": [
+    {
+     "date": "2026-12-15",
+     "tag": "Credit rating",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_15122026175603_Intimation_to_SE_-_SPILGTC_SP_Credit_Rating.pdf"
+    },
     {
      "date": "2026-12-01",
      "tag": "Resignation",
@@ -3074,11 +3091,6 @@
      "date": "2026-11-04",
      "tag": "Clarification",
      "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_04112026100317_Reply_to_SEs_-_Rumour_Verification02112026.pdf"
-    },
-    {
-     "date": "2026-11-02",
-     "tag": "Clarification",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_02112026205719_Reply_to_SEs_-_Rumour_Verification02112026.pdf"
     }
    ]
   }
@@ -3088,14 +3100,13 @@
  "ledger_counts": null,
  "events": [
   {
-   "id": "f310ed5c2ac2948c",
+   "id": "54abc291fda24c89",
    "symbol": "SUNPHARMA",
-   "kind": "move",
+   "kind": "flag",
    "date": "2026-12-15",
    "facts": {
-    "change_pct": 2.5916624811652467,
-    "times": 3.586386065539121,
-    "biggest_in_year": false
+    "tag": "Credit rating",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_15122026175603_Intimation_to_SE_-_SPILGTC_SP_Credit_Rating.pdf"
    }
   }
  ]

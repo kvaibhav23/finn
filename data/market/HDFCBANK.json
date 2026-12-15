@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "generated_at": "2026-12-15T14:46:53Z",
+ "generated_at": "2026-12-15T23:43:25Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-15",
@@ -13,19 +13,13 @@
   "return_1y": -12.237727135829735,
   "nifty_return_1y": -0.486796555923974,
   "delivery_20d": 55.3925,
-  "delivery_avg": 58.67885245901639,
-  "delivery_sessions": 61
+  "delivery_avg": 58.58683333333333,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-08",
-    1003.1,
-    12901022,
-    null
-   ],
    [
     "2025-12-09",
     997.1,
@@ -1164,7 +1158,7 @@
     "2026-09-16",
     721.5,
     27476943,
-    64.2
+    null
    ],
    [
     "2026-09-17",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-08",
-   25960.55
-  ],
   [
    "2025-12-09",
    25839.65
@@ -2647,6 +2637,24 @@
  },
  "filings": [
   {
+   "date": "2026-12-15",
+   "filed_at": "2026-12-15T17:46:00+05:30",
+   "tag": "Appointment",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "Change in Director(s)",
+   "subject": "HDFC Bank Limited has informed the Exchange regarding Change in Director(s) of the company.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_15122026174617_SE_Intimation_-_ID_appointment.pdf",
+   "profile": {
+    "page": 1,
+    "excerpt": "Anand is enclosed as Annexure II. CIN: L65920MH1994PLC080618 Email: shareholder.grievances@hdfc.bank.in Website: www.hdfc.bank.in HDFC Bank Limited, HDFC House, H.T. Parekh Marg 165-166, Backbay Reclamation, Churchgate, Mumbai- 400020 Tel.:022-66316000",
+    "name": "Mr. Bharat Anand",
+    "role": "Additional (Independent) Director",
+    "effective": "December 16, 2026",
+    "previous": []
+   }
+  },
+  {
    "date": "2026-12-14",
    "filed_at": "2026-12-14T20:06:00+05:30",
    "tag": "Appointment",
@@ -3057,7 +3065,7 @@
    "state": "usual",
    "facts": {
     "recent": 55.3925,
-    "usual": 58.67885245901639,
+    "usual": 58.58683333333333,
     "months": 3
    }
   },

@@ -1,6 +1,6 @@
 {
  "symbol": "DMART",
- "generated_at": "2026-12-15T14:46:53Z",
+ "generated_at": "2026-12-15T23:43:16Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-15",
@@ -13,19 +13,13 @@
   "return_1y": -9.101840234211622,
   "nifty_return_1y": -0.486796555923974,
   "delivery_20d": 48.5105,
-  "delivery_avg": 51.92426229508197,
-  "delivery_sessions": 61
+  "delivery_avg": 51.657333333333334,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-08",
-    3867.6,
-    268207,
-    null
-   ],
    [
     "2025-12-09",
     3910.0,
@@ -1164,7 +1158,7 @@
     "2026-09-16",
     3720.0,
     464459,
-    67.94
+    null
    ],
    [
     "2026-09-17",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-08",
-   25960.55
-  ],
   [
    "2025-12-09",
    25839.65
@@ -2825,16 +2815,6 @@
    "category": "Updates",
    "subject": "Avenue Supermarts Limited has informed the Exchange regarding 'Store Opening Intimation'.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_19092026154143_ASLInitmationStoreOpenin19092026.pdf"
-  },
-  {
-   "date": "2026-09-17",
-   "filed_at": "2026-09-17T15:57:00+05:30",
-   "tag": "Business update",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Updates",
-   "subject": "Avenue Supermarts Limited has informed the Exchange regarding 'Store Opening Intimation'.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_17092026155739_ASLInitmationStoreOpening17092026.pdf"
   }
  ],
  "routine": [
@@ -2874,7 +2854,7 @@
    "state": "usual",
    "facts": {
     "recent": 48.5105,
-    "usual": 51.92426229508197,
+    "usual": 51.657333333333334,
     "months": 3
    }
   },

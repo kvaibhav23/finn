@@ -1,6 +1,6 @@
 {
  "symbol": "ASIANPAINT",
- "generated_at": "2026-12-15T14:46:53Z",
+ "generated_at": "2026-12-15T23:42:53Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-15",
@@ -13,19 +13,13 @@
   "return_1y": -6.078699374145746,
   "nifty_return_1y": -0.486796555923974,
   "delivery_20d": 52.523,
-  "delivery_avg": 54.24016393442623,
-  "delivery_sessions": 61
+  "delivery_avg": 54.18033333333334,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-08",
-    2928.3,
-    983544,
-    null
-   ],
    [
     "2025-12-09",
     2796.0,
@@ -1164,7 +1158,7 @@
     "2026-09-16",
     2416.6,
     591671,
-    57.83
+    null
    ],
    [
     "2026-09-17",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-08",
-   25960.55
-  ],
   [
    "2025-12-09",
    25839.65
@@ -2885,16 +2875,6 @@
    "category": "General Updates",
    "subject": "Find enclosed the intimation with respect to ESG rating received by the Company from Niche Ninety Nine Capability and Certifications (OPC) Private Limited",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_18092026184429_ESG_Rating_Niche99_18092026SIGNED.pdf"
-  },
-  {
-   "date": "2026-09-17",
-   "filed_at": "2026-09-17T21:56:00+05:30",
-   "tag": "Expansion",
-   "priority": 1,
-   "worth_a_look": false,
-   "category": "Commencement of commercial production/operations",
-   "subject": "Find enclosed intimation under Regulation 30 of the SEBI (LODR)Regulations, 2015 with respect to the commencement of commercial production at the Company's VAE manufacturing facility at Dahej, Gujarat.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_17092026215233_Reg_30_commencement_of_VAE_facility_for_filing-signed.pdf"
   }
  ],
  "routine": [
@@ -2951,7 +2931,7 @@
    "state": "usual",
    "facts": {
     "recent": 52.523,
-    "usual": 54.24016393442623,
+    "usual": 54.18033333333334,
     "months": 3
    }
   },

@@ -1,6 +1,6 @@
 {
  "symbol": "POLYCAB",
- "generated_at": "2026-12-15T14:46:55Z",
+ "generated_at": "2026-12-15T23:44:00Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-15",
@@ -13,19 +13,13 @@
   "return_1y": 1.6145513999591188,
   "nifty_return_1y": -0.486796555923974,
   "delivery_20d": 51.489999999999995,
-  "delivery_avg": 51.69426229508196,
-  "delivery_sessions": 61
+  "delivery_avg": 51.82166666666667,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-08",
-    7025.0,
-    217567,
-    null
-   ],
    [
     "2025-12-09",
     7194.0,
@@ -1164,7 +1158,7 @@
     "2026-09-16",
     8121.5,
     246715,
-    44.05
+    null
    ],
    [
     "2026-09-17",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-08",
-   25960.55
-  ],
   [
    "2025-12-09",
    25839.65
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-15",
+   "filed_at": "2026-12-15T19:40:00+05:30",
+   "tag": "Earnings call",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "Polycab India Limited has informed the Exchange about Analyst(s)/Investor(s) meet.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_15122026194026_Intimationtostockexchange.pdf"
+  },
+  {
    "date": "2026-12-08",
    "filed_at": "2026-12-08T18:34:00+05:30",
    "tag": "Earnings call",
@@ -2955,16 +2955,6 @@
    "category": "ESOP/ESOS/ESPS",
    "subject": "Polycab India Limited has informed the Exchange regarding Allotment of 4885 Shares.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_18092026180117_Intimationtostockexchange.pdf"
-  },
-  {
-   "date": "2026-09-17",
-   "filed_at": "2026-09-17T18:31:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "Polycab India Limited has informed the Exchange about Analyst(s)/Investor(s) meet.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_17092026183136_Intimationtostockexchange.pdf"
   }
  ],
  "routine": [
@@ -3015,7 +3005,7 @@
    "state": "usual",
    "facts": {
     "recent": 51.489999999999995,
-    "usual": 51.69426229508196,
+    "usual": 51.82166666666667,
     "months": 3
    }
   },

@@ -1,6 +1,6 @@
 {
  "symbol": "BAJFINANCE",
- "generated_at": "2026-12-15T14:46:53Z",
+ "generated_at": "2026-12-15T23:42:59Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-15",
@@ -13,19 +13,13 @@
   "return_1y": 8.097165991902845,
   "nifty_return_1y": -0.486796555923974,
   "delivery_20d": 60.271,
-  "delivery_avg": 61.06147540983606,
-  "delivery_sessions": 61
+  "delivery_avg": 60.899499999999996,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-08",
-    1026.4,
-    5189635,
-    null
-   ],
    [
     "2025-12-09",
     1016.7,
@@ -1164,7 +1158,7 @@
     "2026-09-16",
     1006.2,
     4190272,
-    70.78
+    null
    ],
    [
     "2026-09-17",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-08",
-   25960.55
-  ],
   [
    "2025-12-09",
    25839.65
@@ -2925,26 +2915,6 @@
    "category": "Outcome of Board Meeting",
    "subject": "Bajaj Finance Limited has informed the Exchange regarding Outcome of Board Meeting held on October 01, 2026 - Capital raise through QIP and Preferential Issue.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_01102026231622_Outcome_post_SE_Intimation_01102026_Final.pdf"
-  },
-  {
-   "date": "2026-09-17",
-   "filed_at": "2026-09-17T12:46:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Bajaj Finance Limited has informed the Exchange about Schedule of meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_17092026124615_BSENSE_Intimation_Investor_meet.pdf"
-  },
-  {
-   "date": "2026-09-17",
-   "filed_at": "2026-09-17T12:44:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Bajaj Finance Limited has informed the Exchange about Schedule of meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_17092026124341_BSENSE_Intimation_Investor_meet.pdf"
   }
  ],
  "routine": [
@@ -2998,7 +2968,7 @@
    "state": "usual",
    "facts": {
     "recent": 60.271,
-    "usual": 61.06147540983606,
+    "usual": 60.899499999999996,
     "months": 3
    }
   },

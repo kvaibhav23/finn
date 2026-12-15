@@ -1,6 +1,6 @@
 {
  "symbol": "LT",
- "generated_at": "2026-12-15T14:46:54Z",
+ "generated_at": "2026-12-15T23:43:50Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-15",
@@ -13,19 +13,13 @@
   "return_1y": 4.122376169880004,
   "nifty_return_1y": -0.486796555923974,
   "delivery_20d": 53.573,
-  "delivery_avg": 56.80934426229508,
-  "delivery_sessions": 61
+  "delivery_avg": 56.618,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-08",
-    3996.7,
-    1127841,
-    null
-   ],
    [
     "2025-12-09",
     3997.5,
@@ -1164,7 +1158,7 @@
     "2026-09-16",
     3807.7,
     2038640,
-    68.29
+    null
    ],
    [
     "2026-09-17",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-08",
-   25960.55
-  ],
   [
    "2025-12-09",
    25839.65
@@ -2637,6 +2627,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-15",
+   "filed_at": "2026-12-15T21:46:00+05:30",
+   "tag": "Expansion",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "Larsen & Toubro Limited has informed the Exchange about Completion of disposal of stake held by the Company in L&T Metro Rail (Hyderabad)Limited.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_15122026214510_SEIntimationLTMetroDivestment151226.pdf"
+  },
+  {
    "date": "2026-12-14",
    "filed_at": "2026-12-14T20:08:00+05:30",
    "tag": "Other",
@@ -2935,16 +2935,6 @@
    "category": "Press Release",
    "subject": "Larsen & Toubro Limited has informed the Exchange regarding a press release dated September 18, 2026, titled \"L&T Semiconductor Technologies Unveils 40 Products at SEMICON 2026. Marks a major milestone with its first silicon carbide chips\".",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_18092026105408_PressRelease18092026.pdf"
-  },
-  {
-   "date": "2026-09-17",
-   "filed_at": "2026-09-17T14:21:00+05:30",
-   "tag": "Credit rating",
-   "priority": 1,
-   "worth_a_look": true,
-   "category": "Credit Rating",
-   "subject": "Larsen & Toubro Limited has informed the Exchange about Credit Rating",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_17092026142102_ESGRating17092026.pdf"
   }
  ],
  "routine": [],
@@ -2993,7 +2983,7 @@
    "state": "usual",
    "facts": {
     "recent": 53.573,
-    "usual": 56.80934426229508,
+    "usual": 56.618,
     "months": 3
    }
   },
@@ -3001,7 +2991,7 @@
    "key": "filings",
    "state": "flagged",
    "facts": {
-    "count": 2,
+    "count": 1,
     "days": 90,
     "tags": [
      "Credit rating"
@@ -3012,11 +3002,6 @@
      "date": "2026-12-14",
      "tag": "Credit rating",
      "pdf_url": "https://nsearchives.nseindia.in/corporate/AB_14122026132556_ESGRatingIntimtion14122026.pdf"
-    },
-    {
-     "date": "2026-09-17",
-     "tag": "Credit rating",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_17092026142102_ESGRating17092026.pdf"
     }
    ]
   }

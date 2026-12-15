@@ -1,6 +1,6 @@
 {
  "symbol": "TITAN",
- "generated_at": "2026-12-15T14:46:55Z",
+ "generated_at": "2026-12-15T23:44:22Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-15",
@@ -13,19 +13,13 @@
   "return_1y": 23.752004552273554,
   "nifty_return_1y": -0.486796555923974,
   "delivery_20d": 50.6865,
-  "delivery_avg": 54.58967213114754,
-  "delivery_sessions": 61
+  "delivery_avg": 54.41233333333333,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-08",
-    3767.0,
-    545864,
-    null
-   ],
    [
     "2025-12-09",
     3849.0,
@@ -1164,7 +1158,7 @@
     "2026-09-16",
     4908.5,
     376036,
-    65.23
+    null
    ],
    [
     "2026-09-17",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-08",
-   25960.55
-  ],
   [
    "2025-12-09",
    25839.65
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-15",
+   "filed_at": "2026-12-15T12:37:00+05:30",
+   "tag": "Earnings call",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "subject": "Titan Company Limited has informed the Exchange about Schedule of meet",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_15122026123716_SEintimation_15_Dec_26.pdf"
+  },
+  {
    "date": "2026-12-14",
    "filed_at": "2026-12-14T20:08:00+05:30",
    "tag": "Other",
@@ -2865,26 +2865,6 @@
    "category": "Options to purchase securities",
    "subject": "Titan Company Limited has informed the Exchange about Grant of Performance Stock Units under Titan Company Limited Performance Based Stock Unit Scheme 2026",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/Titan002_18092026182055_SE_Intimation_-Grant_of_PSUs_final.pdf"
-  },
-  {
-   "date": "2026-09-17",
-   "filed_at": "2026-09-17T19:47:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Shareholders meeting",
-   "subject": "Titan Company Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot. Further, the company has informed the Exchange regarding voting results.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/Titan002_17092026194650_Voting_Results-Final.pdf"
-  },
-  {
-   "date": "2026-09-17",
-   "filed_at": "2026-09-17T11:59:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Titan Company Limited has informed the Exchange about Schedule of Analysts / Institutional Investors Meeting",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN003_17092026115759_SEintimation_17_Sept.pdf"
   }
  ],
  "routine": [
@@ -2938,7 +2918,7 @@
    "state": "usual",
    "facts": {
     "recent": 50.6865,
-    "usual": 54.58967213114754,
+    "usual": 54.41233333333333,
     "months": 3
    }
   },

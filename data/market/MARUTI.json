@@ -1,6 +1,6 @@
 {
  "symbol": "MARUTI",
- "generated_at": "2026-12-15T14:46:55Z",
+ "generated_at": "2026-12-15T23:43:55Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-15",
@@ -13,19 +13,13 @@
   "return_1y": -16.826073713067313,
   "nifty_return_1y": -0.486796555923974,
   "delivery_20d": 46.8215,
-  "delivery_avg": 51.61639344262295,
-  "delivery_sessions": 61
+  "delivery_avg": 51.566,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-08",
-    16187.0,
-    220513,
-    null
-   ],
    [
     "2025-12-09",
     16020.0,
@@ -1164,7 +1158,7 @@
     "2026-09-16",
     12166.0,
     312876,
-    54.64
+    null
    ],
    [
     "2026-09-17",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-08",
-   25960.55
-  ],
   [
    "2025-12-09",
    25839.65
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-15",
+   "filed_at": "2026-12-15T18:10:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "Maruti Suzuki India Limited has informed the Exchange about Advance intimation regarding price increase in January 2027",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_15122026180525_StxIntimation_PriceIncrease_15Dec2026.pdf"
+  },
+  {
    "date": "2026-12-12",
    "filed_at": "2026-12-12T22:05:00+05:30",
    "tag": "Other",
@@ -2975,16 +2975,6 @@
    "category": "Press Release",
    "subject": "Maruti Suzuki India Limited has informed the Exchange regarding a press release dated September 18, 2026, titled \"Maruti Suzuki Launches Auto Green Mission with the introduction of Automatic S-CNG Swift, Dzire and Baleno\".",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_18092026203545_STxIntimation_AutoGreenMission_18Sep2026.pdf"
-  },
-  {
-   "date": "2026-09-17",
-   "filed_at": "2026-09-17T18:35:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Maruti Suzuki India Limited has informed the Exchange about Schedule of meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_17092026183322_STxIntimation_InvestorMeet_22Sep2026.pdf"
   }
  ],
  "routine": [
@@ -3035,7 +3025,7 @@
    "state": "usual",
    "facts": {
     "recent": 46.8215,
-    "usual": 51.61639344262295,
+    "usual": 51.566,
     "months": 3
    }
   },

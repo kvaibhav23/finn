@@ -1,6 +1,6 @@
 {
  "symbol": "INFY",
- "generated_at": "2026-12-15T14:46:54Z",
+ "generated_at": "2026-12-15T23:43:36Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-15",
@@ -13,19 +13,13 @@
   "return_1y": -27.551655464276827,
   "nifty_return_1y": -0.486796555923974,
   "delivery_20d": 53.49550000000001,
-  "delivery_avg": 53.50688524590164,
-  "delivery_sessions": 61
+  "delivery_avg": 53.49433333333333,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-08",
-    1610.8,
-    7550413,
-    null
-   ],
    [
     "2025-12-09",
     1599.0,
@@ -1164,7 +1158,7 @@
     "2026-09-16",
     1060.0,
     6230590,
-    54.26
+    null
    ],
    [
     "2026-09-17",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-08",
-   25960.55
-  ],
   [
    "2025-12-09",
    25839.65
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-15",
+   "filed_at": "2026-12-15T15:00:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Updates",
+   "subject": "Infosys Limited has informed the Exchange regarding 'Infosys Recognized as a Leader in Infrastructure Outsourcing Services by Independent Research Firm'.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/Infosys_15122026150007_PR_15122026.pdf"
+  },
+  {
    "date": "2026-12-08",
    "filed_at": "2026-12-08T15:27:00+05:30",
    "tag": "Other",
@@ -2945,7 +2945,7 @@
    "state": "usual",
    "facts": {
     "recent": 53.49550000000001,
-    "usual": 53.50688524590164,
+    "usual": 53.49433333333333,
     "months": 3
    }
   },

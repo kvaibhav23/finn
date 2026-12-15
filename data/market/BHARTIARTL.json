@@ -1,6 +1,6 @@
 {
  "symbol": "BHARTIARTL",
- "generated_at": "2026-12-15T14:46:53Z",
+ "generated_at": "2026-12-15T23:43:03Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-15",
@@ -13,19 +13,13 @@
   "return_1y": -2.343334782818751,
   "nifty_return_1y": -0.486796555923974,
   "delivery_20d": 63.215999999999994,
-  "delivery_avg": 65.84901639344262,
-  "delivery_sessions": 61
+  "delivery_avg": 65.75150000000001,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-08",
-    2086.2,
-    4327091,
-    null
-   ],
    [
     "2025-12-09",
     2089.7,
@@ -1164,7 +1158,7 @@
     "2026-09-16",
     1835.0,
     2925053,
-    71.7
+    null
    ],
    [
     "2026-09-17",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-08",
-   25960.55
-  ],
   [
    "2025-12-09",
    25839.65
@@ -2965,26 +2955,6 @@
    "category": "Action(s) taken or orders passed",
    "subject": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_18092026172256_Bharti_Airtel_-_Reg_30_discl.pdf"
-  },
-  {
-   "date": "2026-09-17",
-   "filed_at": "2026-09-17T18:57:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Bharti Airtel Limited has informed the Exchange about Schedule of meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_17092026185649_Bharti_Airtel_-_InvestorMeetSTXIntimation_sgd.pdf"
-  },
-  {
-   "date": "2026-09-17",
-   "filed_at": "2026-09-17T18:55:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Bharti Airtel Limited has informed the Exchange about Schedule of meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_17092026185238_Bharti_Airtel_-_InvestorMeetSTXIntimation_sgd.pdf"
   }
  ],
  "routine": [
@@ -3035,7 +3005,7 @@
    "state": "usual",
    "facts": {
     "recent": 63.215999999999994,
-    "usual": 65.84901639344262,
+    "usual": 65.75150000000001,
     "months": 3
    }
   },
