@@ -1,6 +1,6 @@
 {
  "symbol": "ICICIBANK",
- "generated_at": "2026-12-15T23:43:33Z",
+ "generated_at": "2026-12-16T08:58:52Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-15",
@@ -3171,26 +3171,5 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": [
-  {
-   "id": "0ebf4643ba0af73d",
-   "symbol": "ICICIBANK",
-   "kind": "flag",
-   "date": "2026-12-15",
-   "facts": {
-    "tag": "Credit rating",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_15122026213500_NSEBSE_15122026.pdf"
-   }
-  },
-  {
-   "id": "4cd61ee587406029",
-   "symbol": "ICICIBANK",
-   "kind": "flag",
-   "date": "2026-12-15",
-   "facts": {
-    "tag": "Credit rating",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_15122026204203_NSEBSE_15122026.pdf"
-   }
-  }
- ]
+ "events": []
 }

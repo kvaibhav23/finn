@@ -1,6 +1,6 @@
 {
  "symbol": "SUNPHARMA",
- "generated_at": "2026-12-15T23:44:08Z",
+ "generated_at": "2026-12-16T08:58:54Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-15",
@@ -3098,16 +3098,5 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": [
-  {
-   "id": "54abc291fda24c89",
-   "symbol": "SUNPHARMA",
-   "kind": "flag",
-   "date": "2026-12-15",
-   "facts": {
-    "tag": "Credit rating",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_15122026175603_Intimation_to_SE_-_SPILGTC_SP_Credit_Rating.pdf"
-   }
-  }
- ]
+ "events": []
 }
