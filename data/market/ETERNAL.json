@@ -1,6 +1,6 @@
 {
  "symbol": "ETERNAL",
- "generated_at": "2026-12-16T14:46:45Z",
+ "generated_at": "2026-12-16T22:45:00Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-16",
@@ -13,19 +13,13 @@
   "return_1y": 43.06556512568114,
   "nifty_return_1y": -0.7478702711899765,
   "delivery_20d": 52.585,
-  "delivery_avg": 55.67704918032787,
-  "delivery_sessions": 61
+  "delivery_avg": 55.76266666666667,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-09",
-    291.7,
-    27053864,
-    null
-   ],
    [
     "2025-12-10",
     283.25,
@@ -1164,7 +1158,7 @@
     "2026-09-17",
     322.35,
     27543143,
-    50.54
+    null
    ],
    [
     "2026-09-18",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-09",
-   25839.65
-  ],
   [
    "2025-12-10",
    25758.0
@@ -2765,16 +2755,6 @@
    "category": "ESOP/ESOS/ESPS",
    "subject": "Eternal Limited for informed the exchange regarding grant of stock options pursuant to approval of nomination and remuneration committee.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_01102026171038_grantDisclosureOctober12026signed.pdf"
-  },
-  {
-   "date": "2026-09-18",
-   "filed_at": "2026-09-18T15:04:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "Eternal Limited has filed with exchange ESG rating assigned by Niche Ninety Nine Capability and Certifications (OPC) Private Limited",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_18092026150135_ESGRatingdisclosureFinalsigned18092026.pdf"
   }
  ],
  "routine": [],
@@ -2823,7 +2803,7 @@
    "state": "usual",
    "facts": {
     "recent": 52.585,
-    "usual": 55.67704918032787,
+    "usual": 55.76266666666667,
     "months": 3
    }
   },

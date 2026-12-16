@@ -1,6 +1,6 @@
 {
  "symbol": "BHARTIARTL",
- "generated_at": "2026-12-16T14:46:44Z",
+ "generated_at": "2026-12-16T22:44:43Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-16",
@@ -13,19 +13,13 @@
   "return_1y": -3.8629876308277855,
   "nifty_return_1y": -0.7478702711899765,
   "delivery_20d": 63.3575,
-  "delivery_avg": 65.76475409836065,
-  "delivery_sessions": 61
+  "delivery_avg": 65.7805,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-09",
-    2089.7,
-    5139229,
-    null
-   ],
    [
     "2025-12-10",
     2067.0,
@@ -1164,7 +1158,7 @@
     "2026-09-17",
     1836.0,
     4368285,
-    64.82
+    null
    ],
    [
     "2026-09-18",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-09",
-   25839.65
-  ],
   [
    "2025-12-10",
    25758.0
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-16",
+   "filed_at": "2026-12-16T19:18:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Updates",
+   "subject": "Bharti Airtel Limited has informed the Exchange regarding 'Update on conversion of partly paid-up equity shares into fully paid-up equity shares, upon receipt of First and Final Call pursuant to Second Reminder Notice issued by the Company.'",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_16122026191737_STX_Intimation.pdf"
+  },
+  {
    "date": "2026-12-09",
    "filed_at": "2026-12-09T16:07:00+05:30",
    "tag": "Regulatory or legal",
@@ -2945,26 +2945,6 @@
    "category": "Action(s) taken or orders passed",
    "subject": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_21092026114223_BhartiAirtelReg30disclosure.pdf"
-  },
-  {
-   "date": "2026-09-18",
-   "filed_at": "2026-09-18T18:29:00+05:30",
-   "tag": "Regulatory or legal",
-   "priority": 1,
-   "worth_a_look": true,
-   "category": "Action(s) taken or orders passed",
-   "subject": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_18092026182443_BhartiAirtelReg30disclosure.pdf"
-  },
-  {
-   "date": "2026-09-18",
-   "filed_at": "2026-09-18T17:23:00+05:30",
-   "tag": "Regulatory or legal",
-   "priority": 1,
-   "worth_a_look": true,
-   "category": "Action(s) taken or orders passed",
-   "subject": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_18092026172256_Bharti_Airtel_-_Reg_30_discl.pdf"
   }
  ],
  "routine": [
@@ -3015,7 +2995,7 @@
    "state": "usual",
    "facts": {
     "recent": 63.3575,
-    "usual": 65.76475409836065,
+    "usual": 65.7805,
     "months": 3
    }
   },
@@ -3023,7 +3003,7 @@
    "key": "filings",
    "state": "flagged",
    "facts": {
-    "count": 15,
+    "count": 13,
     "days": 90,
     "tags": [
      "Regulatory or legal"

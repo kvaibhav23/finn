@@ -1,6 +1,6 @@
 {
  "symbol": "POLYCAB",
- "generated_at": "2026-12-16T14:46:46Z",
+ "generated_at": "2026-12-16T22:45:37Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-16",
@@ -13,19 +13,13 @@
   "return_1y": 0.6316647422400345,
   "nifty_return_1y": -0.7478702711899765,
   "delivery_20d": 51.5835,
-  "delivery_avg": 51.78688524590164,
-  "delivery_sessions": 61
+  "delivery_avg": 51.844833333333334,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-09",
-    7194.0,
-    222653,
-    null
-   ],
    [
     "2025-12-10",
     7139.0,
@@ -1164,7 +1158,7 @@
     "2026-09-17",
     8208.5,
     261101,
-    48.31
+    null
    ],
    [
     "2026-09-18",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-09",
-   25839.65
-  ],
   [
    "2025-12-10",
    25758.0
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-16",
+   "filed_at": "2026-12-16T19:15:00+05:30",
+   "tag": "Earnings call",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "Polycab India Limited has informed the Exchange about Analyst(s)/Investor(s) meet.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_16122026191450_Intimationtostockexchange.pdf"
+  },
+  {
    "date": "2026-12-15",
    "filed_at": "2026-12-15T19:40:00+05:30",
    "tag": "Earnings call",
@@ -2955,16 +2955,6 @@
    "category": "General Updates",
    "subject": "Polycab India Limited has informed the Exchange about Analyst(s)/Investor(s) meet.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_23092026125316_Intimationtostockexchange.pdf"
-  },
-  {
-   "date": "2026-09-18",
-   "filed_at": "2026-09-18T18:01:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "ESOP/ESOS/ESPS",
-   "subject": "Polycab India Limited has informed the Exchange regarding Allotment of 4885 Shares.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_18092026180117_Intimationtostockexchange.pdf"
   }
  ],
  "routine": [
@@ -3015,7 +3005,7 @@
    "state": "usual",
    "facts": {
     "recent": 51.5835,
-    "usual": 51.78688524590164,
+    "usual": 51.844833333333334,
     "months": 3
    }
   },

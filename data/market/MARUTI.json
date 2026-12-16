@@ -1,6 +1,6 @@
 {
  "symbol": "MARUTI",
- "generated_at": "2026-12-16T14:46:46Z",
+ "generated_at": "2026-12-16T22:45:32Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-16",
@@ -13,19 +13,13 @@
   "return_1y": -16.839916839916835,
   "nifty_return_1y": -0.7478702711899765,
   "delivery_20d": 46.082,
-  "delivery_avg": 51.3755737704918,
-  "delivery_sessions": 61
+  "delivery_avg": 51.57483333333333,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-09",
-    16020.0,
-    276388,
-    null
-   ],
    [
     "2025-12-10",
     16019.0,
@@ -1164,7 +1158,7 @@
     "2026-09-17",
     12338.0,
     249064,
-    39.42
+    null
    ],
    [
     "2026-09-18",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-09",
-   25839.65
-  ],
   [
    "2025-12-10",
    25758.0
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-16",
+   "filed_at": "2026-12-16T16:00:00+05:30",
+   "tag": "Press release",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Press Release",
+   "subject": "Maruti Suzuki India Limited has informed the Exchange regarding a press release dated December 16, 2026, titled \"Maruti Suzuki partners with BPCL to deepen after-sales service network across India\".",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_16122026155240_STxIntimation_PR_ServiceMoUwithBPCL_16Dec26.pdf"
+  },
+  {
    "date": "2026-12-15",
    "filed_at": "2026-12-15T18:10:00+05:30",
    "tag": "Other",
@@ -2975,16 +2975,6 @@
    "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "subject": "Maruti Suzuki India Limited has informed the Exchange about Schedule of meet",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTI_21092026143607_STxIntimation_InvestorCall_24Sep2026.pdf"
-  },
-  {
-   "date": "2026-09-18",
-   "filed_at": "2026-09-18T20:39:00+05:30",
-   "tag": "Press release",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Press Release",
-   "subject": "Maruti Suzuki India Limited has informed the Exchange regarding a press release dated September 18, 2026, titled \"Maruti Suzuki Launches Auto Green Mission with the introduction of Automatic S-CNG Swift, Dzire and Baleno\".",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_18092026203545_STxIntimation_AutoGreenMission_18Sep2026.pdf"
   }
  ],
  "routine": [
@@ -3035,7 +3025,7 @@
    "state": "lower",
    "facts": {
     "recent": 46.082,
-    "usual": 51.3755737704918,
+    "usual": 51.57483333333333,
     "months": 3
    }
   },

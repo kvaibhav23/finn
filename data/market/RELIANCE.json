@@ -1,6 +1,6 @@
 {
  "symbol": "RELIANCE",
- "generated_at": "2026-12-16T14:46:47Z",
+ "generated_at": "2026-12-16T22:45:41Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-16",
@@ -13,19 +13,13 @@
   "return_1y": -19.600596511703294,
   "nifty_return_1y": -0.7478702711899765,
   "delivery_20d": 51.5245,
-  "delivery_avg": 53.69016393442623,
-  "delivery_sessions": 61
+  "delivery_avg": 53.742,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-09",
-    1529.4,
-    11503971,
-    null
-   ],
    [
     "2025-12-10",
     1536.9,
@@ -1164,7 +1158,7 @@
     "2026-09-17",
     1243.9,
     7752895,
-    50.58
+    null
    ],
    [
     "2026-09-18",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-09",
-   25839.65
-  ],
   [
    "2025-12-10",
    25758.0
@@ -3023,7 +3013,7 @@
    "state": "usual",
    "facts": {
     "recent": 51.5245,
-    "usual": 53.69016393442623,
+    "usual": 53.742,
     "months": 3
    }
   },

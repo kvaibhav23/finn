@@ -1,6 +1,6 @@
 {
  "symbol": "ICICIBANK",
- "generated_at": "2026-12-16T14:46:45Z",
+ "generated_at": "2026-12-16T22:45:09Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-16",
@@ -13,19 +13,13 @@
   "return_1y": 19.568081991215223,
   "nifty_return_1y": -0.7478702711899765,
   "delivery_20d": 56.8755,
-  "delivery_avg": 60.48409836065574,
-  "delivery_sessions": 61
+  "delivery_avg": 60.38166666666667,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-09",
-    1375.2,
-    10492030,
-    null
-   ],
    [
     "2025-12-10",
     1363.6,
@@ -1164,7 +1158,7 @@
     "2026-09-17",
     1347.6,
     7867524,
-    66.63
+    null
    ],
    [
     "2026-09-18",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-09",
-   25839.65
-  ],
   [
    "2025-12-10",
    25758.0
@@ -3075,16 +3065,6 @@
    "category": "ESOP/ESOS/ESPS",
    "subject": "ICICI Bank Limited has informed the Exchange regarding Allotment of 357938 Shares.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_22092026100047_Lettertoexchange.pdf"
-  },
-  {
-   "date": "2026-09-18",
-   "filed_at": "2026-09-18T18:34:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Updates",
-   "subject": "ICICI Bank Limited has informed the Exchange regarding 'Filing of Annual Securities Report with Director of Kanto Regional Finance Bureau'.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_18092026183227_BSENSE.pdf"
   }
  ],
  "routine": [
@@ -3135,7 +3115,7 @@
    "state": "usual",
    "facts": {
     "recent": 56.8755,
-    "usual": 60.48409836065574,
+    "usual": 60.38166666666667,
     "months": 3
    }
   },

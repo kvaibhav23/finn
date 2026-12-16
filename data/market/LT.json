@@ -1,6 +1,6 @@
 {
  "symbol": "LT",
- "generated_at": "2026-12-16T14:46:46Z",
+ "generated_at": "2026-12-16T22:45:27Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-16",
@@ -13,19 +13,13 @@
   "return_1y": 5.566218809980805,
   "nifty_return_1y": -0.7478702711899765,
   "delivery_20d": 53.512,
-  "delivery_avg": 56.604918032786884,
-  "delivery_sessions": 61
+  "delivery_avg": 56.7025,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-09",
-    3997.5,
-    1788464,
-    null
-   ],
    [
     "2025-12-10",
     3991.3,
@@ -1164,7 +1158,7 @@
     "2026-09-17",
     3836.2,
     1319415,
-    50.75
+    null
    ],
    [
     "2026-09-18",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-09",
-   25839.65
-  ],
   [
    "2025-12-10",
    25758.0
@@ -2935,16 +2925,6 @@
    "category": "Bagging/Receiving of orders/contracts",
    "subject": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_30092026121641_PressRelease30092026.pdf"
-  },
-  {
-   "date": "2026-09-18",
-   "filed_at": "2026-09-18T10:54:00+05:30",
-   "tag": "Press release",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Press Release",
-   "subject": "Larsen & Toubro Limited has informed the Exchange regarding a press release dated September 18, 2026, titled \"L&T Semiconductor Technologies Unveils 40 Products at SEMICON 2026. Marks a major milestone with its first silicon carbide chips\".",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_18092026105408_PressRelease18092026.pdf"
   }
  ],
  "routine": [],
@@ -2993,7 +2973,7 @@
    "state": "usual",
    "facts": {
     "recent": 53.512,
-    "usual": 56.604918032786884,
+    "usual": 56.7025,
     "months": 3
    }
   },

@@ -1,6 +1,6 @@
 {
  "symbol": "DIXON",
- "generated_at": "2026-12-16T14:46:44Z",
+ "generated_at": "2026-12-16T22:44:51Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-16",
@@ -13,19 +13,13 @@
   "return_1y": -8.225711769885535,
   "nifty_return_1y": -0.7478702711899765,
   "delivery_20d": 31.2425,
-  "delivery_avg": 34.862131147540985,
-  "delivery_sessions": 61
+  "delivery_avg": 34.906333333333336,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-09",
-    13517.0,
-    235886,
-    null
-   ],
    [
     "2025-12-10",
     12351.0,
@@ -1164,7 +1158,7 @@
     "2026-09-17",
     13290.0,
     267254,
-    32.21
+    null
    ],
    [
     "2026-09-18",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-09",
-   25839.65
-  ],
   [
    "2025-12-10",
    25758.0
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-16",
+   "filed_at": "2026-12-16T14:12:00+05:30",
+   "tag": "Earnings call",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "subject": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet Outcome",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_16122026141152_InvestorMeetOutcome16122026.pdf"
+  },
+  {
    "date": "2026-12-15",
    "filed_at": "2026-12-15T16:16:00+05:30",
    "tag": "Earnings call",
@@ -3028,46 +3028,6 @@
    "category": "Acquisition",
    "subject": "Dixon Technologies (India) Limited has informed the Exchange about Acquisition",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_21092026184010_AcquisitionAdivistarFinal21092026.pdf"
-  },
-  {
-   "date": "2026-09-18",
-   "filed_at": "2026-09-18T20:22:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst/ Institutional Investors Meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_18092026202147_InvestorMeetOutcome18092026.pdf"
-  },
-  {
-   "date": "2026-09-18",
-   "filed_at": "2026-09-18T20:19:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst/ Institutional Investors Meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_18092026201914_InvestorMeetOutcome18092026.pdf"
-  },
-  {
-   "date": "2026-09-18",
-   "filed_at": "2026-09-18T14:41:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "Dixon Technologies (India) Limited has informed the Exchange about ESG Rating assigned by Niche Ninety Nine Capability and Certifications (OPC) Private Limited",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_18092026144105_ESGRatingDisclousureNiche18092026.pdf"
-  },
-  {
-   "date": "2026-09-18",
-   "filed_at": "2026-09-18T11:30:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst/ Institutional Investors Meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_18092026113004_InvestorMeetOutcome18092026.pdf"
   }
  ],
  "routine": [
@@ -3123,7 +3083,7 @@
    "state": "usual",
    "facts": {
     "recent": 31.2425,
-    "usual": 34.862131147540985,
+    "usual": 34.906333333333336,
     "months": 3
    }
   },

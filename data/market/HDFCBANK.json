@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "generated_at": "2026-12-16T14:46:45Z",
+ "generated_at": "2026-12-16T22:45:05Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-16",
@@ -13,19 +13,13 @@
   "return_1y": -11.596097757216128,
   "nifty_return_1y": -0.7478702711899765,
   "delivery_20d": 55.199,
-  "delivery_avg": 58.596393442622954,
-  "delivery_sessions": 61
+  "delivery_avg": 58.57,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-09",
-    997.1,
-    15294322,
-    null
-   ],
    [
     "2025-12-10",
     989.8,
@@ -1164,7 +1158,7 @@
     "2026-09-17",
     713.0,
     21543303,
-    60.18
+    null
    ],
    [
     "2026-09-18",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-09",
-   25839.65
-  ],
   [
    "2025-12-10",
    25758.0
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-16",
+   "filed_at": "2026-12-16T16:51:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Updates",
+   "subject": "HDFC Bank Limited has informed the Exchange regarding 'ESG Ratings'.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_16122026165028_SE_Intimation-_ESG_rating.pdf"
+  },
+  {
    "date": "2026-12-15",
    "filed_at": "2026-12-15T17:46:00+05:30",
    "tag": "Appointment",
@@ -3075,7 +3075,7 @@
    "state": "usual",
    "facts": {
     "recent": 55.199,
-    "usual": 58.596393442622954,
+    "usual": 58.57,
     "months": 3
    }
   },

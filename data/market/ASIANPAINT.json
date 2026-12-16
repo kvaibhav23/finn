@@ -1,6 +1,6 @@
 {
  "symbol": "ASIANPAINT",
- "generated_at": "2026-12-16T14:46:44Z",
+ "generated_at": "2026-12-16T22:44:32Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-16",
@@ -13,19 +13,13 @@
   "return_1y": -7.438460711598404,
   "nifty_return_1y": -0.7478702711899765,
   "delivery_20d": 53.8505,
-  "delivery_avg": 54.25606557377049,
-  "delivery_sessions": 61
+  "delivery_avg": 54.134,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-09",
-    2796.0,
-    1839391,
-    null
-   ],
    [
     "2025-12-10",
     2804.5,
@@ -1164,7 +1158,7 @@
     "2026-09-17",
     2454.0,
     486007,
-    61.58
+    null
    ],
    [
     "2026-09-18",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-09",
-   25839.65
-  ],
   [
    "2025-12-10",
    25758.0
@@ -2875,16 +2865,6 @@
    "category": "Updates",
    "subject": "Asian Paints Limited has informed the Exchange regarding 'This is to inform you that a meeting of the Board of Directors of the Company will be held on Thursday, 29th October 2026, inter alia, to consider the declaration of interim dividend, if any, for the financial year ending ",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_06102026190837_BMintimationtoStockExchangesOct26.pdf"
-  },
-  {
-   "date": "2026-09-18",
-   "filed_at": "2026-09-18T18:45:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "Find enclosed the intimation with respect to ESG rating received by the Company from Niche Ninety Nine Capability and Certifications (OPC) Private Limited",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_18092026184429_ESG_Rating_Niche99_18092026SIGNED.pdf"
   }
  ],
  "routine": [
@@ -2941,7 +2921,7 @@
    "state": "usual",
    "facts": {
     "recent": 53.8505,
-    "usual": 54.25606557377049,
+    "usual": 54.134,
     "months": 3
    }
   },
