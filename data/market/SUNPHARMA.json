@@ -1,20 +1,20 @@
 {
  "symbol": "SUNPHARMA",
- "generated_at": "2026-12-16T08:58:54Z",
+ "generated_at": "2026-12-16T14:46:47Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-15",
-  "close": 2042.6,
-  "change": 51.59999999999991,
-  "change_pct": 2.5916624811652467,
-  "high_52w": 2047.9,
+  "as_of": "2026-12-16",
+  "close": 2084.3,
+  "change": 41.70000000000027,
+  "change_pct": 2.0415157152648744,
+  "high_52w": 2084.3,
   "low_52w": 1583.7,
-  "range_position": 0.9885825075398531,
-  "return_1y": 13.660898113627518,
-  "nifty_return_1y": -0.486796555923974,
-  "delivery_20d": 59.5745,
-  "delivery_avg": 60.553666666666665,
-  "delivery_sessions": 60
+  "range_position": 1.0,
+  "return_1y": 17.010048840734314,
+  "nifty_return_1y": -0.7478702711899765,
+  "delivery_20d": 59.0735,
+  "delivery_avg": 60.468032786885246,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     2042.6,
     3788839,
     49.43
+   ],
+   [
+    "2026-12-16",
+    2084.3,
+    4722485,
+    55.33
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-15",
    25900.6
+  ],
+  [
+   "2026-12-16",
+   25666.7
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 10987.13,
   "ttm_margin_pct": 17.827301620680007,
   "ttm_eps": 45.7,
-  "pe": 44.69584245076586,
+  "pe": 45.608315098468275,
   "pe_note": null,
-  "market_cap_cr": 490081.018,
+  "market_cap_cr": 500086.099,
   "revenue_yoy_pct": 11.88260232029843,
   "pat_yoy_pct": -36.15673850781612,
   "net_npa_pct": null,
@@ -2991,43 +3001,8 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_04112026191520_IntimationSE20261104EarningsCallTranscriptQ2FY27_Signed.pdf"
   }
  ],
- "move": {
-  "date": "2026-12-15",
-  "change_pct": 2.5916624811652467,
-  "typical_pct": 0.6952093220975897,
-  "times": 3.727887988247435,
-  "volume_x": 1.810496955273196,
-  "biggest_in_year": false,
-  "nifty_change_pct": -0.11916009486532264,
-  "filings": [
-   {
-    "date": "2026-12-15",
-    "tag": "Credit rating",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_15122026175603_Intimation_to_SE_-_SPILGTC_SP_Credit_Rating.pdf"
-   }
-  ]
- },
+ "move": null,
  "signals": [
-  {
-   "key": "move",
-   "state": "up",
-   "facts": {
-    "date": "2026-12-15",
-    "change_pct": 2.5916624811652467,
-    "typical_pct": 0.6952093220975897,
-    "times": 3.727887988247435,
-    "volume_x": 1.810496955273196,
-    "biggest_in_year": false,
-    "nifty_change_pct": -0.11916009486532264
-   },
-   "items": [
-    {
-     "date": "2026-12-15",
-     "tag": "Credit rating",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_15122026175603_Intimation_to_SE_-_SPILGTC_SP_Credit_Rating.pdf"
-    }
-   ]
-  },
   {
    "key": "track",
    "state": "none",
@@ -3037,19 +3012,19 @@
    "key": "price",
    "state": "high",
    "facts": {
-    "return_1y": 13.660898113627518,
-    "nifty_return_1y": -0.486796555923974,
-    "close": 2042.6,
+    "return_1y": 17.010048840734314,
+    "nifty_return_1y": -0.7478702711899765,
+    "close": 2084.3,
     "low_52w": 1583.7,
-    "high_52w": 2047.9
+    "high_52w": 2084.3
    }
   },
   {
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 59.5745,
-    "usual": 60.553666666666665,
+    "recent": 59.0735,
+    "usual": 60.468032786885246,
     "months": 3
    }
   },

@@ -1,20 +1,20 @@
 {
  "symbol": "MARUTI",
- "generated_at": "2026-12-16T08:58:54Z",
+ "generated_at": "2026-12-16T14:46:46Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-15",
-  "close": 13653.0,
-  "change": -2.0,
-  "change_pct": -0.014646649578908821,
+  "as_of": "2026-12-16",
+  "close": 13600.0,
+  "change": -53.0,
+  "change_pct": -0.3881930711199022,
   "high_52w": 17370.0,
   "low_52w": 10985.0,
-  "range_position": 0.41785434612372746,
-  "return_1y": -16.826073713067313,
-  "nifty_return_1y": -0.486796555923974,
-  "delivery_20d": 46.8215,
-  "delivery_avg": 51.566,
-  "delivery_sessions": 60
+  "range_position": 0.4095536413469068,
+  "return_1y": -16.839916839916835,
+  "nifty_return_1y": -0.7478702711899765,
+  "delivery_20d": 46.082,
+  "delivery_avg": 51.3755737704918,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     13653.0,
     505528,
     54.12
+   ],
+   [
+    "2026-12-16",
+    13600.0,
+    315842,
+    39.95
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-15",
    25900.6
+  ],
+  [
+   "2026-12-16",
+   25666.7
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 13451.1,
   "ttm_margin_pct": 6.460914185422199,
   "ttm_eps": 427.83,
-  "pe": 31.912208120047683,
+  "pe": 31.788327139284295,
   "pe_note": null,
-  "market_cap_cr": 429250.32,
+  "market_cap_cr": 427584.0,
   "revenue_yoy_pct": 26.004269770122,
   "pat_yoy_pct": -26.363093460734543,
   "net_npa_pct": null,
@@ -3013,19 +3023,19 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -16.826073713067313,
-    "nifty_return_1y": -0.486796555923974,
-    "close": 13653.0,
+    "return_1y": -16.839916839916835,
+    "nifty_return_1y": -0.7478702711899765,
+    "close": 13600.0,
     "low_52w": 10985.0,
     "high_52w": 17370.0
    }
   },
   {
    "key": "delivery",
-   "state": "usual",
+   "state": "lower",
    "facts": {
-    "recent": 46.8215,
-    "usual": 51.566,
+    "recent": 46.082,
+    "usual": 51.3755737704918,
     "months": 3
    }
   },

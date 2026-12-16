@@ -1,20 +1,20 @@
 {
  "symbol": "ETERNAL",
- "generated_at": "2026-12-16T08:58:52Z",
+ "generated_at": "2026-12-16T14:46:45Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-15",
-  "close": 408.6,
-  "change": 3.3000000000000114,
-  "change_pct": 0.814211695040723,
-  "high_52w": 412.65,
+  "as_of": "2026-12-16",
+  "close": 406.95,
+  "change": -1.650000000000034,
+  "change_pct": -0.4038179148311394,
+  "high_52w": 413.95,
   "low_52w": 212.6,
-  "range_position": 0.9797550612346916,
-  "return_1y": 36.90735466577317,
-  "nifty_return_1y": -0.486796555923974,
-  "delivery_20d": 53.229,
-  "delivery_avg": 55.80766666666667,
-  "delivery_sessions": 60
+  "range_position": 0.9652346660044698,
+  "return_1y": 43.06556512568114,
+  "nifty_return_1y": -0.7478702711899765,
+  "delivery_20d": 52.585,
+  "delivery_avg": 55.67704918032787,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     408.6,
     14353664,
     51.08
+   ],
+   [
+    "2026-12-16",
+    406.95,
+    20735212,
+    47.84
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-15",
    25900.6
+  ],
+  [
+   "2026-12-16",
+   25666.7
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 493.0,
   "ttm_margin_pct": 0.632408025039766,
   "ttm_eps": 0.53,
-  "pe": 770.9433962264151,
+  "pe": 767.8301886792452,
   "pe_note": null,
-  "market_cap_cr": 376320.6,
+  "market_cap_cr": 374800.95,
   "revenue_yoy_pct": 77.6158940397351,
   "pat_yoy_pct": 92.3076923076923,
   "net_npa_pct": null,
@@ -2801,19 +2811,19 @@
    "key": "price",
    "state": "high",
    "facts": {
-    "return_1y": 36.90735466577317,
-    "nifty_return_1y": -0.486796555923974,
-    "close": 408.6,
+    "return_1y": 43.06556512568114,
+    "nifty_return_1y": -0.7478702711899765,
+    "close": 406.95,
     "low_52w": 212.6,
-    "high_52w": 412.65
+    "high_52w": 413.95
    }
   },
   {
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 53.229,
-    "usual": 55.80766666666667,
+    "recent": 52.585,
+    "usual": 55.67704918032787,
     "months": 3
    }
   },
