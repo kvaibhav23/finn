@@ -1,6 +1,6 @@
 {
  "symbol": "ITC",
- "generated_at": "2026-12-17T17:18:42Z",
+ "generated_at": "2026-12-17T23:00:16Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-17",
@@ -13,19 +13,13 @@
   "return_1y": -23.86193096548275,
   "nifty_return_1y": -0.6131250593081283,
   "delivery_20d": 54.5255,
-  "delivery_avg": 54.51606557377049,
-  "delivery_sessions": 61
+  "delivery_avg": 54.32333333333334,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-10",
-    403.15,
-    6969146,
-    null
-   ],
    [
     "2025-12-11",
     402.9,
@@ -1164,7 +1158,7 @@
     "2026-09-18",
     262.3,
     14399150,
-    66.08
+    null
    ],
    [
     "2026-09-21",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-10",
-   25758.0
-  ],
   [
    "2025-12-11",
    25898.55
@@ -2737,7 +2727,9 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ITC_28092026202850_SE_SFPL_.pdf"
   }
  ],
- "routine": [],
+ "routine": [
+  "2026-12-17T11:55:00+05:30"
+ ],
  "calls": [],
  "move": null,
  "signals": [
@@ -2762,7 +2754,7 @@
    "state": "usual",
    "facts": {
     "recent": 54.5255,
-    "usual": 54.51606557377049,
+    "usual": 54.32333333333334,
     "months": 3
    }
   },

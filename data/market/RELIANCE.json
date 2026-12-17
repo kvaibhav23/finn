@@ -1,6 +1,6 @@
 {
  "symbol": "RELIANCE",
- "generated_at": "2026-12-17T17:18:43Z",
+ "generated_at": "2026-12-17T23:00:40Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-17",
@@ -13,19 +13,13 @@
   "return_1y": -19.450919450919457,
   "nifty_return_1y": -0.6131250593081283,
   "delivery_20d": 50.5075,
-  "delivery_avg": 53.46967213114754,
-  "delivery_sessions": 61
+  "delivery_avg": 53.07733333333333,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-10",
-    1536.9,
-    7991629,
-    null
-   ],
    [
     "2025-12-11",
     1545.0,
@@ -1164,7 +1158,7 @@
     "2026-09-18",
     1226.4,
     15122715,
-    77.01
+    null
    ],
    [
     "2026-09-21",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-10",
-   25758.0
-  ],
   [
    "2025-12-11",
    25898.55
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-17",
+   "filed_at": "2026-12-17T08:20:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Updates",
+   "subject": "Please find attached a media release by the Company, titled Reliance in partnership with ONGC Videsh and Repsol signs agreement with PDVSA for Carabobo 1 Centro Norte project .",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_17122026081958_17122026.pdf"
+  },
+  {
    "date": "2026-12-11",
    "filed_at": "2026-12-11T12:09:00+05:30",
    "tag": "Regulatory or legal",
@@ -3023,7 +3023,7 @@
    "state": "usual",
    "facts": {
     "recent": 50.5075,
-    "usual": 53.46967213114754,
+    "usual": 53.07733333333333,
     "months": 3
    }
   },

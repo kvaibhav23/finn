@@ -1,6 +1,6 @@
 {
  "symbol": "LT",
- "generated_at": "2026-12-17T17:18:42Z",
+ "generated_at": "2026-12-17T23:00:25Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-17",
@@ -13,19 +13,13 @@
   "return_1y": 5.602599448601819,
   "nifty_return_1y": -0.6131250593081283,
   "delivery_20d": 53.50449999999999,
-  "delivery_avg": 56.69573770491803,
-  "delivery_sessions": 61
+  "delivery_avg": 56.42733333333333,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-10",
-    3991.3,
-    957277,
-    null
-   ],
    [
     "2025-12-11",
     4003.9,
@@ -1164,7 +1158,7 @@
     "2026-09-18",
     3885.0,
     1547690,
-    72.8
+    null
    ],
    [
     "2026-09-21",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-10",
-   25758.0
-  ],
   [
    "2025-12-11",
    25898.55
@@ -2637,6 +2627,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-17",
+   "filed_at": "2026-12-17T14:09:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "Larsen & Toubro Limited has informed the Exchange about the sad demise of Shri A. M. Naik, Chairman Emeritus",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_17122026140907_AMNIntimation17122026.pdf"
+  },
+  {
    "date": "2026-12-15",
    "filed_at": "2026-12-15T21:46:00+05:30",
    "tag": "Expansion",
@@ -2983,7 +2983,7 @@
    "state": "usual",
    "facts": {
     "recent": 53.50449999999999,
-    "usual": 56.69573770491803,
+    "usual": 56.42733333333333,
     "months": 3
    }
   },

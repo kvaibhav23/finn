@@ -1,6 +1,6 @@
 {
  "symbol": "ICICIBANK",
- "generated_at": "2026-12-17T17:18:42Z",
+ "generated_at": "2026-12-17T23:00:07Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-17",
@@ -13,19 +13,13 @@
   "return_1y": 22.707778763679375,
   "nifty_return_1y": -0.6131250593081283,
   "delivery_20d": 55.168000000000006,
-  "delivery_avg": 59.916393442622955,
-  "delivery_sessions": 61
+  "delivery_avg": 59.74016666666667,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-10",
-    1363.6,
-    8725381,
-    null
-   ],
    [
     "2025-12-11",
     1360.0,
@@ -1164,7 +1158,7 @@
     "2026-09-18",
     1338.9,
     7509409,
-    70.49
+    null
    ],
    [
     "2026-09-21",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-10",
-   25758.0
-  ],
   [
    "2025-12-11",
    25898.55
@@ -2647,6 +2637,26 @@
  },
  "filings": [
   {
+   "date": "2026-12-17",
+   "filed_at": "2026-12-17T22:23:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "ICICI Bank Limited has informed the Exchange about Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_17122026222228_NSEBSE_17122026.pdf"
+  },
+  {
+   "date": "2026-12-17",
+   "filed_at": "2026-12-17T15:41:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "ICICI Bank Limited has informed the Exchange about disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (SEBI Listing Regulations).",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_17122026153757_NSEBSE_17122026.pdf"
+  },
+  {
    "date": "2026-12-15",
    "filed_at": "2026-12-15T21:35:00+05:30",
    "tag": "Credit rating",
@@ -3125,7 +3135,7 @@
    "state": "usual",
    "facts": {
     "recent": 55.168000000000006,
-    "usual": 59.916393442622955,
+    "usual": 59.74016666666667,
     "months": 3
    }
   },
