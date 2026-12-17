@@ -1,20 +1,20 @@
 {
  "symbol": "HDFCBANK",
- "generated_at": "2026-12-17T10:24:48Z",
+ "generated_at": "2026-12-17T17:18:41Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-16",
-  "close": 879.0,
-  "change": 4.7999999999999545,
-  "change_pct": 0.5490734385724005,
+  "as_of": "2026-12-17",
+  "close": 877.5,
+  "change": -1.5,
+  "change_pct": -0.17064846416382506,
   "high_52w": 1006.4,
   "low_52w": 669.2,
-  "range_position": 0.622182680901542,
-  "return_1y": -11.596097757216128,
-  "nifty_return_1y": -0.7478702711899765,
-  "delivery_20d": 55.199,
-  "delivery_avg": 58.57,
-  "delivery_sessions": 60
+  "range_position": 0.6177342823250297,
+  "return_1y": -10.823170731707322,
+  "nifty_return_1y": -0.6131250593081283,
+  "delivery_20d": 54.467999999999996,
+  "delivery_avg": 58.32475409836066,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     879.0,
     18040741,
     59.17
+   ],
+   [
+    "2026-12-17",
+    877.5,
+    28887540,
+    43.61
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-16",
    25666.7
+  ],
+  [
+   "2026-12-17",
+   25660.25
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 82124.52,
   "ttm_margin_pct": 16.220004469143458,
   "ttm_eps": 51.879999999999995,
-  "pe": 16.942945258288358,
+  "pe": 16.914032382420974,
   "pe_note": null,
-  "market_cap_cr": 1355294.94,
+  "market_cap_cr": 1352982.15,
   "revenue_yoy_pct": 9.10762704280501,
   "pat_yoy_pct": 5.554935145000139,
   "net_npa_pct": null,
@@ -3063,9 +3073,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -11.596097757216128,
-    "nifty_return_1y": -0.7478702711899765,
-    "close": 879.0,
+    "return_1y": -10.823170731707322,
+    "nifty_return_1y": -0.6131250593081283,
+    "close": 877.5,
     "low_52w": 669.2,
     "high_52w": 1006.4
    }
@@ -3074,8 +3084,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 55.199,
-    "usual": 58.57,
+    "recent": 54.467999999999996,
+    "usual": 58.32475409836066,
     "months": 3
    }
   },

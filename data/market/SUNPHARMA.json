@@ -1,20 +1,20 @@
 {
  "symbol": "SUNPHARMA",
- "generated_at": "2026-12-17T10:24:50Z",
+ "generated_at": "2026-12-17T17:18:43Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-16",
-  "close": 2084.3,
-  "change": 41.70000000000027,
-  "change_pct": 2.0415157152648744,
-  "high_52w": 2084.3,
+  "as_of": "2026-12-17",
+  "close": 2075.0,
+  "change": -9.300000000000182,
+  "change_pct": -0.44619296646356554,
+  "high_52w": 2095.2,
   "low_52w": 1583.7,
-  "range_position": 1.0,
-  "return_1y": 17.010048840734314,
-  "nifty_return_1y": -0.7478702711899765,
-  "delivery_20d": 59.0735,
-  "delivery_avg": 60.37416666666666,
-  "delivery_sessions": 60
+  "range_position": 0.9605083088954061,
+  "return_1y": 15.734285236209477,
+  "nifty_return_1y": -0.6131250593081283,
+  "delivery_20d": 59.455999999999996,
+  "delivery_avg": 60.38967213114754,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     2084.3,
     4722485,
     55.33
+   ],
+   [
+    "2026-12-17",
+    2075.0,
+    3105553,
+    61.32
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-16",
    25666.7
+  ],
+  [
+   "2026-12-17",
+   25660.25
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 10987.13,
   "ttm_margin_pct": 17.827301620680007,
   "ttm_eps": 45.7,
-  "pe": 45.608315098468275,
+  "pe": 45.40481400437636,
   "pe_note": null,
-  "market_cap_cr": 500086.099,
+  "market_cap_cr": 497854.75,
   "revenue_yoy_pct": 11.88260232029843,
   "pat_yoy_pct": -36.15673850781612,
   "net_npa_pct": null,
@@ -3002,19 +3012,19 @@
    "key": "price",
    "state": "high",
    "facts": {
-    "return_1y": 17.010048840734314,
-    "nifty_return_1y": -0.7478702711899765,
-    "close": 2084.3,
+    "return_1y": 15.734285236209477,
+    "nifty_return_1y": -0.6131250593081283,
+    "close": 2075.0,
     "low_52w": 1583.7,
-    "high_52w": 2084.3
+    "high_52w": 2095.2
    }
   },
   {
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 59.0735,
-    "usual": 60.37416666666666,
+    "recent": 59.455999999999996,
+    "usual": 60.38967213114754,
     "months": 3
    }
   },

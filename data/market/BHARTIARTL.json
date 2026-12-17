@@ -1,20 +1,20 @@
 {
  "symbol": "BHARTIARTL",
- "generated_at": "2026-12-17T10:24:48Z",
+ "generated_at": "2026-12-17T17:18:41Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-16",
-  "close": 2020.8,
-  "change": -0.40000000000009095,
-  "change_pct": -0.01979022362953442,
+  "as_of": "2026-12-17",
+  "close": 2038.0,
+  "change": 17.200000000000045,
+  "change_pct": 0.8511480601741894,
   "high_52w": 2172.9,
   "low_52w": 1726.3,
-  "range_position": 0.6594267801164351,
-  "return_1y": -3.8629876308277855,
-  "nifty_return_1y": -0.7478702711899765,
-  "delivery_20d": 63.3575,
-  "delivery_avg": 65.7805,
-  "delivery_sessions": 60
+  "range_position": 0.6979399910434392,
+  "return_1y": -3.320683111954459,
+  "nifty_return_1y": -0.6131250593081283,
+  "delivery_20d": 62.882000000000005,
+  "delivery_avg": 65.64081967213114,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     2020.8,
     3069953,
     66.56
+   ],
+   [
+    "2026-12-17",
+    2038.0,
+    3718708,
+    57.26
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-16",
    25666.7
+  ],
+  [
+   "2026-12-17",
+   25660.25
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 38472.2,
   "ttm_margin_pct": 16.816139773600476,
   "ttm_eps": 50.78,
-  "pe": 39.79519495864513,
+  "pe": 40.13391098857818,
   "pe_note": null,
-  "market_cap_cr": 1261140.864,
+  "market_cap_cr": 1271875.04,
   "revenue_yoy_pct": 16.745676512213926,
   "pat_yoy_pct": 23.808202709575998,
   "net_npa_pct": null,
@@ -2983,9 +2993,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -3.8629876308277855,
-    "nifty_return_1y": -0.7478702711899765,
-    "close": 2020.8,
+    "return_1y": -3.320683111954459,
+    "nifty_return_1y": -0.6131250593081283,
+    "close": 2038.0,
     "low_52w": 1726.3,
     "high_52w": 2172.9
    }
@@ -2994,8 +3004,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 63.3575,
-    "usual": 65.7805,
+    "recent": 62.882000000000005,
+    "usual": 65.64081967213114,
     "months": 3
    }
   },
