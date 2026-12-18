@@ -1,6 +1,6 @@
 {
  "symbol": "SUNPHARMA",
- "generated_at": "2026-12-18T16:53:46Z",
+ "generated_at": "2026-12-18T23:01:11Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-18",
@@ -20,12 +20,6 @@
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-11",
-    1807.2,
-    1280916,
-    null
-   ],
    [
     "2025-12-12",
     1793.5,
@@ -1530,10 +1524,6 @@
  },
  "nifty": [
   [
-   "2025-12-11",
-   25898.55
-  ],
-  [
    "2025-12-12",
    26046.95
   ],
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-18",
+   "filed_at": "2026-12-18T19:51:00+05:30",
+   "tag": "Credit rating",
+   "priority": 1,
+   "worth_a_look": true,
+   "category": "Credit Rating",
+   "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange about Credit Rating",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_18122026194647_Intimation_to_SE_SPIL_Organon_Moody_Credit_Rating.pdf"
+  },
+  {
    "date": "2026-12-15",
    "filed_at": "2026-12-15T17:56:00+05:30",
    "tag": "Credit rating",
@@ -3004,12 +3004,18 @@
  "move": {
   "date": "2026-12-18",
   "change_pct": 4.6168674698795265,
-  "typical_pct": 0.72263901147398,
-  "times": 6.388898739998021,
+  "typical_pct": 0.6952093220975897,
+  "times": 6.640974628978632,
   "volume_x": 3.8842653706800454,
   "biggest_in_year": false,
   "nifty_change_pct": 0.2661704387135755,
-  "filings": []
+  "filings": [
+   {
+    "date": "2026-12-18",
+    "tag": "Credit rating",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_18122026194647_Intimation_to_SE_SPIL_Organon_Moody_Credit_Rating.pdf"
+   }
+  ]
  },
  "signals": [
   {
@@ -3018,13 +3024,19 @@
    "facts": {
     "date": "2026-12-18",
     "change_pct": 4.6168674698795265,
-    "typical_pct": 0.72263901147398,
-    "times": 6.388898739998021,
+    "typical_pct": 0.6952093220975897,
+    "times": 6.640974628978632,
     "volume_x": 3.8842653706800454,
     "biggest_in_year": false,
     "nifty_change_pct": 0.2661704387135755
    },
-   "items": []
+   "items": [
+    {
+     "date": "2026-12-18",
+     "tag": "Credit rating",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_18122026194647_Intimation_to_SE_SPIL_Organon_Moody_Credit_Rating.pdf"
+    }
+   ]
   },
   {
    "key": "track",
@@ -3055,7 +3067,7 @@
    "key": "filings",
    "state": "flagged",
    "facts": {
-    "count": 11,
+    "count": 12,
     "days": 90,
     "tags": [
      "Credit rating",
@@ -3065,6 +3077,11 @@
     ]
    },
    "items": [
+    {
+     "date": "2026-12-18",
+     "tag": "Credit rating",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_18122026194647_Intimation_to_SE_SPIL_Organon_Moody_Credit_Rating.pdf"
+    },
     {
      "date": "2026-12-15",
      "tag": "Credit rating",
@@ -3084,11 +3101,6 @@
      "date": "2026-11-23",
      "tag": "Credit rating",
      "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_23112026203508_Intimation_to_SE_-_GTC_SP_Credit_Rating.pdf"
-    },
-    {
-     "date": "2026-11-04",
-     "tag": "Clarification",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_04112026100317_Reply_to_SEs_-_Rumour_Verification02112026.pdf"
     }
    ]
   }
@@ -3098,14 +3110,13 @@
  "ledger_counts": null,
  "events": [
   {
-   "id": "4bf9a6769df71236",
+   "id": "152ebc64e981448a",
    "symbol": "SUNPHARMA",
-   "kind": "move",
+   "kind": "flag",
    "date": "2026-12-18",
    "facts": {
-    "change_pct": 4.6168674698795265,
-    "times": 6.388898739998021,
-    "biggest_in_year": false
+    "tag": "Credit rating",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_18122026194647_Intimation_to_SE_SPIL_Organon_Moody_Credit_Rating.pdf"
    }
   }
  ]

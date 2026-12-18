@@ -1,6 +1,6 @@
 {
  "symbol": "RELIANCE",
- "generated_at": "2026-12-18T16:53:46Z",
+ "generated_at": "2026-12-18T23:01:06Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-18",
@@ -20,12 +20,6 @@
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-11",
-    1545.0,
-    4706197,
-    null
-   ],
    [
     "2025-12-12",
     1556.5,
@@ -1530,10 +1524,6 @@
  },
  "nifty": [
   [
-   "2025-12-11",
-   25898.55
-  ],
-  [
    "2025-12-12",
    26046.95
   ],
@@ -2646,6 +2636,16 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-18",
+   "filed_at": "2026-12-18T23:15:00+05:30",
+   "tag": "Expansion",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "Other Restructuring",
+   "subject": "This is to inform that Radisys Systems Equipment Trading (Shanghai) Co., Ltd. ( Radisys Shanghai ), a step-down subsidiary of the Company, had filed for voluntary dissolution and as per certificate received from China (Shanghai) Pilot Free Trade Zone Administration for Market Reg",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_18122026231440_SE18122026.pdf"
+  },
   {
    "date": "2026-12-17",
    "filed_at": "2026-12-17T08:20:00+05:30",
