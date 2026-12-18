@@ -1,20 +1,20 @@
 {
  "symbol": "MARUTI",
- "generated_at": "2026-12-18T09:58:52Z",
+ "generated_at": "2026-12-18T16:53:45Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-17",
-  "close": 13507.0,
-  "change": -93.0,
-  "change_pct": -0.6838235294117645,
+  "as_of": "2026-12-18",
+  "close": 13576.0,
+  "change": 69.0,
+  "change_pct": 0.5108462278818449,
   "high_52w": 17370.0,
   "low_52w": 10985.0,
-  "range_position": 0.39498825371965546,
-  "return_1y": -17.630198804732288,
-  "nifty_return_1y": -0.6131250593081283,
-  "delivery_20d": 44.784,
-  "delivery_avg": 50.99066666666667,
-  "delivery_sessions": 60
+  "range_position": 0.40579483163664837,
+  "return_1y": -16.859574989282866,
+  "nifty_return_1y": -0.33700618425716033,
+  "delivery_20d": 45.541000000000004,
+  "delivery_avg": 51.01196721311475,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     13507.0,
     220968,
     30.2
+   ],
+   [
+    "2026-12-18",
+    13576.0,
+    291999,
+    52.29
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-17",
    25660.25
+  ],
+  [
+   "2026-12-18",
+   25728.55
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 13451.1,
   "ttm_margin_pct": 6.460914185422199,
   "ttm_eps": 427.83,
-  "pe": 31.570951078699483,
+  "pe": 31.732230091391443,
   "pe_note": null,
-  "market_cap_cr": 424660.08,
+  "market_cap_cr": 426829.44,
   "revenue_yoy_pct": 26.004269770122,
   "pat_yoy_pct": -26.363093460734543,
   "net_npa_pct": null,
@@ -3013,9 +3023,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -17.630198804732288,
-    "nifty_return_1y": -0.6131250593081283,
-    "close": 13507.0,
+    "return_1y": -16.859574989282866,
+    "nifty_return_1y": -0.33700618425716033,
+    "close": 13576.0,
     "low_52w": 10985.0,
     "high_52w": 17370.0
    }
@@ -3024,8 +3034,8 @@
    "key": "delivery",
    "state": "lower",
    "facts": {
-    "recent": 44.784,
-    "usual": 50.99066666666667,
+    "recent": 45.541000000000004,
+    "usual": 51.01196721311475,
     "months": 3
    }
   },
