@@ -1,31 +1,25 @@
 {
  "symbol": "KPITTECH",
- "generated_at": "2026-12-18T23:00:48Z",
+ "generated_at": "2026-12-21T11:05:58Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-18",
-  "close": 567.6,
-  "change": 13.600000000000023,
-  "change_pct": 2.454873646209399,
+  "as_of": "2026-12-21",
+  "close": 561.75,
+  "change": -5.850000000000023,
+  "change_pct": -1.0306553911205163,
   "high_52w": 1242.7,
   "low_52w": 470.1,
-  "range_position": 0.12619725601863835,
-  "return_1y": -51.10268780151619,
-  "nifty_return_1y": -0.33700618425716033,
+  "range_position": 0.11862542065752003,
+  "return_1y": -54.127878490935814,
+  "nifty_return_1y": null,
   "delivery_20d": 30.754,
-  "delivery_avg": 32.35655737704918,
-  "delivery_sessions": 61
+  "delivery_avg": 32.388666666666666,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-12",
-    1237.9,
-    382004,
-    null
-   ],
    [
     "2025-12-15",
     1207.4,
@@ -1158,7 +1152,7 @@
     "2026-09-21",
     536.8,
     2223576,
-    30.43
+    null
    ],
    [
     "2026-09-22",
@@ -1519,14 +1513,16 @@
     567.6,
     2338541,
     47.81
+   ],
+   [
+    "2026-12-21",
+    561.75,
+    1312222,
+    null
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-12",
-   26046.95
-  ],
   [
    "2025-12-15",
    26027.3
@@ -2535,9 +2531,9 @@
   "ttm_pat_cr": 533.453,
   "ttm_margin_pct": 7.968622818500007,
   "ttm_eps": 19.5,
-  "pe": 29.107692307692307,
+  "pe": 28.807692307692307,
   "pe_note": null,
-  "market_cap_cr": 15470.16504,
+  "market_cap_cr": 15310.72095,
   "revenue_yoy_pct": 6.50338758124116,
   "pat_yoy_pct": -28.64206000461301,
   "net_npa_pct": null,
@@ -2762,9 +2758,9 @@
    "tag": "Other",
    "priority": 3,
    "worth_a_look": false,
-   "category": "Giving guarantees/indemnity/ becoming a surety for third party",
-   "subject": "KPIT Technologies Limited has informed the Exchange about Issue of Letter of Comfort in favor of KPIT Technologies (UK) Limited, a wholly-owned subsidiary of the Company.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_28102026132739_1_Outcome.pdf"
+   "category": "Sale or disposal",
+   "subject": "KPIT Technologies Limited has informed the Exchange that the Board of Directors of the Company approved the Strike-off of Somit Solutions Limited, wholly owned step-down subsidiary of the Company.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_28102026132555_1_Outcome.pdf"
   },
   {
    "date": "2026-10-28",
@@ -2772,9 +2768,9 @@
    "tag": "Other",
    "priority": 3,
    "worth_a_look": false,
-   "category": "Sale or disposal",
-   "subject": "KPIT Technologies Limited has informed the Exchange that the Board of Directors of the Company approved the Strike-off of Somit Solutions Limited, wholly owned step-down subsidiary of the Company.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_28102026132555_1_Outcome.pdf"
+   "category": "Giving guarantees/indemnity/ becoming a surety for third party",
+   "subject": "KPIT Technologies Limited has informed the Exchange about Issue of Letter of Comfort in favor of KPIT Technologies (UK) Limited, a wholly-owned subsidiary of the Company.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_28102026132739_1_Outcome.pdf"
   },
   {
    "date": "2026-10-28",
@@ -2815,26 +2811,6 @@
    "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "subject": "KPIT Technologies Limited has informed the Exchange about Post Earnings Conference Call of the Company is scheduled on Wednesday, October 28, 2026, at 17:30 Hrs. (IST). The details of the said call are enclosed",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_21102026173055_KPIT_Earnings_Call_Intimation_Signed.pdf"
-  },
-  {
-   "date": "2026-09-22",
-   "filed_at": "2026-09-22T20:07:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "KPIT Technologies Limited has informed the Exchange about Outcome",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_22092026200646_KPIT_JPM_Conference_outcome_signed.pdf"
-  },
-  {
-   "date": "2026-09-21",
-   "filed_at": "2026-09-21T21:51:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "KPIT Technologies Limited has informed the Exchange about Outcome",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_21092026214925_KPIT_Anand_Rathi_outcome_signed.pdf"
   }
  ],
  "routine": [
@@ -2878,9 +2854,9 @@
    "key": "price",
    "state": "low",
    "facts": {
-    "return_1y": -51.10268780151619,
-    "nifty_return_1y": -0.33700618425716033,
-    "close": 567.6,
+    "return_1y": -54.127878490935814,
+    "nifty_return_1y": null,
+    "close": 561.75,
     "low_52w": 470.1,
     "high_52w": 1242.7
    }
@@ -2890,7 +2866,7 @@
    "state": "usual",
    "facts": {
     "recent": 30.754,
-    "usual": 32.35655737704918,
+    "usual": 32.388666666666666,
     "months": 3
    }
   },

@@ -1,31 +1,25 @@
 {
  "symbol": "POLYCAB",
- "generated_at": "2026-12-18T23:01:02Z",
+ "generated_at": "2026-12-21T11:06:12Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-18",
-  "close": 7337.0,
-  "change": -94.5,
-  "change_pct": -1.2716140752203509,
+  "as_of": "2026-12-21",
+  "close": 7350.0,
+  "change": 13.0,
+  "change_pct": 0.17718413520513288,
   "high_52w": 10126.0,
   "low_52w": 6663.0,
-  "range_position": 0.19462893444989893,
-  "return_1y": 3.3525848711086104,
-  "nifty_return_1y": -0.33700618425716033,
+  "range_position": 0.1983829049956685,
+  "return_1y": -1.1963973652372673,
+  "nifty_return_1y": null,
   "delivery_20d": 51.4415,
-  "delivery_avg": 51.52688524590164,
-  "delivery_sessions": 61
+  "delivery_avg": 51.474000000000004,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-12",
-    7276.5,
-    158727,
-    null
-   ],
    [
     "2025-12-15",
     7339.5,
@@ -1158,7 +1152,7 @@
     "2026-09-21",
     8369.5,
     211821,
-    54.7
+    null
    ],
    [
     "2026-09-22",
@@ -1519,14 +1513,16 @@
     7337.0,
     254698,
     53.75
+   ],
+   [
+    "2026-12-21",
+    7350.0,
+    244506,
+    null
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-12",
-   26046.95
-  ],
   [
    "2025-12-15",
    26027.3
@@ -2535,9 +2531,9 @@
   "ttm_pat_cr": 3202.423,
   "ttm_margin_pct": 9.253087282649794,
   "ttm_eps": 209.91,
-  "pe": 34.95307512743557,
+  "pe": 35.01500643132771,
   "pe_note": null,
-  "market_cap_cr": 110562.7204,
+  "market_cap_cr": 110758.62,
   "revenue_yoy_pct": 52.82659465624941,
   "pat_yoy_pct": 42.86516229675925,
   "net_npa_pct": null,
@@ -2993,9 +2989,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": 3.3525848711086104,
-    "nifty_return_1y": -0.33700618425716033,
-    "close": 7337.0,
+    "return_1y": -1.1963973652372673,
+    "nifty_return_1y": null,
+    "close": 7350.0,
     "low_52w": 6663.0,
     "high_52w": 10126.0
    }
@@ -3005,7 +3001,7 @@
    "state": "usual",
    "facts": {
     "recent": 51.4415,
-    "usual": 51.52688524590164,
+    "usual": 51.474000000000004,
     "months": 3
    }
   },

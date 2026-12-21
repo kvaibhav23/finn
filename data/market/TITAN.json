@@ -1,31 +1,25 @@
 {
  "symbol": "TITAN",
- "generated_at": "2026-12-18T23:01:24Z",
+ "generated_at": "2026-12-21T11:06:35Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-18",
-  "close": 4662.6,
-  "change": -32.0,
-  "change_pct": -0.681634218037741,
+  "as_of": "2026-12-21",
+  "close": 4742.0,
+  "change": 79.39999999999964,
+  "change_pct": 1.7029125380688903,
   "high_52w": 5186.7,
   "low_52w": 3825.0,
-  "range_position": 0.6151134611147834,
-  "return_1y": 18.965121322685174,
-  "nifty_return_1y": -0.33700618425716033,
+  "range_position": 0.6734229272233239,
+  "return_1y": 20.65850741711408,
+  "nifty_return_1y": null,
   "delivery_20d": 52.754999999999995,
-  "delivery_avg": 54.45459016393443,
-  "delivery_sessions": 61
+  "delivery_avg": 54.531666666666666,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-12",
-    3880.2,
-    547866,
-    null
-   ],
    [
     "2025-12-15",
     3866.2,
@@ -1158,7 +1152,7 @@
     "2026-09-21",
     4875.0,
     665067,
-    49.83
+    null
    ],
    [
     "2026-09-22",
@@ -1519,14 +1513,16 @@
     4662.6,
     1025539,
     71.48
+   ],
+   [
+    "2026-12-21",
+    4742.0,
+    1253324,
+    null
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-12",
-   26046.95
-  ],
   [
    "2025-12-15",
    26027.3
@@ -2535,9 +2531,9 @@
   "ttm_pat_cr": 7032.73,
   "ttm_margin_pct": 7.457351600110279,
   "ttm_eps": 78.94999999999999,
-  "pe": 59.05763141228627,
+  "pe": 60.0633312222926,
   "pe_note": null,
-  "market_cap_cr": 413945.628,
+  "market_cap_cr": 420994.76,
   "revenue_yoy_pct": 10.088117489986658,
   "pat_yoy_pct": 113.63660714285713,
   "net_npa_pct": null,
@@ -2636,6 +2632,16 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-21",
+   "filed_at": "2026-12-21T15:13:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "Titan Company Limited has informed the Exchange about General Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_21122026151247_SEintimation21Dec2026.pdf"
+  },
   {
    "date": "2026-12-15",
    "filed_at": "2026-12-15T12:37:00+05:30",
@@ -2896,9 +2902,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": 18.965121322685174,
-    "nifty_return_1y": -0.33700618425716033,
-    "close": 4662.6,
+    "return_1y": 20.65850741711408,
+    "nifty_return_1y": null,
+    "close": 4742.0,
     "low_52w": 3825.0,
     "high_52w": 5186.7
    }
@@ -2908,7 +2914,7 @@
    "state": "usual",
    "facts": {
     "recent": 52.754999999999995,
-    "usual": 54.45459016393443,
+    "usual": 54.531666666666666,
     "months": 3
    }
   },

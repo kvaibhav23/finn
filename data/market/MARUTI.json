@@ -1,31 +1,25 @@
 {
  "symbol": "MARUTI",
- "generated_at": "2026-12-18T23:00:58Z",
+ "generated_at": "2026-12-21T11:06:08Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-18",
-  "close": 13576.0,
-  "change": 69.0,
-  "change_pct": 0.5108462278818449,
+  "as_of": "2026-12-21",
+  "close": 13639.0,
+  "change": 63.0,
+  "change_pct": 0.46405421331761065,
   "high_52w": 17370.0,
   "low_52w": 10985.0,
-  "range_position": 0.40579483163664837,
-  "return_1y": -16.859574989282866,
-  "nifty_return_1y": -0.33700618425716033,
+  "range_position": 0.41566170712607675,
+  "return_1y": -16.90629950042647,
+  "nifty_return_1y": null,
   "delivery_20d": 45.541000000000004,
-  "delivery_avg": 51.01196721311475,
-  "delivery_sessions": 61
+  "delivery_avg": 50.83983333333333,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-12",
-    16522.0,
-    404711,
-    null
-   ],
    [
     "2025-12-15",
     16415.0,
@@ -1158,7 +1152,7 @@
     "2026-09-21",
     12153.0,
     339171,
-    61.34
+    null
    ],
    [
     "2026-09-22",
@@ -1519,14 +1513,16 @@
     13576.0,
     291999,
     52.29
+   ],
+   [
+    "2026-12-21",
+    13639.0,
+    219352,
+    null
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-12",
-   26046.95
-  ],
   [
    "2025-12-15",
    26027.3
@@ -2535,9 +2531,9 @@
   "ttm_pat_cr": 13451.1,
   "ttm_margin_pct": 6.460914185422199,
   "ttm_eps": 427.83,
-  "pe": 31.732230091391443,
+  "pe": 31.879484842110184,
   "pe_note": null,
-  "market_cap_cr": 426829.44,
+  "market_cap_cr": 428810.16,
   "revenue_yoy_pct": 26.004269770122,
   "pat_yoy_pct": -26.363093460734543,
   "net_npa_pct": null,
@@ -2965,16 +2961,6 @@
    "category": "Press Release",
    "subject": "Maruti Suzuki India Limited has informed the Exchange regarding a press release dated September 24, 2026, titled \"Maruti Suzuki commissions its first green hydrogen plant at its Manesar facility in Haryana\".",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTI_24092026111220_STxIntimation_HydrogenPlant_24Sep2026.pdf"
-  },
-  {
-   "date": "2026-09-21",
-   "filed_at": "2026-09-21T14:37:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Maruti Suzuki India Limited has informed the Exchange about Schedule of meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTI_21092026143607_STxIntimation_InvestorCall_24Sep2026.pdf"
   }
  ],
  "routine": [
@@ -3013,9 +2999,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -16.859574989282866,
-    "nifty_return_1y": -0.33700618425716033,
-    "close": 13576.0,
+    "return_1y": -16.90629950042647,
+    "nifty_return_1y": null,
+    "close": 13639.0,
     "low_52w": 10985.0,
     "high_52w": 17370.0
    }
@@ -3025,7 +3011,7 @@
    "state": "lower",
    "facts": {
     "recent": 45.541000000000004,
-    "usual": 51.01196721311475,
+    "usual": 50.83983333333333,
     "months": 3
    }
   },

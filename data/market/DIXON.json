@@ -1,31 +1,25 @@
 {
  "symbol": "DIXON",
- "generated_at": "2026-12-18T23:00:17Z",
+ "generated_at": "2026-12-21T11:05:27Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-18",
-  "close": 12942.0,
-  "change": 262.0,
-  "change_pct": 2.0662460567823393,
+  "as_of": "2026-12-21",
+  "close": 12740.0,
+  "change": -202.0,
+  "change_pct": -1.5608097666512166,
   "high_52w": 15000.0,
   "low_52w": 9600.0,
-  "range_position": 0.6188888888888889,
-  "return_1y": -2.6844123618317117,
-  "nifty_return_1y": -0.33700618425716033,
+  "range_position": 0.5814814814814815,
+  "return_1y": -3.9794995477841377,
+  "nifty_return_1y": null,
   "delivery_20d": 31.803500000000003,
-  "delivery_avg": 34.815737704918035,
-  "delivery_sessions": 61
+  "delivery_avg": 34.818999999999996,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-12",
-    13379.0,
-    708140,
-    null
-   ],
    [
     "2025-12-15",
     13737.0,
@@ -1158,7 +1152,7 @@
     "2026-09-21",
     13350.0,
     219611,
-    34.62
+    null
    ],
    [
     "2026-09-22",
@@ -1519,14 +1513,16 @@
     12942.0,
     329526,
     52.33
+   ],
+   [
+    "2026-12-21",
+    12740.0,
+    289579,
+    null
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-12",
-   26046.95
-  ],
   [
    "2025-12-15",
    26027.3
@@ -2535,9 +2531,9 @@
   "ttm_pat_cr": 1747.23,
   "ttm_margin_pct": 2.98552373922226,
   "ttm_eps": 286.67,
-  "pe": 45.14598667457355,
+  "pe": 44.44134370530575,
   "pe_note": null,
-  "market_cap_cr": 79140.33,
+  "market_cap_cr": 77905.1,
   "revenue_yoy_pct": 46.70872646589979,
   "pat_yoy_pct": -44.90143489338876,
   "net_npa_pct": null,
@@ -3018,26 +3014,6 @@
    "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "subject": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst/ Institutional Investors Meet",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_23092026120111_InvestorMeetOutcome23092026.pdf"
-  },
-  {
-   "date": "2026-09-22",
-   "filed_at": "2026-09-22T10:56:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst/ Institutional Investors Meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_22092026105553_InvestorMeetOutcome22092026.pdf"
-  },
-  {
-   "date": "2026-09-21",
-   "filed_at": "2026-09-21T18:40:00+05:30",
-   "tag": "Expansion",
-   "priority": 1,
-   "worth_a_look": false,
-   "category": "Acquisition",
-   "subject": "Dixon Technologies (India) Limited has informed the Exchange about Acquisition",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_21092026184010_AcquisitionAdivistarFinal21092026.pdf"
   }
  ],
  "routine": [
@@ -3081,9 +3057,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -2.6844123618317117,
-    "nifty_return_1y": -0.33700618425716033,
-    "close": 12942.0,
+    "return_1y": -3.9794995477841377,
+    "nifty_return_1y": null,
+    "close": 12740.0,
     "low_52w": 9600.0,
     "high_52w": 15000.0
    }
@@ -3093,7 +3069,7 @@
    "state": "usual",
    "facts": {
     "recent": 31.803500000000003,
-    "usual": 34.815737704918035,
+    "usual": 34.818999999999996,
     "months": 3
    }
   },

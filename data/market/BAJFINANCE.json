@@ -1,31 +1,25 @@
 {
  "symbol": "BAJFINANCE",
- "generated_at": "2026-12-18T23:00:04Z",
+ "generated_at": "2026-12-21T11:05:12Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-18",
-  "close": 1088.0,
-  "change": 15.400000000000091,
-  "change_pct": 1.4357635651687684,
+  "as_of": "2026-12-21",
+  "close": 1085.0,
+  "change": -3.0,
+  "change_pct": -0.27573529411765163,
   "high_52w": 1176.4,
   "low_52w": 787.9,
-  "range_position": 0.7724581724581723,
-  "return_1y": 8.767369789063295,
-  "nifty_return_1y": -0.33700618425716033,
+  "range_position": 0.7647361647361646,
+  "return_1y": 7.606863036794609,
+  "nifty_return_1y": null,
   "delivery_20d": 60.6135,
-  "delivery_avg": 60.90377049180328,
-  "delivery_sessions": 61
+  "delivery_avg": 60.7575,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-12",
-    1017.3,
-    4381711,
-    null
-   ],
    [
     "2025-12-15",
     1012.7,
@@ -1158,7 +1152,7 @@
     "2026-09-21",
     1021.3,
     4170558,
-    69.68
+    null
    ],
    [
     "2026-09-22",
@@ -1519,14 +1513,16 @@
     1088.0,
     9315018,
     74.71
+   ],
+   [
+    "2026-12-21",
+    1085.0,
+    4212801,
+    null
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-12",
-   26046.95
-  ],
   [
    "2025-12-15",
    26027.3
@@ -2535,9 +2531,9 @@
   "ttm_pat_cr": 22066.48,
   "ttm_margin_pct": 24.37436693305645,
   "ttm_eps": 34.790000000000006,
-  "pe": 31.273354412187405,
+  "pe": 31.187122736418505,
   "pe_note": null,
-  "market_cap_cr": 677160.32,
+  "market_cap_cr": 675293.15,
   "revenue_yoy_pct": 21.643746685894683,
   "pat_yoy_pct": 28.67580480864067,
   "net_npa_pct": null,
@@ -2636,6 +2632,27 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-21",
+   "filed_at": "2026-12-21T15:04:00+05:30",
+   "tag": "Appointment",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "Appointment",
+   "subject": "Bajaj Finance Limited has informed the Exchange regarding Appointment of Rajeev Kumar as President - Credit Risk and Underwriting (Commercial Business) of the company w.e.f. December 21, 2026.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_21122026150354_Change_in_SMT_Appoitment_Rajeev_Kumar.pdf",
+   "profile": {
+    "page": 2,
+    "excerpt": "Shri Rajeev Kumar is a senior credit and risk professional with over 20 years of experience across HDFC Bank and State Bank of India. He has led large wholesale credit portfolios across Large Corporates, MSME, Large-ticket Infrastructure, Transportation and Healthcare Finance. During his tenure, he gained extensive experience in managing complex credit portfolios and driving robust underwriting frameworks. During his tenure at HDFC Bank, he held senior credit responsibilities, overseeing portfolios of approximately ₹2.5 lakh crore and ₹4.5 lakh crore.",
+    "name": "Shri Rajeev Kumar",
+    "role": "President - Credit Risk & Underwriting (Commercial Business)",
+    "effective": "21 December 2026",
+    "previous": [
+     "HDFC Bank",
+     "State Bank of India"
+    ]
+   }
+  },
   {
    "date": "2026-12-16",
    "filed_at": "2026-12-16T13:41:00+05:30",
@@ -2965,9 +2982,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": 8.767369789063295,
-    "nifty_return_1y": -0.33700618425716033,
-    "close": 1088.0,
+    "return_1y": 7.606863036794609,
+    "nifty_return_1y": null,
+    "close": 1085.0,
     "low_52w": 787.9,
     "high_52w": 1176.4
    }
@@ -2977,7 +2994,7 @@
    "state": "usual",
    "facts": {
     "recent": 60.6135,
-    "usual": 60.90377049180328,
+    "usual": 60.7575,
     "months": 3
    }
   },

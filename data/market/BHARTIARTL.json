@@ -1,31 +1,25 @@
 {
  "symbol": "BHARTIARTL",
- "generated_at": "2026-12-18T23:00:08Z",
+ "generated_at": "2026-12-21T11:05:19Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-18",
-  "close": 2002.4,
-  "change": -35.59999999999991,
-  "change_pct": -1.7468105986261029,
+  "as_of": "2026-12-21",
+  "close": 2016.9,
+  "change": 14.5,
+  "change_pct": 0.7241310427487102,
   "high_52w": 2172.9,
   "low_52w": 1726.3,
-  "range_position": 0.6182266009852218,
-  "return_1y": -4.282982791586997,
-  "nifty_return_1y": -0.33700618425716033,
+  "range_position": 0.6506941334527543,
+  "return_1y": -3.8518377270343573,
+  "nifty_return_1y": null,
   "delivery_20d": 62.9255,
-  "delivery_avg": 65.31459016393443,
-  "delivery_sessions": 61
+  "delivery_avg": 65.32783333333333,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-12",
-    2083.4,
-    2706420,
-    null
-   ],
    [
     "2025-12-15",
     2069.7,
@@ -1158,7 +1152,7 @@
     "2026-09-21",
     1830.2,
     9716580,
-    64.52
+    null
    ],
    [
     "2026-09-22",
@@ -1519,14 +1513,16 @@
     2002.4,
     16147158,
     68.07
+   ],
+   [
+    "2026-12-21",
+    2016.9,
+    5136735,
+    null
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-12",
-   26046.95
-  ],
   [
    "2025-12-15",
    26027.3
@@ -2535,9 +2531,9 @@
   "ttm_pat_cr": 38472.2,
   "ttm_margin_pct": 16.816139773600476,
   "ttm_eps": 50.78,
-  "pe": 39.43284757778653,
+  "pe": 39.71839306813706,
   "pe_note": null,
-  "market_cap_cr": 1249657.792,
+  "market_cap_cr": 1258706.952,
   "revenue_yoy_pct": 16.745676512213926,
   "pat_yoy_pct": 23.808202709575998,
   "net_npa_pct": null,
@@ -2935,26 +2931,6 @@
    "category": "Action(s) taken or orders passed",
    "subject": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_29092026172859_BhartiAirtel-Reg30disclosure.pdf"
-  },
-  {
-   "date": "2026-09-22",
-   "filed_at": "2026-09-22T11:00:00+05:30",
-   "tag": "Press release",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Press Release",
-   "subject": "Bharti Airtel Limited has informed the Exchange regarding a press release dated September 22, 2026, titled \"Airtel enhances its Postpaid Offering by adding Apple s newly expanded iCloud+ with Apple TV and Apple Arcade\".",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_22092026105601_BhartiAirtel_-_PressRelease.pdf"
-  },
-  {
-   "date": "2026-09-21",
-   "filed_at": "2026-09-21T11:42:00+05:30",
-   "tag": "Regulatory or legal",
-   "priority": 1,
-   "worth_a_look": true,
-   "category": "Action(s) taken or orders passed",
-   "subject": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_21092026114223_BhartiAirtelReg30disclosure.pdf"
   }
  ],
  "routine": [],
@@ -2991,9 +2967,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -4.282982791586997,
-    "nifty_return_1y": -0.33700618425716033,
-    "close": 2002.4,
+    "return_1y": -3.8518377270343573,
+    "nifty_return_1y": null,
+    "close": 2016.9,
     "low_52w": 1726.3,
     "high_52w": 2172.9
    }
@@ -3003,7 +2979,7 @@
    "state": "usual",
    "facts": {
     "recent": 62.9255,
-    "usual": 65.31459016393443,
+    "usual": 65.32783333333333,
     "months": 3
    }
   },
@@ -3011,7 +2987,7 @@
    "key": "filings",
    "state": "flagged",
    "facts": {
-    "count": 14,
+    "count": 13,
     "days": 90,
     "tags": [
      "Regulatory or legal"
@@ -3049,16 +3025,5 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": [
-  {
-   "id": "35855a3933542337",
-   "symbol": "BHARTIARTL",
-   "kind": "flag",
-   "date": "2026-12-18",
-   "facts": {
-    "tag": "Regulatory or legal",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_18122026120249_BhartiAirtelReg30discl_dec18.pdf"
-   }
-  }
- ]
+ "events": []
 }

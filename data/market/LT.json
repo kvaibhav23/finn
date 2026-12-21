@@ -1,31 +1,25 @@
 {
  "symbol": "LT",
- "generated_at": "2026-12-18T23:00:52Z",
+ "generated_at": "2026-12-21T11:06:03Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-18",
-  "close": 4324.8,
-  "change": 34.80000000000018,
-  "change_pct": 0.8111888111888232,
+  "as_of": "2026-12-21",
+  "close": 4290.0,
+  "change": -34.80000000000018,
+  "change_pct": -0.8046614872364133,
   "high_52w": 4440.0,
   "low_52w": 3288.1,
-  "range_position": 0.8999913186908588,
-  "return_1y": 7.285852496837109,
-  "nifty_return_1y": -0.33700618425716033,
+  "range_position": 0.8697803628787221,
+  "return_1y": 5.314839818338046,
+  "nifty_return_1y": null,
   "delivery_20d": 53.297000000000004,
-  "delivery_avg": 56.54409836065574,
-  "delivery_sessions": 61
+  "delivery_avg": 56.42666666666666,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-12",
-    4074.1,
-    2207898,
-    null
-   ],
    [
     "2025-12-15",
     4092.3,
@@ -1158,7 +1152,7 @@
     "2026-09-21",
     3904.8,
     947371,
-    63.59
+    null
    ],
    [
     "2026-09-22",
@@ -1519,14 +1513,16 @@
     4324.8,
     1996623,
     63.55
+   ],
+   [
+    "2026-12-21",
+    4290.0,
+    1479220,
+    null
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-12",
-   26046.95
-  ],
   [
    "2025-12-15",
    26027.3
@@ -2535,9 +2531,9 @@
   "ttm_pat_cr": 20894.89,
   "ttm_margin_pct": 6.944049245814789,
   "ttm_eps": 129.82,
-  "pe": 33.3138191341858,
+  "pe": 33.04575566168541,
   "pe_note": null,
-  "market_cap_cr": 595049.232,
+  "market_cap_cr": 590261.1,
   "revenue_yoy_pct": 15.836791646447313,
   "pat_yoy_pct": 27.172665299988672,
   "net_npa_pct": null,
@@ -2626,6 +2622,16 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-21",
+   "filed_at": "2026-12-21T14:39:00+05:30",
+   "tag": "Expansion",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "Amalgamation/Merger",
+   "subject": "Larsen & Toubro Limited has informed the Exchange about Scheme of Amalgamation - Notice to Equity Shareholders and Creditors of Larsen & Toubro Limited",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_21122026143807_SEIntimation211226.pdf"
+  },
   {
    "date": "2026-12-17",
    "filed_at": "2026-12-17T14:09:00+05:30",
@@ -2971,9 +2977,9 @@
    "key": "price",
    "state": "high",
    "facts": {
-    "return_1y": 7.285852496837109,
-    "nifty_return_1y": -0.33700618425716033,
-    "close": 4324.8,
+    "return_1y": 5.314839818338046,
+    "nifty_return_1y": null,
+    "close": 4290.0,
     "low_52w": 3288.1,
     "high_52w": 4440.0
    }
@@ -2983,7 +2989,7 @@
    "state": "usual",
    "facts": {
     "recent": 53.297000000000004,
-    "usual": 56.54409836065574,
+    "usual": 56.42666666666666,
     "months": 3
    }
   },

@@ -1,31 +1,25 @@
 {
  "symbol": "RELIANCE",
- "generated_at": "2026-12-18T23:01:06Z",
+ "generated_at": "2026-12-21T11:06:17Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-18",
-  "close": 1246.0,
-  "change": 2.0,
-  "change_pct": 0.1607717041800738,
+  "as_of": "2026-12-21",
+  "close": 1235.5,
+  "change": -10.5,
+  "change_pct": -0.8426966292134797,
   "high_52w": 1611.8,
   "low_52w": 1152.2,
-  "range_position": 0.20409051348999124,
-  "return_1y": -19.32141932141933,
-  "nifty_return_1y": -0.33700618425716033,
+  "range_position": 0.18124456048738027,
+  "return_1y": -21.059357229569986,
+  "nifty_return_1y": null,
   "delivery_20d": 50.709,
-  "delivery_avg": 53.17737704918033,
-  "delivery_sessions": 61
+  "delivery_avg": 52.9875,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-12",
-    1556.5,
-    5106655,
-    null
-   ],
    [
     "2025-12-15",
     1556.2,
@@ -1158,7 +1152,7 @@
     "2026-09-21",
     1247.4,
     10007218,
-    64.57
+    null
    ],
    [
     "2026-09-22",
@@ -1519,14 +1513,16 @@
     1246.0,
     14151721,
     59.18
+   ],
+   [
+    "2026-12-21",
+    1235.5,
+    11049162,
+    null
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-12",
-   26046.95
-  ],
   [
    "2025-12-15",
    26027.3
@@ -2535,9 +2531,9 @@
   "ttm_pat_cr": 95625.0,
   "ttm_margin_pct": 7.8844650684186055,
   "ttm_eps": 60.67999999999999,
-  "pe": 20.533948582729074,
+  "pe": 20.360909690177984,
   "pe_note": null,
-  "market_cap_cr": 1686211.8,
+  "market_cap_cr": 1672002.15,
   "revenue_yoy_pct": 28.568393730349406,
   "pat_yoy_pct": 33.758826724606195,
   "net_npa_pct": null,
@@ -2814,7 +2810,7 @@
    "worth_a_look": false,
    "category": "Outcome of Board Meeting",
    "subject": "In continuation of our letter dated October 27, 2026, we wish to inform you that the Board of Directors of the Company, at its meeting held today, has, inter alia:1. approved the unaudited Financial Results (Consolidated and Standalone) for the quarter and half year ended Septemb",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_30102026193935_SE_30102026_Results.pdf"
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_30102026193952_SE_30102026_Results.pdf"
   },
   {
    "date": "2026-10-30",
@@ -2824,7 +2820,7 @@
    "worth_a_look": false,
    "category": "Outcome of Board Meeting",
    "subject": "In continuation of our letter dated October 27, 2026, we wish to inform you that the Board of Directors of the Company, at its meeting held today, has, inter alia:1. approved the unaudited Financial Results (Consolidated and Standalone) for the quarter and half year ended Septemb",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_30102026193952_SE_30102026_Results.pdf"
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_30102026193935_SE_30102026_Results.pdf"
   },
   {
    "date": "2026-10-29",
@@ -2965,26 +2961,6 @@
    "category": "Updates",
    "subject": "This is further to the disclosure dated September 17, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - CITIC CLSA Investors' Forum 2026 and no unpublished price sensitive information was shared/disc",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_23092026184956_SE_23092026.pdf"
-  },
-  {
-   "date": "2026-09-21",
-   "filed_at": "2026-09-21T19:11:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Updates",
-   "subject": "This is further to the disclosure dated September 16, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - J.P. Morgan India Conference 2026 and no unpublished price sensitive information was shared/dis",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_21092026191054_SE_21092026_.pdf"
-  },
-  {
-   "date": "2026-09-21",
-   "filed_at": "2026-09-21T19:05:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Please note that the Company executives will be participating in the Institutional Investors' Meeting - BofA Asia Pacific Conference 2026, scheduled to be held on September 24, 2026 at Hong Kong. It is expected that the meeting with the investors will be on one-on-one basis.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_21092026190211_SE_21092026.pdf"
   }
  ],
  "routine": [],
@@ -3021,9 +2997,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -19.32141932141933,
-    "nifty_return_1y": -0.33700618425716033,
-    "close": 1246.0,
+    "return_1y": -21.059357229569986,
+    "nifty_return_1y": null,
+    "close": 1235.5,
     "low_52w": 1152.2,
     "high_52w": 1611.8
    }
@@ -3033,7 +3009,7 @@
    "state": "usual",
    "facts": {
     "recent": 50.709,
-    "usual": 53.17737704918033,
+    "usual": 52.9875,
     "months": 3
    }
   },
