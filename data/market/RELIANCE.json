@@ -1,6 +1,6 @@
 {
  "symbol": "RELIANCE",
- "generated_at": "2026-12-21T11:06:17Z",
+ "generated_at": "2026-12-21T20:25:35Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-21",
@@ -11,9 +11,9 @@
   "low_52w": 1152.2,
   "range_position": 0.18124456048738027,
   "return_1y": -21.059357229569986,
-  "nifty_return_1y": null,
-  "delivery_20d": 50.709,
-  "delivery_avg": 52.9875,
+  "nifty_return_1y": -1.5552791299525581,
+  "delivery_20d": 51.4905,
+  "delivery_avg": 53.11216666666667,
   "delivery_sessions": 60
  },
  "prices": {
@@ -1158,7 +1158,7 @@
     "2026-09-22",
     1240.4,
     10684376,
-    57.18
+    null
    ],
    [
     "2026-09-23",
@@ -1518,7 +1518,7 @@
     "2026-12-21",
     1235.5,
     11049162,
-    null
+    64.66
    ]
   ]
  },
@@ -2518,6 +2518,10 @@
   [
    "2026-12-18",
    25728.55
+  ],
+  [
+   "2026-12-21",
+   25562.55
   ]
  ],
  "results": {
@@ -2951,16 +2955,6 @@
    "category": "Updates",
    "subject": "This is further to the disclosure dated September 21, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - BofA Asia Pacific Conference 2026 and no unpublished price sensitive information was shared/dis",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_24092026192411_SE_24092026.pdf"
-  },
-  {
-   "date": "2026-09-23",
-   "filed_at": "2026-09-23T18:51:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Updates",
-   "subject": "This is further to the disclosure dated September 17, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - CITIC CLSA Investors' Forum 2026 and no unpublished price sensitive information was shared/disc",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_23092026184956_SE_23092026.pdf"
   }
  ],
  "routine": [],
@@ -2998,7 +2992,7 @@
    "state": "middle",
    "facts": {
     "return_1y": -21.059357229569986,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -1.5552791299525581,
     "close": 1235.5,
     "low_52w": 1152.2,
     "high_52w": 1611.8
@@ -3008,8 +3002,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 50.709,
-    "usual": 52.9875,
+    "recent": 51.4905,
+    "usual": 53.11216666666667,
     "months": 3
    }
   },

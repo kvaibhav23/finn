@@ -1,6 +1,6 @@
 {
  "symbol": "TCS",
- "generated_at": "2026-12-21T11:06:30Z",
+ "generated_at": "2026-12-21T20:25:48Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-21",
@@ -11,9 +11,9 @@
   "low_52w": 1976.8,
   "range_position": 0.390984561607923,
   "return_1y": -23.409506398537484,
-  "nifty_return_1y": null,
-  "delivery_20d": 44.8215,
-  "delivery_avg": 47.3625,
+  "nifty_return_1y": -1.5552791299525581,
+  "delivery_20d": 45.8175,
+  "delivery_avg": 47.21183333333333,
   "delivery_sessions": 60
  },
  "prices": {
@@ -1158,7 +1158,7 @@
     "2026-09-22",
     2105.0,
     3641623,
-    55.0
+    null
    ],
    [
     "2026-09-23",
@@ -1518,7 +1518,7 @@
     "2026-12-21",
     2513.7,
     3171974,
-    null
+    45.96
    ]
   ]
  },
@@ -2518,6 +2518,10 @@
   [
    "2026-12-18",
    25728.55
+  ],
+  [
+   "2026-12-21",
+   25562.55
   ]
  ],
  "results": {
@@ -2911,16 +2915,6 @@
    "category": "Outcome of Board Meeting",
    "subject": "Tata Consultancy Services Limited has informed the Exchange regarding Outcome of Meeting of Investment Committee, as empowered by the Board, held on October 01, 2026.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_01102026182634_Signed_SE_Letter.pdf"
-  },
-  {
-   "date": "2026-09-23",
-   "filed_at": "2026-09-23T13:30:00+05:30",
-   "tag": "Press release",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Updates",
-   "subject": "Tata Consultancy Services Limited has informed the Exchange regarding 'Press Release - TCS renews title partnership with Jaguar TCS Racing and expands role as official AI partner ahead of Formula E's GEN4 era'.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_23092026132301_PR_23Sep26_signed.pdf"
   }
  ],
  "routine": [],
@@ -2968,7 +2962,7 @@
    "state": "middle",
    "facts": {
     "return_1y": -23.409506398537484,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -1.5552791299525581,
     "close": 2513.7,
     "low_52w": 1976.8,
     "high_52w": 3350.0
@@ -2978,8 +2972,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 44.8215,
-    "usual": 47.3625,
+    "recent": 45.8175,
+    "usual": 47.21183333333333,
     "months": 3
    }
   },

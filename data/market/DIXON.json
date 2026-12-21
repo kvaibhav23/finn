@@ -1,6 +1,6 @@
 {
  "symbol": "DIXON",
- "generated_at": "2026-12-21T11:05:27Z",
+ "generated_at": "2026-12-21T20:24:46Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-21",
@@ -11,9 +11,9 @@
   "low_52w": 9600.0,
   "range_position": 0.5814814814814815,
   "return_1y": -3.9794995477841377,
-  "nifty_return_1y": null,
-  "delivery_20d": 31.803500000000003,
-  "delivery_avg": 34.818999999999996,
+  "nifty_return_1y": -1.5552791299525581,
+  "delivery_20d": 32.3135,
+  "delivery_avg": 34.885666666666665,
   "delivery_sessions": 60
  },
  "prices": {
@@ -1158,7 +1158,7 @@
     "2026-09-22",
     13084.0,
     400815,
-    33.37
+    null
    ],
    [
     "2026-09-23",
@@ -1518,7 +1518,7 @@
     "2026-12-21",
     12740.0,
     289579,
-    null
+    37.37
    ]
   ]
  },
@@ -2518,6 +2518,10 @@
   [
    "2026-12-18",
    25728.55
+  ],
+  [
+   "2026-12-21",
+   25562.55
   ]
  ],
  "results": {
@@ -3004,16 +3008,6 @@
    "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "subject": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst/ Institutional Investors Meet",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_24092026105936_InvestorMeetOutcome24092026.pdf"
-  },
-  {
-   "date": "2026-09-23",
-   "filed_at": "2026-09-23T12:01:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst/ Institutional Investors Meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_23092026120111_InvestorMeetOutcome23092026.pdf"
   }
  ],
  "routine": [
@@ -3058,7 +3052,7 @@
    "state": "middle",
    "facts": {
     "return_1y": -3.9794995477841377,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -1.5552791299525581,
     "close": 12740.0,
     "low_52w": 9600.0,
     "high_52w": 15000.0
@@ -3068,8 +3062,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 31.803500000000003,
-    "usual": 34.818999999999996,
+    "recent": 32.3135,
+    "usual": 34.885666666666665,
     "months": 3
    }
   },
