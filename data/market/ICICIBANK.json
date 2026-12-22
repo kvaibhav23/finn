@@ -1,6 +1,6 @@
 {
  "symbol": "ICICIBANK",
- "generated_at": "2026-12-22T18:11:19Z",
+ "generated_at": "2026-12-22T23:56:55Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-22",
@@ -13,19 +13,13 @@
   "return_1y": 18.37778589696748,
   "nifty_return_1y": -2.702083110452236,
   "delivery_20d": 55.338499999999996,
-  "delivery_avg": 60.063770491803275,
-  "delivery_sessions": 61
+  "delivery_avg": 60.0795,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-15",
-    1365.2,
-    5342530,
-    null
-   ],
    [
     "2025-12-16",
     1366.0,
@@ -1164,7 +1158,7 @@
     "2026-09-23",
     1340.0,
     4758314,
-    59.12
+    null
    ],
    [
     "2026-09-24",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-15",
-   26027.3
-  ],
   [
    "2025-12-16",
    25860.1
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-22",
+   "filed_at": "2026-12-22T10:30:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "ESOP/ESOS/ESPS",
+   "subject": "ICICI Bank Limited has informed the Exchange regarding Allotment of 575625 Shares.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_22122026103019_Lettertoexchange.pdf"
+  },
+  {
    "date": "2026-12-18",
    "filed_at": "2026-12-18T17:52:00+05:30",
    "tag": "Other",
@@ -3095,19 +3095,10 @@
    "category": "Updates",
    "subject": "ICICI Bank Limited has informed the Exchange regarding 'Disclosure under Regulation 30 of the SEBI( Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_25092026233756_NSEBSE_250922026.pdf"
-  },
-  {
-   "date": "2026-09-24",
-   "filed_at": "2026-09-24T12:07:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "ESOP/ESOS/ESPS",
-   "subject": "ICICI Bank Limited has informed the Exchange regarding Allotment of 284605 Shares.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICIBANK1_24092026120542_Lettertoexchange.pdf"
   }
  ],
  "routine": [
+  "2026-12-22T16:23:00+05:30",
   "2026-12-04T16:17:00+05:30"
  ],
  "calls": [
@@ -3155,7 +3146,7 @@
    "state": "usual",
    "facts": {
     "recent": 55.338499999999996,
-    "usual": 60.063770491803275,
+    "usual": 60.0795,
     "months": 3
    }
   },

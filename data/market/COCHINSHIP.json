@@ -1,6 +1,6 @@
 {
  "symbol": "COCHINSHIP",
- "generated_at": "2026-12-22T18:11:19Z",
+ "generated_at": "2026-12-22T23:56:33Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-22",
@@ -13,19 +13,13 @@
   "return_1y": -34.95168937166176,
   "nifty_return_1y": -2.702083110452236,
   "delivery_20d": 34.087,
-  "delivery_avg": 36.53426229508197,
-  "delivery_sessions": 61
+  "delivery_avg": 36.46783333333334,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-15",
-    1587.6,
-    287603,
-    null
-   ],
    [
     "2025-12-16",
     1560.4,
@@ -1164,7 +1158,7 @@
     "2026-09-23",
     1370.0,
     402906,
-    40.52
+    null
    ],
    [
     "2026-09-24",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-15",
-   26027.3
-  ],
   [
    "2025-12-16",
    25860.1
@@ -2795,16 +2785,6 @@
    "category": "Shareholders meeting",
    "subject": "Cochin Shipyard Limited has informed the Exchange regarding Proceedings of Annual General Meeting held on September 29, 2026",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/Aswi4739_29092026150133_SE_Intimation_sd.pdf"
-  },
-  {
-   "date": "2026-09-24",
-   "filed_at": "2026-09-24T15:38:00+05:30",
-   "tag": "Expansion",
-   "priority": 1,
-   "worth_a_look": false,
-   "category": "Acquisition",
-   "subject": "Cochin Shipyard Limited has informed the Exchange about Disclosure pursuant to Regulation 30 of the SEBI LODR Regulations",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/Aswi4739_24092026153822_SE_Intimation_sd.pdf"
   }
  ],
  "routine": [],
@@ -2838,7 +2818,7 @@
    "state": "usual",
    "facts": {
     "recent": 34.087,
-    "usual": 36.53426229508197,
+    "usual": 36.46783333333334,
     "months": 3
    }
   },

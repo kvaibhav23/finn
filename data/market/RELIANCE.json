@@ -1,6 +1,6 @@
 {
  "symbol": "RELIANCE",
- "generated_at": "2026-12-22T18:11:21Z",
+ "generated_at": "2026-12-22T23:57:27Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-22",
@@ -13,19 +13,13 @@
   "return_1y": -21.607210867081385,
   "nifty_return_1y": -2.702083110452236,
   "delivery_20d": 50.658,
-  "delivery_avg": 52.852295081967206,
-  "delivery_sessions": 61
+  "delivery_avg": 52.620666666666665,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-15",
-    1556.2,
-    5774543,
-    null
-   ],
    [
     "2025-12-16",
     1542.3,
@@ -1164,7 +1158,7 @@
     "2026-09-23",
     1248.0,
     8352048,
-    66.75
+    null
    ],
    [
     "2026-09-24",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-15",
-   26027.3
-  ],
   [
    "2025-12-16",
    25860.1
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-22",
+   "filed_at": "2026-12-22T21:35:00+05:30",
+   "tag": "Credit rating",
+   "priority": 1,
+   "worth_a_look": true,
+   "category": "Credit Rating",
+   "subject": "Reliance Industries Limited has informed the Exchange about Credit Rating",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/Bparekh_22122026213401_RIL_SELetter_22122026.pdf"
+  },
+  {
    "date": "2026-12-18",
    "filed_at": "2026-12-18T23:15:00+05:30",
    "tag": "Expansion",
@@ -2955,16 +2955,6 @@
    "category": "Credit Rating",
    "subject": "Reliance Industries Limited has informed the Exchange about Credit Rating",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/PVIVINMA_25092026220844_SE_CARE_and_CRISIL.pdf"
-  },
-  {
-   "date": "2026-09-24",
-   "filed_at": "2026-09-24T19:24:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Updates",
-   "subject": "This is further to the disclosure dated September 21, 2026 made by the Company. We wish to inform you that the Company executives participated in the Institutional Investors' Meeting - BofA Asia Pacific Conference 2026 and no unpublished price sensitive information was shared/dis",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_24092026192411_SE_24092026.pdf"
   }
  ],
  "routine": [],
@@ -3013,7 +3003,7 @@
    "state": "usual",
    "facts": {
     "recent": 50.658,
-    "usual": 52.852295081967206,
+    "usual": 52.620666666666665,
     "months": 3
    }
   },
@@ -3021,14 +3011,19 @@
    "key": "filings",
    "state": "flagged",
    "facts": {
-    "count": 7,
+    "count": 8,
     "days": 90,
     "tags": [
-     "Regulatory or legal",
-     "Credit rating"
+     "Credit rating",
+     "Regulatory or legal"
     ]
    },
    "items": [
+    {
+     "date": "2026-12-22",
+     "tag": "Credit rating",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/Bparekh_22122026213401_RIL_SELetter_22122026.pdf"
+    },
     {
      "date": "2026-12-11",
      "tag": "Regulatory or legal",
@@ -3048,11 +3043,6 @@
      "date": "2026-10-21",
      "tag": "Credit rating",
      "pdf_url": "https://nsearchives.nseindia.in/corporate/PVIVINMA_21102026204310_SE_ICRA.pdf"
-    },
-    {
-     "date": "2026-10-07",
-     "tag": "Regulatory or legal",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/PVIVINMA_07102026223504_RIL_SEletter07102026.pdf"
     }
    ]
   }
@@ -3060,5 +3050,16 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": []
+ "events": [
+  {
+   "id": "faa4ed8eceea8255",
+   "symbol": "RELIANCE",
+   "kind": "flag",
+   "date": "2026-12-22",
+   "facts": {
+    "tag": "Credit rating",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/Bparekh_22122026213401_RIL_SELetter_22122026.pdf"
+   }
+  }
+ ]
 }

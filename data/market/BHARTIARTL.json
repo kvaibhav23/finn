@@ -1,6 +1,6 @@
 {
  "symbol": "BHARTIARTL",
- "generated_at": "2026-12-22T18:11:19Z",
+ "generated_at": "2026-12-22T23:56:28Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-22",
@@ -13,19 +13,13 @@
   "return_1y": -7.338424287576828,
   "nifty_return_1y": -2.702083110452236,
   "delivery_20d": 62.79299999999999,
-  "delivery_avg": 65.46672131147541,
-  "delivery_sessions": 61
+  "delivery_avg": 65.32966666666667,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-15",
-    2069.7,
-    3233614,
-    null
-   ],
    [
     "2025-12-16",
     2102.0,
@@ -1164,7 +1158,7 @@
     "2026-09-23",
     1833.2,
     3698253,
-    73.69
+    null
    ],
    [
     "2026-09-24",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-15",
-   26027.3
-  ],
   [
    "2025-12-16",
    25860.1
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-22",
+   "filed_at": "2026-12-22T11:33:00+05:30",
+   "tag": "Press release",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Press Release",
+   "subject": "Bharti Airtel Limited has informed the Exchange regarding a press release dated December 22, 2026, titled \"Airtel launches virtual IPTV service, eliminating the need for a set-top box\".",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_22122026113333_BhartiAirtelSTXdisclosure.pdf"
+  },
+  {
    "date": "2026-12-18",
    "filed_at": "2026-12-18T12:03:00+05:30",
    "tag": "Regulatory or legal",
@@ -2993,7 +2993,7 @@
    "state": "usual",
    "facts": {
     "recent": 62.79299999999999,
-    "usual": 65.46672131147541,
+    "usual": 65.32966666666667,
     "months": 3
    }
   },

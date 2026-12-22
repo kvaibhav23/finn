@@ -1,6 +1,6 @@
 {
  "symbol": "DIXON",
- "generated_at": "2026-12-22T18:11:19Z",
+ "generated_at": "2026-12-22T23:56:37Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-22",
@@ -13,19 +13,13 @@
   "return_1y": -1.8684312962242156,
   "nifty_return_1y": -2.702083110452236,
   "delivery_20d": 32.279,
-  "delivery_avg": 34.81426229508197,
-  "delivery_sessions": 61
+  "delivery_avg": 34.89183333333334,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-15",
-    13737.0,
-    567800,
-    null
-   ],
    [
     "2025-12-16",
     13628.0,
@@ -1164,7 +1158,7 @@
     "2026-09-23",
     13200.0,
     191704,
-    30.16
+    null
    ],
    [
     "2026-09-24",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-15",
-   26027.3
-  ],
   [
    "2025-12-16",
    25860.1
@@ -3008,16 +2998,6 @@
    "category": "Shareholders meeting",
    "subject": "Proceeding of 33rd AGM of Dixon Technologies (India) Limited held on 28th September, 2026.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_28092026192515_Proceedingsof33rdAGM28092026.pdf"
-  },
-  {
-   "date": "2026-09-24",
-   "filed_at": "2026-09-24T10:59:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst/ Institutional Investors Meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_24092026105936_InvestorMeetOutcome24092026.pdf"
   }
  ],
  "routine": [
@@ -3073,7 +3053,7 @@
    "state": "usual",
    "facts": {
     "recent": 32.279,
-    "usual": 34.81426229508197,
+    "usual": 34.89183333333334,
     "months": 3
    }
   },

@@ -1,6 +1,6 @@
 {
  "symbol": "LT",
- "generated_at": "2026-12-22T18:11:20Z",
+ "generated_at": "2026-12-22T23:57:12Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-22",
@@ -13,19 +13,13 @@
   "return_1y": 4.582064630193505,
   "nifty_return_1y": -2.702083110452236,
   "delivery_20d": 54.334500000000006,
-  "delivery_avg": 56.7372131147541,
-  "delivery_sessions": 61
+  "delivery_avg": 56.69166666666667,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-15",
-    4092.3,
-    1064975,
-    null
-   ],
    [
     "2025-12-16",
     4063.8,
@@ -1164,7 +1158,7 @@
     "2026-09-23",
     3929.9,
     945462,
-    59.47
+    null
    ],
    [
     "2026-09-24",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-15",
-   26027.3
-  ],
   [
    "2025-12-16",
    25860.1
@@ -2637,6 +2627,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-22",
+   "filed_at": "2026-12-22T17:16:00+05:30",
+   "tag": "Expansion",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "Acquisition",
+   "subject": "Larsen & Toubro Limited has informed the Exchange about Acquisition",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/AB_22122026171520_Reg30IntimationSPA.pdf"
+  },
+  {
    "date": "2026-12-21",
    "filed_at": "2026-12-21T14:39:00+05:30",
    "tag": "Expansion",
@@ -3003,7 +3003,7 @@
    "state": "usual",
    "facts": {
     "recent": 54.334500000000006,
-    "usual": 56.7372131147541,
+    "usual": 56.69166666666667,
     "months": 3
    }
   },
