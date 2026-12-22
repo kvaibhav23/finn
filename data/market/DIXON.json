@@ -1,20 +1,20 @@
 {
  "symbol": "DIXON",
- "generated_at": "2026-12-22T10:40:43Z",
+ "generated_at": "2026-12-22T18:11:19Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-21",
-  "close": 12740.0,
-  "change": -202.0,
-  "change_pct": -1.5608097666512166,
+  "as_of": "2026-12-22",
+  "close": 12605.0,
+  "change": -135.0,
+  "change_pct": -1.0596546310832067,
   "high_52w": 15000.0,
   "low_52w": 9600.0,
-  "range_position": 0.5814814814814815,
-  "return_1y": -3.9794995477841377,
-  "nifty_return_1y": -1.5552791299525581,
-  "delivery_20d": 32.3135,
-  "delivery_avg": 34.885666666666665,
-  "delivery_sessions": 60
+  "range_position": 0.5564814814814815,
+  "return_1y": -1.8684312962242156,
+  "nifty_return_1y": -2.702083110452236,
+  "delivery_20d": 32.279,
+  "delivery_avg": 34.81426229508197,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     12740.0,
     289579,
     37.37
+   ],
+   [
+    "2026-12-22",
+    12605.0,
+    192560,
+    30.53
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-21",
    25562.55
+  ],
+  [
+   "2026-12-22",
+   25465.2
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 1747.23,
   "ttm_margin_pct": 2.98552373922226,
   "ttm_eps": 286.67,
-  "pe": 44.44134370530575,
+  "pe": 43.970418948616874,
   "pe_note": null,
-  "market_cap_cr": 77905.1,
+  "market_cap_cr": 77079.575,
   "revenue_yoy_pct": 46.70872646589979,
   "pat_yoy_pct": -44.90143489338876,
   "net_npa_pct": null,
@@ -3051,9 +3061,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -3.9794995477841377,
-    "nifty_return_1y": -1.5552791299525581,
-    "close": 12740.0,
+    "return_1y": -1.8684312962242156,
+    "nifty_return_1y": -2.702083110452236,
+    "close": 12605.0,
     "low_52w": 9600.0,
     "high_52w": 15000.0
    }
@@ -3062,8 +3072,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 32.3135,
-    "usual": 34.885666666666665,
+    "recent": 32.279,
+    "usual": 34.81426229508197,
     "months": 3
    }
   },

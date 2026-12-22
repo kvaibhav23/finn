@@ -1,20 +1,20 @@
 {
  "symbol": "ASIANPAINT",
- "generated_at": "2026-12-22T10:40:42Z",
+ "generated_at": "2026-12-22T18:11:18Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-21",
-  "close": 2550.0,
-  "change": 13.300000000000182,
-  "change_pct": 0.524303228604106,
+  "as_of": "2026-12-22",
+  "close": 2485.0,
+  "change": -65.0,
+  "change_pct": -2.5490196078431393,
   "high_52w": 2914.5,
   "low_52w": 2115.0,
-  "range_position": 0.5440900562851783,
-  "return_1y": -8.925318761384338,
-  "nifty_return_1y": -1.5552791299525581,
-  "delivery_20d": 53.721000000000004,
-  "delivery_avg": 53.908166666666666,
-  "delivery_sessions": 60
+  "range_position": 0.4627892432770482,
+  "return_1y": -11.490240775039172,
+  "nifty_return_1y": -2.702083110452236,
+  "delivery_20d": 53.5395,
+  "delivery_avg": 53.896229508196726,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     2550.0,
     663060,
     55.97
+   ],
+   [
+    "2026-12-22",
+    2485.0,
+    503655,
+    53.18
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-21",
    25562.55
+  ],
+  [
+   "2026-12-22",
+   25465.2
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 4904.21,
   "ttm_margin_pct": 12.694627301546872,
   "ttm_eps": 50.46000000000001,
-  "pe": 50.53507728894173,
+  "pe": 49.24692826000792,
   "pe_note": null,
-  "market_cap_cr": 244596.0,
+  "market_cap_cr": 238361.2,
   "revenue_yoy_pct": 16.94050241054379,
   "pat_yoy_pct": 6.591830922286723,
   "net_npa_pct": null,
@@ -2892,8 +2902,31 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_03112026182217_Stock_exchange_intimation_Transcript_Q2FY26.pdf"
   }
  ],
- "move": null,
+ "move": {
+  "date": "2026-12-22",
+  "change_pct": -2.5490196078431393,
+  "typical_pct": 0.8359887535145383,
+  "times": 3.049107535390798,
+  "volume_x": 0.5545566697888453,
+  "biggest_in_year": false,
+  "nifty_change_pct": -0.38083055094267904,
+  "filings": []
+ },
  "signals": [
+  {
+   "key": "move",
+   "state": "down",
+   "facts": {
+    "date": "2026-12-22",
+    "change_pct": -2.5490196078431393,
+    "typical_pct": 0.8359887535145383,
+    "times": 3.049107535390798,
+    "volume_x": 0.5545566697888453,
+    "biggest_in_year": false,
+    "nifty_change_pct": -0.38083055094267904
+   },
+   "items": []
+  },
   {
    "key": "track",
    "state": "enough",
@@ -2908,9 +2941,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -8.925318761384338,
-    "nifty_return_1y": -1.5552791299525581,
-    "close": 2550.0,
+    "return_1y": -11.490240775039172,
+    "nifty_return_1y": -2.702083110452236,
+    "close": 2485.0,
     "low_52w": 2115.0,
     "high_52w": 2914.5
    }
@@ -2919,8 +2952,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 53.721000000000004,
-    "usual": 53.908166666666666,
+    "recent": 53.5395,
+    "usual": 53.896229508196726,
     "months": 3
    }
   },
@@ -2945,5 +2978,17 @@
   "Dropped": 1,
   "On track": 1
  },
- "events": []
+ "events": [
+  {
+   "id": "dde1c468955b2695",
+   "symbol": "ASIANPAINT",
+   "kind": "move",
+   "date": "2026-12-22",
+   "facts": {
+    "change_pct": -2.5490196078431393,
+    "times": 3.049107535390798,
+    "biggest_in_year": false
+   }
+  }
+ ]
 }

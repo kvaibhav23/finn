@@ -1,20 +1,20 @@
 {
  "symbol": "SUNPHARMA",
- "generated_at": "2026-12-22T10:40:45Z",
+ "generated_at": "2026-12-22T18:11:21Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-21",
-  "close": 2160.0,
-  "change": -10.800000000000182,
-  "change_pct": -0.4975124378109541,
+  "as_of": "2026-12-22",
+  "close": 2150.0,
+  "change": -10.0,
+  "change_pct": -0.462962962962965,
   "high_52w": 2182.2,
   "low_52w": 1583.7,
-  "range_position": 0.9629072681704264,
-  "return_1y": 23.78932890136969,
-  "nifty_return_1y": -1.5552791299525581,
-  "delivery_20d": 59.92100000000001,
-  "delivery_avg": 60.23466666666666,
-  "delivery_sessions": 60
+  "range_position": 0.946198830409357,
+  "return_1y": 21.482653407164666,
+  "nifty_return_1y": -2.702083110452236,
+  "delivery_20d": 60.06849999999999,
+  "delivery_avg": 60.20327868852459,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     2160.0,
     3357118,
     60.99
+   ],
+   [
+    "2026-12-22",
+    2150.0,
+    1848095,
+    58.32
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-21",
    25562.55
+  ],
+  [
+   "2026-12-22",
+   25465.2
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 10987.13,
   "ttm_margin_pct": 17.827301620680007,
   "ttm_eps": 45.7,
-  "pe": 47.264770240700216,
+  "pe": 47.04595185995623,
   "pe_note": null,
-  "market_cap_cr": 518248.8,
+  "market_cap_cr": 515849.5,
   "revenue_yoy_pct": 11.88260232029843,
   "pat_yoy_pct": -36.15673850781612,
   "net_npa_pct": null,
@@ -3001,9 +3011,9 @@
    "key": "price",
    "state": "high",
    "facts": {
-    "return_1y": 23.78932890136969,
-    "nifty_return_1y": -1.5552791299525581,
-    "close": 2160.0,
+    "return_1y": 21.482653407164666,
+    "nifty_return_1y": -2.702083110452236,
+    "close": 2150.0,
     "low_52w": 1583.7,
     "high_52w": 2182.2
    }
@@ -3012,8 +3022,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 59.92100000000001,
-    "usual": 60.23466666666666,
+    "recent": 60.06849999999999,
+    "usual": 60.20327868852459,
     "months": 3
    }
   },

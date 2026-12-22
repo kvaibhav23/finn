@@ -1,20 +1,20 @@
 {
  "symbol": "MARUTI",
- "generated_at": "2026-12-22T10:40:44Z",
+ "generated_at": "2026-12-22T18:11:20Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-21",
-  "close": 13639.0,
-  "change": 63.0,
-  "change_pct": 0.46405421331761065,
+  "as_of": "2026-12-22",
+  "close": 13625.0,
+  "change": -14.0,
+  "change_pct": -0.10264682161448269,
   "high_52w": 17370.0,
   "low_52w": 10985.0,
-  "range_position": 0.41566170712607675,
-  "return_1y": -16.90629950042647,
-  "nifty_return_1y": -1.5552791299525581,
-  "delivery_20d": 45.42,
-  "delivery_avg": 50.90133333333333,
-  "delivery_sessions": 60
+  "range_position": 0.413469068128426,
+  "return_1y": -18.16325304823112,
+  "nifty_return_1y": -2.702083110452236,
+  "delivery_20d": 44.8615,
+  "delivery_avg": 50.74508196721311,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     13639.0,
     219352,
     49.86
+   ],
+   [
+    "2026-12-22",
+    13625.0,
+    289892,
+    41.37
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-21",
    25562.55
+  ],
+  [
+   "2026-12-22",
+   25465.2
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 13451.1,
   "ttm_margin_pct": 6.460914185422199,
   "ttm_eps": 427.83,
-  "pe": 31.879484842110184,
+  "pe": 31.846761564172688,
   "pe_note": null,
-  "market_cap_cr": 428810.16,
+  "market_cap_cr": 428370.0,
   "revenue_yoy_pct": 26.004269770122,
   "pat_yoy_pct": -26.363093460734543,
   "net_npa_pct": null,
@@ -3003,9 +3013,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -16.90629950042647,
-    "nifty_return_1y": -1.5552791299525581,
-    "close": 13639.0,
+    "return_1y": -18.16325304823112,
+    "nifty_return_1y": -2.702083110452236,
+    "close": 13625.0,
     "low_52w": 10985.0,
     "high_52w": 17370.0
    }
@@ -3014,8 +3024,8 @@
    "key": "delivery",
    "state": "lower",
    "facts": {
-    "recent": 45.42,
-    "usual": 50.90133333333333,
+    "recent": 44.8615,
+    "usual": 50.74508196721311,
     "months": 3
    }
   },
