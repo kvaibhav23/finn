@@ -1,6 +1,6 @@
 {
  "symbol": "LT",
- "generated_at": "2026-12-23T18:07:54Z",
+ "generated_at": "2026-12-23T23:50:28Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-23",
@@ -13,19 +13,13 @@
   "return_1y": 5.582930915541517,
   "nifty_return_1y": -2.487474763295472,
   "delivery_20d": 54.477,
-  "delivery_avg": 56.690000000000005,
-  "delivery_sessions": 61
+  "delivery_avg": 56.60966666666666,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-16",
-    4063.8,
-    2199214,
-    null
-   ],
    [
     "2025-12-17",
     4062.4,
@@ -1164,7 +1158,7 @@
     "2026-09-24",
     3858.4,
     1649308,
-    61.51
+    null
    ],
    [
     "2026-09-25",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-16",
-   25860.1
-  ],
   [
    "2025-12-17",
    25818.55
@@ -2967,7 +2957,10 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_30092026121641_PressRelease30092026.pdf"
   }
  ],
- "routine": [],
+ "routine": [
+  "2026-12-23T15:50:00+05:30",
+  "2026-12-23T15:46:00+05:30"
+ ],
  "calls": [
   {
    "quarter": "Q3FY26",
@@ -3013,7 +3006,7 @@
    "state": "usual",
    "facts": {
     "recent": 54.477,
-    "usual": 56.690000000000005,
+    "usual": 56.60966666666666,
     "months": 3
    }
   },

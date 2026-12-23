@@ -1,6 +1,6 @@
 {
  "symbol": "KPITTECH",
- "generated_at": "2026-12-23T18:07:54Z",
+ "generated_at": "2026-12-23T23:50:24Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-23",
@@ -13,19 +13,13 @@
   "return_1y": -55.064217200455225,
   "nifty_return_1y": -2.487474763295472,
   "delivery_20d": 30.6975,
-  "delivery_avg": 32.10295081967213,
-  "delivery_sessions": 61
+  "delivery_avg": 32.00516666666667,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-16",
-    1176.3,
-    932672,
-    null
-   ],
    [
     "2025-12-17",
     1168.9,
@@ -1164,7 +1158,7 @@
     "2026-09-24",
     516.85,
     1561197,
-    37.97
+    null
    ],
    [
     "2026-09-25",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-16",
-   25860.1
-  ],
   [
    "2025-12-17",
    25818.55
@@ -2749,22 +2739,12 @@
   {
    "date": "2026-10-28",
    "filed_at": "2026-10-28T13:28:00+05:30",
-   "tag": "Appointment",
-   "priority": 1,
+   "tag": "Other",
+   "priority": 3,
    "worth_a_look": false,
-   "category": "Appointment",
-   "subject": "KPIT Technologies Limited has informed the Exchange regarding Appointment of Independent Director, Mr. Anant Talaulicar - Chairman of the Board, on the Board of KPIT Technologies Inc., material subsidiary of the Company w.e.f. October 28, 2026.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_28102026132119_1_Outcome.pdf"
-  },
-  {
-   "date": "2026-10-28",
-   "filed_at": "2026-10-28T13:28:00+05:30",
-   "tag": "Expansion",
-   "priority": 1,
-   "worth_a_look": false,
-   "category": "Acquisition",
-   "subject": "KPIT Technologies Limited has informed the Exchange that the Board of Directors of the Company approved the proposal of incorporation of a wholly owned subsidiary of the Company in Vietnam.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_28102026132356_1_Outcome.pdf"
+   "category": "Giving guarantees/indemnity/ becoming a surety for third party",
+   "subject": "KPIT Technologies Limited has informed the Exchange about Issue of Letter of Comfort in favor of KPIT Technologies (UK) Limited, a wholly-owned subsidiary of the Company.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_28102026132739_1_Outcome.pdf"
   },
   {
    "date": "2026-10-28",
@@ -2779,12 +2759,22 @@
   {
    "date": "2026-10-28",
    "filed_at": "2026-10-28T13:28:00+05:30",
-   "tag": "Other",
-   "priority": 3,
+   "tag": "Expansion",
+   "priority": 1,
    "worth_a_look": false,
-   "category": "Giving guarantees/indemnity/ becoming a surety for third party",
-   "subject": "KPIT Technologies Limited has informed the Exchange about Issue of Letter of Comfort in favor of KPIT Technologies (UK) Limited, a wholly-owned subsidiary of the Company.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_28102026132739_1_Outcome.pdf"
+   "category": "Acquisition",
+   "subject": "KPIT Technologies Limited has informed the Exchange that the Board of Directors of the Company approved the proposal of incorporation of a wholly owned subsidiary of the Company in Vietnam.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_28102026132356_1_Outcome.pdf"
+  },
+  {
+   "date": "2026-10-28",
+   "filed_at": "2026-10-28T13:28:00+05:30",
+   "tag": "Appointment",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "Appointment",
+   "subject": "KPIT Technologies Limited has informed the Exchange regarding Appointment of Independent Director, Mr. Anant Talaulicar - Chairman of the Board, on the Board of KPIT Technologies Inc., material subsidiary of the Company w.e.f. October 28, 2026.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/KPITTECH_28102026132119_1_Outcome.pdf"
   },
   {
    "date": "2026-10-28",
@@ -2828,6 +2818,7 @@
   }
  ],
  "routine": [
+  "2026-12-23T16:54:00+05:30",
   "2026-12-03T16:59:00+05:30"
  ],
  "calls": [
@@ -2880,7 +2871,7 @@
    "state": "usual",
    "facts": {
     "recent": 30.6975,
-    "usual": 32.10295081967213,
+    "usual": 32.00516666666667,
     "months": 3
    }
   },

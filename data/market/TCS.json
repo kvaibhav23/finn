@@ -1,6 +1,6 @@
 {
  "symbol": "TCS",
- "generated_at": "2026-12-23T18:07:55Z",
+ "generated_at": "2026-12-23T23:50:56Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-23",
@@ -13,19 +13,13 @@
   "return_1y": -24.471299093655585,
   "nifty_return_1y": -2.487474763295472,
   "delivery_20d": 45.423,
-  "delivery_avg": 46.91327868852459,
-  "delivery_sessions": 61
+  "delivery_avg": 46.96583333333333,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-16",
-    3205.1,
-    1734623,
-    null
-   ],
    [
     "2025-12-17",
     3217.8,
@@ -1164,7 +1158,7 @@
     "2026-09-24",
     2087.0,
     1760662,
-    43.76
+    null
    ],
    [
     "2026-09-25",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-16",
-   25860.1
-  ],
   [
    "2025-12-17",
    25818.55
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-23",
+   "filed_at": "2026-12-23T16:49:00+05:30",
+   "tag": "Dividend or corporate action",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "Record Date",
+   "subject": "Tata Consultancy Services Limited has informed the Exchange that Record date for the purpose of third interim Dividend is 16-Jan-2027.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_23122026164217_PriorIntimation_december2026.pdf"
+  },
+  {
    "date": "2026-12-18",
    "filed_at": "2026-12-18T13:02:00+05:30",
    "tag": "Press release",
@@ -2983,7 +2983,7 @@
    "state": "usual",
    "facts": {
     "recent": 45.423,
-    "usual": 46.91327868852459,
+    "usual": 46.96583333333333,
     "months": 3
    }
   },

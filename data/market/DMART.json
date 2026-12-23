@@ -1,6 +1,6 @@
 {
  "symbol": "DMART",
- "generated_at": "2026-12-23T18:07:53Z",
+ "generated_at": "2026-12-23T23:49:58Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-23",
@@ -13,19 +13,13 @@
   "return_1y": -9.461365654876964,
   "nifty_return_1y": -2.487474763295472,
   "delivery_20d": 48.541,
-  "delivery_avg": 50.454918032786885,
-  "delivery_sessions": 61
+  "delivery_avg": 50.2275,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-16",
-    3856.8,
-    667837,
-    null
-   ],
    [
     "2025-12-17",
     3826.2,
@@ -1164,7 +1158,7 @@
     "2026-09-24",
     3787.5,
     429727,
-    64.1
+    null
    ],
    [
     "2026-09-25",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-16",
-   25860.1
-  ],
   [
    "2025-12-17",
    25818.55
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-23",
+   "filed_at": "2026-12-23T17:45:00+05:30",
+   "tag": "Business update",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "Updates",
+   "subject": "Avenue Supermarts Limited has informed the Exchange regarding Store Opening",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_23122026174426_ASLInitmationStoreOpening23122026.pdf"
+  },
+  {
    "date": "2026-12-16",
    "filed_at": "2026-12-16T17:15:00+05:30",
    "tag": "Business update",
@@ -2775,16 +2775,6 @@
    "category": "Updates",
    "subject": "Avenue Supermarts Limited has informed the Exchange regarding 'Company Update at the end of Quarter 2 (Q2) of Financial Year 2026-27'.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_03102026122118_ASLQuarterUpdateSep2026.pdf"
-  },
-  {
-   "date": "2026-09-25",
-   "filed_at": "2026-09-25T18:02:00+05:30",
-   "tag": "Business update",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Updates",
-   "subject": "Avenue Supermarts Limited has informed the Exchange regarding 'Store Opening Intimation'.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_25092026180216_ASLInitmationStoreOpening25092026.pdf"
   }
  ],
  "routine": [
@@ -2824,7 +2814,7 @@
    "state": "usual",
    "facts": {
     "recent": 48.541,
-    "usual": 50.454918032786885,
+    "usual": 50.2275,
     "months": 3
    }
   },

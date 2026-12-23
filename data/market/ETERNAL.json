@@ -1,6 +1,6 @@
 {
  "symbol": "ETERNAL",
- "generated_at": "2026-12-23T18:07:53Z",
+ "generated_at": "2026-12-23T23:50:02Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-23",
@@ -13,19 +13,13 @@
   "return_1y": 44.364339722173376,
   "nifty_return_1y": -2.487474763295472,
   "delivery_20d": 55.272000000000006,
-  "delivery_avg": 56.47934426229508,
-  "delivery_sessions": 61
+  "delivery_avg": 56.43483333333334,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-16",
-    284.45,
-    58633745,
-    null
-   ],
    [
     "2025-12-17",
     284.45,
@@ -1164,7 +1158,7 @@
     "2026-09-24",
     335.5,
     14989187,
-    59.15
+    null
    ],
    [
     "2026-09-25",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-16",
-   25860.1
-  ],
   [
    "2025-12-17",
    25818.55
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-23",
+   "filed_at": "2026-12-23T19:51:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "Eternal Limited has filed with exchange ESG rating assigned by SES ESG Research Private Limited.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_23122026194940_signedsgdisc.pdf"
+  },
+  {
    "date": "2026-12-10",
    "filed_at": "2026-12-10T19:31:00+05:30",
    "tag": "Other",
@@ -2815,7 +2815,7 @@
    "state": "usual",
    "facts": {
     "recent": 55.272000000000006,
-    "usual": 56.47934426229508,
+    "usual": 56.43483333333334,
     "months": 3
    }
   },

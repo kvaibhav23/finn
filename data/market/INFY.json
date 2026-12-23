@@ -1,6 +1,6 @@
 {
  "symbol": "INFY",
- "generated_at": "2026-12-23T18:07:53Z",
+ "generated_at": "2026-12-23T23:50:15Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-23",
@@ -13,19 +13,13 @@
   "return_1y": -33.70496913025235,
   "nifty_return_1y": -2.487474763295472,
   "delivery_20d": 52.705499999999994,
-  "delivery_avg": 52.671147540983604,
-  "delivery_sessions": 61
+  "delivery_avg": 52.602666666666664,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-16",
-    1592.9,
-    5499258,
-    null
-   ],
    [
     "2025-12-17",
     1602.0,
@@ -1164,7 +1158,7 @@
     "2026-09-24",
     1014.5,
     6891893,
-    56.78
+    null
    ],
    [
     "2026-09-25",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-16",
-   25860.1
-  ],
   [
    "2025-12-17",
    25818.55
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-23",
+   "filed_at": "2026-12-23T10:09:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "Infosys Limited has informed the Exchange about General Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/Infosys_23122026100625_Reg30Disclosure_Optimum_V4.pdf"
+  },
+  {
    "date": "2026-12-15",
    "filed_at": "2026-12-15T15:00:00+05:30",
    "tag": "Other",
@@ -2956,7 +2956,7 @@
    "state": "usual",
    "facts": {
     "recent": 52.705499999999994,
-    "usual": 52.671147540983604,
+    "usual": 52.602666666666664,
     "months": 3
    }
   },

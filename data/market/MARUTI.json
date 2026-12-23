@@ -1,6 +1,6 @@
 {
  "symbol": "MARUTI",
- "generated_at": "2026-12-23T18:07:54Z",
+ "generated_at": "2026-12-23T23:50:34Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-23",
@@ -13,19 +13,13 @@
   "return_1y": -18.90262285197467,
   "nifty_return_1y": -2.487474763295472,
   "delivery_20d": 44.735,
-  "delivery_avg": 50.8172131147541,
-  "delivery_sessions": 61
+  "delivery_avg": 50.8605,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-16",
-    16354.0,
-    156134,
-    null
-   ],
    [
     "2025-12-17",
     16398.0,
@@ -1164,7 +1158,7 @@
     "2026-09-24",
     11990.0,
     393665,
-    48.22
+    null
    ],
    [
     "2026-09-25",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-16",
-   25860.1
-  ],
   [
    "2025-12-17",
    25818.55
@@ -2965,16 +2955,6 @@
    "category": "General Updates",
    "subject": "Maruti Suzuki India Limited has informed the Exchange about Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTI_28092026170516_STxIntimation_28Sep2026.pdf"
-  },
-  {
-   "date": "2026-09-25",
-   "filed_at": "2026-09-25T11:35:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "Maruti Suzuki India Limited has informed the Exchange about Technology Strategy Briefing 2026",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_25092026113222_STxIntimaition_TechnoBreif2026.pdf"
   }
  ],
  "routine": [
@@ -3025,7 +3005,7 @@
    "state": "lower",
    "facts": {
     "recent": 44.735,
-    "usual": 50.8172131147541,
+    "usual": 50.8605,
     "months": 3
    }
   },

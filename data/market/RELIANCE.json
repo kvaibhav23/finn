@@ -1,6 +1,6 @@
 {
  "symbol": "RELIANCE",
- "generated_at": "2026-12-23T18:07:55Z",
+ "generated_at": "2026-12-23T23:50:43Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-23",
@@ -13,19 +13,13 @@
   "return_1y": -21.372636404151013,
   "nifty_return_1y": -2.487474763295472,
   "delivery_20d": 50.6945,
-  "delivery_avg": 52.62983606557377,
-  "delivery_sessions": 61
+  "delivery_avg": 52.48566666666667,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-16",
-    1542.3,
-    11731856,
-    null
-   ],
    [
     "2025-12-17",
     1544.4,
@@ -1164,7 +1158,7 @@
     "2026-09-24",
     1219.2,
     13923795,
-    61.28
+    null
    ],
    [
     "2026-09-25",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-16",
-   25860.1
-  ],
   [
    "2025-12-17",
    25818.55
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-23",
+   "filed_at": "2026-12-23T20:40:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "Pursuant to the inter-se transfer of 78,55,68,919 shares amongst the promoters, Network18 Media & Investments Limited has become a direct subsidiary of the Company.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_23122026203937_SE_23122026.pdf"
+  },
+  {
    "date": "2026-12-22",
    "filed_at": "2026-12-22T21:35:00+05:30",
    "tag": "Credit rating",
@@ -2834,7 +2834,7 @@
    "worth_a_look": false,
    "category": "Outcome of Board Meeting",
    "subject": "In continuation of our letter dated October 27, 2026, we wish to inform you that the Board of Directors of the Company, at its meeting held today, has, inter alia:1. approved the unaudited Financial Results (Consolidated and Standalone) for the quarter and half year ended Septemb",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_30102026193952_SE_30102026_Results.pdf"
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_30102026193935_SE_30102026_Results.pdf"
   },
   {
    "date": "2026-10-30",
@@ -2844,7 +2844,7 @@
    "worth_a_look": false,
    "category": "Outcome of Board Meeting",
    "subject": "In continuation of our letter dated October 27, 2026, we wish to inform you that the Board of Directors of the Company, at its meeting held today, has, inter alia:1. approved the unaudited Financial Results (Consolidated and Standalone) for the quarter and half year ended Septemb",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_30102026193935_SE_30102026_Results.pdf"
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_30102026193952_SE_30102026_Results.pdf"
   },
   {
    "date": "2026-10-29",
@@ -2945,26 +2945,6 @@
    "category": "Allotment of Securities",
    "subject": "We wish to inform that the Company has today allotted 13,00,000 Unsecured, Redeemable, Non-Convertible Debentures (\"NCDs\") of the face value of Rs. 1,00,000 each (\"PPD Series R\"), issued on private placement basis.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_01102026150203_SE_01102026.pdf"
-  },
-  {
-   "date": "2026-09-25",
-   "filed_at": "2026-09-25T22:49:00+05:30",
-   "tag": "Credit rating",
-   "priority": 1,
-   "worth_a_look": true,
-   "category": "Credit Rating",
-   "subject": "Reliance Industries Limited has informed the Exchange about Credit Rating",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/PVIVINMA_25092026224843_SE.pdf"
-  },
-  {
-   "date": "2026-09-25",
-   "filed_at": "2026-09-25T22:09:00+05:30",
-   "tag": "Credit rating",
-   "priority": 1,
-   "worth_a_look": true,
-   "category": "Credit Rating",
-   "subject": "Reliance Industries Limited has informed the Exchange about Credit Rating",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/PVIVINMA_25092026220844_SE_CARE_and_CRISIL.pdf"
   }
  ],
  "routine": [],
@@ -3013,7 +2993,7 @@
    "state": "usual",
    "facts": {
     "recent": 50.6945,
-    "usual": 52.62983606557377,
+    "usual": 52.48566666666667,
     "months": 3
    }
   },
@@ -3021,7 +3001,7 @@
    "key": "filings",
    "state": "flagged",
    "facts": {
-    "count": 8,
+    "count": 6,
     "days": 90,
     "tags": [
      "Credit rating",

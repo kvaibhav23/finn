@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "generated_at": "2026-12-23T18:07:53Z",
+ "generated_at": "2026-12-23T23:50:06Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-23",
@@ -13,19 +13,13 @@
   "return_1y": -13.204896648605258,
   "nifty_return_1y": -2.487474763295472,
   "delivery_20d": 54.3985,
-  "delivery_avg": 57.80393442622951,
-  "delivery_sessions": 61
+  "delivery_avg": 57.829166666666666,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-16",
-    994.3,
-    20049088,
-    null
-   ],
    [
     "2025-12-17",
     984.0,
@@ -1164,7 +1158,7 @@
     "2026-09-24",
     728.9,
     29575194,
-    56.29
+    null
    ],
    [
     "2026-09-25",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-16",
-   25860.1
-  ],
   [
    "2025-12-17",
    25818.55
@@ -3033,16 +3023,6 @@
    "category": "General Updates",
    "subject": "Newspaper publication regarding special window for transfer and dematerialization of physical shares of HDFC Bank Limited.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_29092026121137_SE_Intimation_-_Special_window.pdf"
-  },
-  {
-   "date": "2026-09-25",
-   "filed_at": "2026-09-25T12:19:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "ESOP/ESOS/ESPS",
-   "subject": "HDFC Bank Limited has informed the Exchange regarding Allotment of 1897180 Shares.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_25092026121829_SELetterESOP23092026.pdf"
   }
  ],
  "routine": [
@@ -3095,7 +3075,7 @@
    "state": "usual",
    "facts": {
     "recent": 54.3985,
-    "usual": 57.80393442622951,
+    "usual": 57.829166666666666,
     "months": 3
    }
   },
