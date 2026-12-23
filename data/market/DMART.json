@@ -1,20 +1,20 @@
 {
  "symbol": "DMART",
- "generated_at": "2026-12-23T10:44:37Z",
+ "generated_at": "2026-12-23T18:07:53Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-22",
-  "close": 3459.0,
-  "change": -80.90000000000009,
-  "change_pct": -2.285375293087377,
+  "as_of": "2026-12-23",
+  "close": 3466.0,
+  "change": 7.0,
+  "change_pct": 0.20237062734893563,
   "high_52w": 4644.0,
   "low_52w": 3102.3,
-  "range_position": 0.23136797042226104,
-  "return_1y": -9.417063845388363,
-  "nifty_return_1y": -2.702083110452236,
-  "delivery_20d": 48.5775,
-  "delivery_avg": 50.609,
-  "delivery_sessions": 60
+  "range_position": 0.2359084127910747,
+  "return_1y": -9.461365654876964,
+  "nifty_return_1y": -2.487474763295472,
+  "delivery_20d": 48.541,
+  "delivery_avg": 50.454918032786885,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     3459.0,
     569499,
     50.1
+   ],
+   [
+    "2026-12-23",
+    3466.0,
+    186782,
+    41.21
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-22",
    25465.2
+  ],
+  [
+   "2026-12-23",
+   25526.0
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 3115.62,
   "ttm_margin_pct": 4.197631794229519,
   "ttm_eps": 47.82,
-  "pe": 72.33375156838143,
+  "pe": 72.4801338352154,
   "pe_note": null,
-  "market_cap_cr": 225613.275,
+  "market_cap_cr": 226069.85,
   "revenue_yoy_pct": 17.79597392707015,
   "pat_yoy_pct": 8.48799007081842,
   "net_npa_pct": null,
@@ -2802,9 +2812,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -9.417063845388363,
-    "nifty_return_1y": -2.702083110452236,
-    "close": 3459.0,
+    "return_1y": -9.461365654876964,
+    "nifty_return_1y": -2.487474763295472,
+    "close": 3466.0,
     "low_52w": 3102.3,
     "high_52w": 4644.0
    }
@@ -2813,8 +2823,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 48.5775,
-    "usual": 50.609,
+    "recent": 48.541,
+    "usual": 50.454918032786885,
     "months": 3
    }
   },

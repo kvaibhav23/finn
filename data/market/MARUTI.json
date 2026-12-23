@@ -1,20 +1,20 @@
 {
  "symbol": "MARUTI",
- "generated_at": "2026-12-23T10:44:39Z",
+ "generated_at": "2026-12-23T18:07:54Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-22",
-  "close": 13625.0,
-  "change": -14.0,
-  "change_pct": -0.10264682161448269,
+  "as_of": "2026-12-23",
+  "close": 13450.0,
+  "change": -175.0,
+  "change_pct": -1.2844036697247652,
   "high_52w": 17370.0,
   "low_52w": 10985.0,
-  "range_position": 0.413469068128426,
-  "return_1y": -18.16325304823112,
-  "nifty_return_1y": -2.702083110452236,
-  "delivery_20d": 44.8615,
-  "delivery_avg": 50.789,
-  "delivery_sessions": 60
+  "range_position": 0.3860610806577917,
+  "return_1y": -18.90262285197467,
+  "nifty_return_1y": -2.487474763295472,
+  "delivery_20d": 44.735,
+  "delivery_avg": 50.8172131147541,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     13625.0,
     289892,
     41.37
+   ],
+   [
+    "2026-12-23",
+    13450.0,
+    506527,
+    52.51
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-22",
    25465.2
+  ],
+  [
+   "2026-12-23",
+   25526.0
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 13451.1,
   "ttm_margin_pct": 6.460914185422199,
   "ttm_eps": 427.83,
-  "pe": 31.846761564172688,
+  "pe": 31.437720589953955,
   "pe_note": null,
-  "market_cap_cr": 428370.0,
+  "market_cap_cr": 422868.0,
   "revenue_yoy_pct": 26.004269770122,
   "pat_yoy_pct": -26.363093460734543,
   "net_npa_pct": null,
@@ -3003,9 +3013,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -18.16325304823112,
-    "nifty_return_1y": -2.702083110452236,
-    "close": 13625.0,
+    "return_1y": -18.90262285197467,
+    "nifty_return_1y": -2.487474763295472,
+    "close": 13450.0,
     "low_52w": 10985.0,
     "high_52w": 17370.0
    }
@@ -3014,8 +3024,8 @@
    "key": "delivery",
    "state": "lower",
    "facts": {
-    "recent": 44.8615,
-    "usual": 50.789,
+    "recent": 44.735,
+    "usual": 50.8172131147541,
     "months": 3
    }
   },

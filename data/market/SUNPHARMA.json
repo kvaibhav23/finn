@@ -1,20 +1,20 @@
 {
  "symbol": "SUNPHARMA",
- "generated_at": "2026-12-23T10:44:39Z",
+ "generated_at": "2026-12-23T18:07:55Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-22",
-  "close": 2150.0,
-  "change": -10.0,
-  "change_pct": -0.462962962962965,
+  "as_of": "2026-12-23",
+  "close": 2154.0,
+  "change": 4.0,
+  "change_pct": 0.18604651162790198,
   "high_52w": 2182.2,
   "low_52w": 1583.7,
-  "range_position": 0.946198830409357,
-  "return_1y": 21.482653407164666,
-  "nifty_return_1y": -2.702083110452236,
-  "delivery_20d": 60.06849999999999,
-  "delivery_avg": 59.99666666666667,
-  "delivery_sessions": 60
+  "range_position": 0.9528822055137848,
+  "return_1y": 22.67213394840253,
+  "nifty_return_1y": -2.487474763295472,
+  "delivery_20d": 60.017999999999994,
+  "delivery_avg": 60.0155737704918,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     2150.0,
     1848095,
     58.32
+   ],
+   [
+    "2026-12-23",
+    2154.0,
+    1710209,
+    61.15
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-22",
    25465.2
+  ],
+  [
+   "2026-12-23",
+   25526.0
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 10987.13,
   "ttm_margin_pct": 17.827301620680007,
   "ttm_eps": 45.7,
-  "pe": 47.04595185995623,
+  "pe": 47.133479212253825,
   "pe_note": null,
-  "market_cap_cr": 515849.5,
+  "market_cap_cr": 516809.22,
   "revenue_yoy_pct": 11.88260232029843,
   "pat_yoy_pct": -36.15673850781612,
   "net_npa_pct": null,
@@ -3001,9 +3011,9 @@
    "key": "price",
    "state": "high",
    "facts": {
-    "return_1y": 21.482653407164666,
-    "nifty_return_1y": -2.702083110452236,
-    "close": 2150.0,
+    "return_1y": 22.67213394840253,
+    "nifty_return_1y": -2.487474763295472,
+    "close": 2154.0,
     "low_52w": 1583.7,
     "high_52w": 2182.2
    }
@@ -3012,8 +3022,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 60.06849999999999,
-    "usual": 59.99666666666667,
+    "recent": 60.017999999999994,
+    "usual": 60.0155737704918,
     "months": 3
    }
   },

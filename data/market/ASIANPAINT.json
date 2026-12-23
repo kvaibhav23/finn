@@ -1,20 +1,20 @@
 {
  "symbol": "ASIANPAINT",
- "generated_at": "2026-12-23T10:44:36Z",
+ "generated_at": "2026-12-23T18:07:52Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-22",
-  "close": 2485.0,
-  "change": -65.0,
-  "change_pct": -2.5490196078431393,
+  "as_of": "2026-12-23",
+  "close": 2515.0,
+  "change": 30.0,
+  "change_pct": 1.2072434607645954,
   "high_52w": 2914.5,
   "low_52w": 2115.0,
-  "range_position": 0.4627892432770482,
-  "return_1y": -11.490240775039172,
-  "nifty_return_1y": -2.702083110452236,
-  "delivery_20d": 53.5395,
-  "delivery_avg": 53.799499999999995,
-  "delivery_sessions": 60
+  "range_position": 0.5003126954346466,
+  "return_1y": -10.42809316902914,
+  "nifty_return_1y": -2.487474763295472,
+  "delivery_20d": 53.5595,
+  "delivery_avg": 53.75524590163935,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     2485.0,
     503655,
     53.18
+   ],
+   [
+    "2026-12-23",
+    2515.0,
+    1355622,
+    51.1
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-22",
    25465.2
+  ],
+  [
+   "2026-12-23",
+   25526.0
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 4904.21,
   "ttm_margin_pct": 12.694627301546872,
   "ttm_eps": 50.46000000000001,
-  "pe": 49.24692826000792,
+  "pe": 49.84145858105429,
   "pe_note": null,
-  "market_cap_cr": 238361.2,
+  "market_cap_cr": 241238.8,
   "revenue_yoy_pct": 16.94050241054379,
   "pat_yoy_pct": 6.591830922286723,
   "net_npa_pct": null,
@@ -2892,31 +2902,8 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_03112026182217_Stock_exchange_intimation_Transcript_Q2FY26.pdf"
   }
  ],
- "move": {
-  "date": "2026-12-22",
-  "change_pct": -2.5490196078431393,
-  "typical_pct": 0.8379397430882507,
-  "times": 3.042008245662934,
-  "volume_x": 0.5545566697888453,
-  "biggest_in_year": false,
-  "nifty_change_pct": -0.38083055094267904,
-  "filings": []
- },
+ "move": null,
  "signals": [
-  {
-   "key": "move",
-   "state": "down",
-   "facts": {
-    "date": "2026-12-22",
-    "change_pct": -2.5490196078431393,
-    "typical_pct": 0.8379397430882507,
-    "times": 3.042008245662934,
-    "volume_x": 0.5545566697888453,
-    "biggest_in_year": false,
-    "nifty_change_pct": -0.38083055094267904
-   },
-   "items": []
-  },
   {
    "key": "track",
    "state": "enough",
@@ -2931,9 +2918,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -11.490240775039172,
-    "nifty_return_1y": -2.702083110452236,
-    "close": 2485.0,
+    "return_1y": -10.42809316902914,
+    "nifty_return_1y": -2.487474763295472,
+    "close": 2515.0,
     "low_52w": 2115.0,
     "high_52w": 2914.5
    }
@@ -2942,8 +2929,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 53.5395,
-    "usual": 53.799499999999995,
+    "recent": 53.5595,
+    "usual": 53.75524590163935,
     "months": 3
    }
   },
