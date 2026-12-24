@@ -1,6 +1,6 @@
 {
  "symbol": "INFY",
- "generated_at": "2026-12-24T17:54:30Z",
+ "generated_at": "2026-12-24T23:43:03Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-24",
@@ -13,19 +13,13 @@
   "return_1y": -34.862330167127574,
   "nifty_return_1y": -3.2962156827492706,
   "delivery_20d": 52.15,
-  "delivery_avg": 52.45360655737705,
-  "delivery_sessions": 61
+  "delivery_avg": 52.4295,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-17",
-    1602.0,
-    4817628,
-    null
-   ],
    [
     "2025-12-18",
     1626.8,
@@ -1164,7 +1158,7 @@
     "2026-09-25",
     1000.2,
     10240700,
-    53.9
+    null
    ],
    [
     "2026-09-28",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-17",
-   25818.55
-  ],
   [
    "2025-12-18",
    25815.55
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-24",
+   "filed_at": "2026-12-24T20:59:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "Infosys Limited has informed the Exchange about stepdown majority owned subsidiary Stater Belgium N.V./S.A. has entered into a joint venture agreement with HypoPass CV.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/Infosys_24122026205900_SE_Intimation_24122026_Hypopass.pdf"
+  },
+  {
    "date": "2026-12-23",
    "filed_at": "2026-12-23T10:09:00+05:30",
    "tag": "Other",
@@ -2966,7 +2966,7 @@
    "state": "usual",
    "facts": {
     "recent": 52.15,
-    "usual": 52.45360655737705,
+    "usual": 52.4295,
     "months": 3
    }
   },

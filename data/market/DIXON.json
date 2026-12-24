@@ -1,6 +1,6 @@
 {
  "symbol": "DIXON",
- "generated_at": "2026-12-24T17:54:29Z",
+ "generated_at": "2026-12-24T23:42:41Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-24",
@@ -13,19 +13,13 @@
   "return_1y": -1.9399794124633774,
   "nifty_return_1y": -3.2962156827492706,
   "delivery_20d": 32.947500000000005,
-  "delivery_avg": 35.005409836065574,
-  "delivery_sessions": 61
+  "delivery_avg": 35.03916666666667,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-17",
-    13274.0,
-    343154,
-    null
-   ],
    [
     "2025-12-18",
     13299.0,
@@ -1164,7 +1158,7 @@
     "2026-09-25",
     13390.0,
     276046,
-    32.98
+    null
    ],
    [
     "2026-09-28",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-17",
-   25818.55
-  ],
   [
    "2025-12-18",
    25815.55
@@ -2774,20 +2764,7 @@
    "worth_a_look": false,
    "category": "Appointment",
    "subject": "Dixon Technologies (India) Limited has informed the Exchange regarding Appointment of Ms Aruna Jayanthi (DIN: 00817860) as Other of the company w.e.f. November 24, 2026.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_24112026150148_Reg30DisclosureArunaJayanthi24112026.pdf",
-   "profile": {
-    "page": 2,
-    "excerpt": "Ms. Aruna Jayanthi holds a Master's degree in Management Studies in Finance from the Narsee Monjee Institute of Management Studies in Mumbai. Ms. Aruna, till March 2026, was leading Capgemini's business in Canada and Latin America. She has held several global leadership positions in Capgemini including CEO Capgemini India, CEO Business Services, Head of Asia-Pacific and Latin America and Member of the Group Executive Committee. Ms. Aruna joined Capgemini in early 2000 and was part of the core team that initiated and set up the offshore capabilities.",
-    "name": "Ms. Aruna Jayanthi",
-    "role": "Non-Executive and Independent Director",
-    "effective": "24th November, 2026",
-    "previous": [
-     "leading Capgemini's business in Canada and Latin America",
-     "CEO Capgemini India",
-     "CEO Business Services",
-     "Head of Asia-Pacific and Latin America"
-    ]
-   }
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_24112026150148_Reg30DisclosureArunaJayanthi24112026.pdf"
   },
   {
    "date": "2026-11-23",
@@ -3063,7 +3040,7 @@
    "state": "usual",
    "facts": {
     "recent": 32.947500000000005,
-    "usual": 35.005409836065574,
+    "usual": 35.03916666666667,
     "months": 3
    }
   },

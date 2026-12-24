@@ -1,6 +1,6 @@
 {
  "symbol": "COCHINSHIP",
- "generated_at": "2026-12-24T17:54:29Z",
+ "generated_at": "2026-12-24T23:42:37Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-24",
@@ -13,19 +13,13 @@
   "return_1y": -35.42715091250833,
   "nifty_return_1y": -3.2962156827492706,
   "delivery_20d": 33.281,
-  "delivery_avg": 36.552295081967216,
-  "delivery_sessions": 61
+  "delivery_avg": 36.74483333333333,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-17",
-    1502.8,
-    923611,
-    null
-   ],
    [
     "2025-12-18",
     1506.1,
@@ -1164,7 +1158,7 @@
     "2026-09-25",
     1377.0,
     421803,
-    25.0
+    null
    ],
    [
     "2026-09-28",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-17",
-   25818.55
-  ],
   [
    "2025-12-18",
    25815.55
@@ -2797,7 +2787,9 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/Aswi4739_29092026150133_SE_Intimation_sd.pdf"
   }
  ],
- "routine": [],
+ "routine": [
+  "2026-12-24T12:03:00+05:30"
+ ],
  "calls": [
   {
    "quarter": "Q1FY27",
@@ -2828,7 +2820,7 @@
    "state": "usual",
    "facts": {
     "recent": 33.281,
-    "usual": 36.552295081967216,
+    "usual": 36.74483333333333,
     "months": 3
    }
   },

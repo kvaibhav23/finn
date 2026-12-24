@@ -1,6 +1,6 @@
 {
  "symbol": "BHARTIARTL",
- "generated_at": "2026-12-24T17:54:29Z",
+ "generated_at": "2026-12-24T23:42:32Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-24",
@@ -13,19 +13,13 @@
   "return_1y": -8.649997645618491,
   "nifty_return_1y": -3.2962156827492706,
   "delivery_20d": 63.0515,
-  "delivery_avg": 65.23147540983607,
-  "delivery_sessions": 61
+  "delivery_avg": 65.10866666666666,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-17",
-    2108.0,
-    6412516,
-    null
-   ],
    [
     "2025-12-18",
     2092.0,
@@ -1164,7 +1158,7 @@
     "2026-09-25",
     1785.4,
     4766200,
-    72.6
+    null
    ],
    [
     "2026-09-28",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-17",
-   25818.55
-  ],
   [
    "2025-12-18",
    25815.55
@@ -2957,7 +2947,9 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_29092026172859_BhartiAirtel-Reg30disclosure.pdf"
   }
  ],
- "routine": [],
+ "routine": [
+  "2026-12-24T22:57:00+05:30"
+ ],
  "calls": [
   {
    "quarter": "Q3FY26",
@@ -2983,8 +2975,8 @@
  "move": {
   "date": "2026-12-24",
   "change_pct": -2.5125628140703515,
-  "typical_pct": 0.8207934336525335,
-  "times": 3.061139028475701,
+  "typical_pct": 0.8231765675725367,
+  "times": 3.052276890582104,
   "volume_x": 0.817680970808873,
   "biggest_in_year": false,
   "nifty_change_pct": -0.9621562328606115,
@@ -2997,8 +2989,8 @@
    "facts": {
     "date": "2026-12-24",
     "change_pct": -2.5125628140703515,
-    "typical_pct": 0.8207934336525335,
-    "times": 3.061139028475701,
+    "typical_pct": 0.8231765675725367,
+    "times": 3.052276890582104,
     "volume_x": 0.817680970808873,
     "biggest_in_year": false,
     "nifty_change_pct": -0.9621562328606115
@@ -3026,7 +3018,7 @@
    "state": "usual",
    "facts": {
     "recent": 63.0515,
-    "usual": 65.23147540983607,
+    "usual": 65.10866666666666,
     "months": 3
    }
   },
@@ -3072,17 +3064,5 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": [
-  {
-   "id": "c1e77f2e1bd1bed6",
-   "symbol": "BHARTIARTL",
-   "kind": "move",
-   "date": "2026-12-24",
-   "facts": {
-    "change_pct": -2.5125628140703515,
-    "times": 3.061139028475701,
-    "biggest_in_year": false
-   }
-  }
- ]
+ "events": []
 }

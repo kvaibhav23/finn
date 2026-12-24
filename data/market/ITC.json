@@ -1,6 +1,6 @@
 {
  "symbol": "ITC",
- "generated_at": "2026-12-24T17:54:30Z",
+ "generated_at": "2026-12-24T23:43:07Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-24",
@@ -13,19 +13,13 @@
   "return_1y": -27.07820954254796,
   "nifty_return_1y": -3.2962156827492706,
   "delivery_20d": 54.036,
-  "delivery_avg": 53.98213114754098,
-  "delivery_sessions": 61
+  "delivery_avg": 53.948,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-17",
-    399.8,
-    8087490,
-    null
-   ],
    [
     "2025-12-18",
     400.4,
@@ -1164,7 +1158,7 @@
     "2026-09-25",
     269.0,
     6240148,
-    56.03
+    null
    ],
    [
     "2026-09-28",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-17",
-   25818.55
-  ],
   [
    "2025-12-18",
    25815.55
@@ -2744,8 +2734,8 @@
  "move": {
   "date": "2026-12-24",
   "change_pct": -2.4350115169463615,
-  "typical_pct": 0.7760742002649978,
-  "times": 3.137601425372605,
+  "typical_pct": 0.776916795647975,
+  "times": 3.1341985790324935,
   "volume_x": 0.7132551991659726,
   "biggest_in_year": false,
   "nifty_change_pct": -0.9621562328606115,
@@ -2758,8 +2748,8 @@
    "facts": {
     "date": "2026-12-24",
     "change_pct": -2.4350115169463615,
-    "typical_pct": 0.7760742002649978,
-    "times": 3.137601425372605,
+    "typical_pct": 0.776916795647975,
+    "times": 3.1341985790324935,
     "volume_x": 0.7132551991659726,
     "biggest_in_year": false,
     "nifty_change_pct": -0.9621562328606115
@@ -2787,7 +2777,7 @@
    "state": "usual",
    "facts": {
     "recent": 54.036,
-    "usual": 53.98213114754098,
+    "usual": 53.948,
     "months": 3
    }
   },
@@ -2805,17 +2795,5 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": [
-  {
-   "id": "a6dd22bcdd3648a0",
-   "symbol": "ITC",
-   "kind": "move",
-   "date": "2026-12-24",
-   "facts": {
-    "change_pct": -2.4350115169463615,
-    "times": 3.137601425372605,
-    "biggest_in_year": false
-   }
-  }
- ]
+ "events": []
 }

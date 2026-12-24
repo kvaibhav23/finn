@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "generated_at": "2026-12-24T17:54:30Z",
+ "generated_at": "2026-12-24T23:42:54Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-24",
@@ -13,19 +13,13 @@
   "return_1y": -13.778580024067399,
   "nifty_return_1y": -3.2962156827492706,
   "delivery_20d": 53.952,
-  "delivery_avg": 57.78098360655738,
-  "delivery_sessions": 61
+  "delivery_avg": 57.71216666666667,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-17",
-    984.0,
-    19080922,
-    null
-   ],
    [
     "2025-12-18",
     979.7,
@@ -1164,7 +1158,7 @@
     "2026-09-25",
     735.6,
     19853034,
-    61.91
+    null
    ],
    [
     "2026-09-28",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-17",
-   25818.55
-  ],
   [
    "2025-12-18",
    25815.55
@@ -2647,6 +2637,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-24",
+   "filed_at": "2026-12-24T12:43:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "ESOP/ESOS/ESPS",
+   "subject": "HDFC Bank Limited has informed the Exchange regarding Allotment of 242242 Shares.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_24122026124024_SELetterESOP24122026.pdf"
+  },
+  {
    "date": "2026-12-17",
    "filed_at": "2026-12-17T14:21:00+05:30",
    "tag": "Other",
@@ -3085,7 +3085,7 @@
    "state": "usual",
    "facts": {
     "recent": 53.952,
-    "usual": 57.78098360655738,
+    "usual": 57.71216666666667,
     "months": 3
    }
   },

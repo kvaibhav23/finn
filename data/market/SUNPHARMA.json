@@ -1,6 +1,6 @@
 {
  "symbol": "SUNPHARMA",
- "generated_at": "2026-12-24T17:54:32Z",
+ "generated_at": "2026-12-24T23:43:35Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-24",
@@ -13,19 +13,13 @@
   "return_1y": 22.654001151410476,
   "nifty_return_1y": -3.2962156827492706,
   "delivery_20d": 59.82899999999999,
-  "delivery_avg": 59.85770491803279,
-  "delivery_sessions": 61
+  "delivery_avg": 59.87266666666667,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-17",
-    1792.9,
-    1910628,
-    null
-   ],
    [
     "2025-12-18",
     1745.9,
@@ -1164,7 +1158,7 @@
     "2026-09-25",
     1852.2,
     683246,
-    58.96
+    null
    ],
    [
     "2026-09-28",
@@ -1529,10 +1523,6 @@
   ]
  },
  "nifty": [
-  [
-   "2025-12-17",
-   25818.55
-  ],
   [
    "2025-12-18",
    25815.55
@@ -2963,16 +2953,6 @@
    "category": "Press Release",
    "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange regarding a press release for Lerodalcibep licensing agreement.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_28092026082027_SE_Intimation_of_PR_for_lerodalcibep_licensing.pdf"
-  },
-  {
-   "date": "2026-09-26",
-   "filed_at": "2026-09-26T22:18:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "Receipt of approval of the shareholders for reclassification of shareholder category",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_26092026221702_SEintimationforoutcomeofreclassification.pdf"
   }
  ],
  "routine": [
@@ -3023,7 +3003,7 @@
    "state": "usual",
    "facts": {
     "recent": 59.82899999999999,
-    "usual": 59.85770491803279,
+    "usual": 59.87266666666667,
     "months": 3
    }
   },
