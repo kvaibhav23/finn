@@ -1,20 +1,20 @@
 {
  "symbol": "DMART",
- "generated_at": "2026-12-24T10:51:23Z",
+ "generated_at": "2026-12-24T17:54:29Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-23",
-  "close": 3466.0,
-  "change": 7.0,
-  "change_pct": 0.20237062734893563,
+  "as_of": "2026-12-24",
+  "close": 3430.0,
+  "change": -36.0,
+  "change_pct": -1.0386612810155849,
   "high_52w": 4644.0,
   "low_52w": 3102.3,
-  "range_position": 0.2359084127910747,
-  "return_1y": -9.461365654876964,
-  "nifty_return_1y": -2.487474763295472,
-  "delivery_20d": 48.541,
-  "delivery_avg": 50.2275,
-  "delivery_sessions": 60
+  "range_position": 0.21255756632289022,
+  "return_1y": -9.741592547760636,
+  "nifty_return_1y": -3.2962156827492706,
+  "delivery_20d": 49.1355,
+  "delivery_avg": 50.26967213114754,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     3466.0,
     186782,
     41.21
+   ],
+   [
+    "2026-12-24",
+    3430.0,
+    241680,
+    52.8
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-23",
    25526.0
+  ],
+  [
+   "2026-12-24",
+   25280.4
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 3115.62,
   "ttm_margin_pct": 4.197631794229519,
   "ttm_eps": 47.82,
-  "pe": 72.4801338352154,
+  "pe": 71.72731074864073,
   "pe_note": null,
-  "market_cap_cr": 226069.85,
+  "market_cap_cr": 223721.75,
   "revenue_yoy_pct": 17.79597392707015,
   "pat_yoy_pct": 8.48799007081842,
   "net_npa_pct": null,
@@ -2802,9 +2812,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -9.461365654876964,
-    "nifty_return_1y": -2.487474763295472,
-    "close": 3466.0,
+    "return_1y": -9.741592547760636,
+    "nifty_return_1y": -3.2962156827492706,
+    "close": 3430.0,
     "low_52w": 3102.3,
     "high_52w": 4644.0
    }
@@ -2813,8 +2823,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 48.541,
-    "usual": 50.2275,
+    "recent": 49.1355,
+    "usual": 50.26967213114754,
     "months": 3
    }
   },

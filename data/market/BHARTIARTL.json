@@ -1,20 +1,20 @@
 {
  "symbol": "BHARTIARTL",
- "generated_at": "2026-12-24T10:51:23Z",
+ "generated_at": "2026-12-24T17:54:29Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-23",
-  "close": 1990.0,
-  "change": 0.0,
-  "change_pct": 0.0,
+  "as_of": "2026-12-24",
+  "close": 1940.0,
+  "change": -50.0,
+  "change_pct": -2.5125628140703515,
   "high_52w": 2172.9,
   "low_52w": 1726.3,
-  "range_position": 0.5904612628750558,
-  "return_1y": -6.260304300720721,
-  "nifty_return_1y": -2.487474763295472,
-  "delivery_20d": 62.84400000000001,
-  "delivery_avg": 65.33166666666666,
-  "delivery_sessions": 60
+  "range_position": 0.47850425436632327,
+  "return_1y": -8.649997645618491,
+  "nifty_return_1y": -3.2962156827492706,
+  "delivery_20d": 63.0515,
+  "delivery_avg": 65.23147540983607,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     1990.0,
     5043776,
     70.75
+   ],
+   [
+    "2026-12-24",
+    1940.0,
+    6523761,
+    59.22
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-23",
    25526.0
+  ],
+  [
+   "2026-12-24",
+   25280.4
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 38472.2,
   "ttm_margin_pct": 16.816139773600476,
   "ttm_eps": 50.78,
-  "pe": 39.18865695155573,
+  "pe": 38.20401732965735,
   "pe_note": null,
-  "market_cap_cr": 1241919.2,
+  "market_cap_cr": 1210715.2,
   "revenue_yoy_pct": 16.745676512213926,
   "pat_yoy_pct": 23.808202709575998,
   "net_npa_pct": null,
@@ -2970,8 +2980,31 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_12112026172851_Airtel_Stx_Intimation.pdf"
   }
  ],
- "move": null,
+ "move": {
+  "date": "2026-12-24",
+  "change_pct": -2.5125628140703515,
+  "typical_pct": 0.8207934336525335,
+  "times": 3.061139028475701,
+  "volume_x": 0.817680970808873,
+  "biggest_in_year": false,
+  "nifty_change_pct": -0.9621562328606115,
+  "filings": []
+ },
  "signals": [
+  {
+   "key": "move",
+   "state": "down",
+   "facts": {
+    "date": "2026-12-24",
+    "change_pct": -2.5125628140703515,
+    "typical_pct": 0.8207934336525335,
+    "times": 3.061139028475701,
+    "volume_x": 0.817680970808873,
+    "biggest_in_year": false,
+    "nifty_change_pct": -0.9621562328606115
+   },
+   "items": []
+  },
   {
    "key": "track",
    "state": "none",
@@ -2981,9 +3014,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -6.260304300720721,
-    "nifty_return_1y": -2.487474763295472,
-    "close": 1990.0,
+    "return_1y": -8.649997645618491,
+    "nifty_return_1y": -3.2962156827492706,
+    "close": 1940.0,
     "low_52w": 1726.3,
     "high_52w": 2172.9
    }
@@ -2992,8 +3025,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 62.84400000000001,
-    "usual": 65.33166666666666,
+    "recent": 63.0515,
+    "usual": 65.23147540983607,
     "months": 3
    }
   },
@@ -3039,5 +3072,17 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": []
+ "events": [
+  {
+   "id": "c1e77f2e1bd1bed6",
+   "symbol": "BHARTIARTL",
+   "kind": "move",
+   "date": "2026-12-24",
+   "facts": {
+    "change_pct": -2.5125628140703515,
+    "times": 3.061139028475701,
+    "biggest_in_year": false
+   }
+  }
+ ]
 }

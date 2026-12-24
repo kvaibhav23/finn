@@ -1,20 +1,20 @@
 {
  "symbol": "ITC",
- "generated_at": "2026-12-24T10:51:24Z",
+ "generated_at": "2026-12-24T17:54:30Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-23",
-  "close": 303.9,
-  "change": 2.0,
-  "change_pct": 0.662471016893007,
-  "high_52w": 409.5,
+  "as_of": "2026-12-24",
+  "close": 296.5,
+  "change": -7.399999999999977,
+  "change_pct": -2.4350115169463615,
+  "high_52w": 407.15,
   "low_52w": 252.8,
-  "range_position": 0.32610082961072095,
-  "return_1y": -25.395851233582924,
-  "nifty_return_1y": -2.487474763295472,
-  "delivery_20d": 54.38099999999999,
-  "delivery_avg": 54.089000000000006,
-  "delivery_sessions": 60
+  "range_position": 0.28312277291869126,
+  "return_1y": -27.07820954254796,
+  "nifty_return_1y": -3.2962156827492706,
+  "delivery_20d": 54.036,
+  "delivery_avg": 53.98213114754098,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1519,6 +1519,12 @@
     303.9,
     10934500,
     45.93
+   ],
+   [
+    "2026-12-24",
+    296.5,
+    13117553,
+    47.57
    ]
   ]
  },
@@ -2522,6 +2528,10 @@
   [
    "2026-12-23",
    25526.0
+  ],
+  [
+   "2026-12-24",
+   25280.4
   ]
  ],
  "results": {
@@ -2535,9 +2545,9 @@
   "ttm_pat_cr": 19226.31,
   "ttm_margin_pct": 18.20159307286522,
   "ttm_eps": 15.07,
-  "pe": 20.165892501658924,
+  "pe": 19.674850696748507,
   "pe_note": null,
-  "market_cap_cr": 380801.89499999996,
+  "market_cap_cr": 371529.325,
   "revenue_yoy_pct": 43.85868179410291,
   "pat_yoy_pct": -18.455813594778803,
   "net_npa_pct": null,
@@ -2731,8 +2741,31 @@
   "2026-12-17T11:55:00+05:30"
  ],
  "calls": [],
- "move": null,
+ "move": {
+  "date": "2026-12-24",
+  "change_pct": -2.4350115169463615,
+  "typical_pct": 0.7760742002649978,
+  "times": 3.137601425372605,
+  "volume_x": 0.7132551991659726,
+  "biggest_in_year": false,
+  "nifty_change_pct": -0.9621562328606115,
+  "filings": []
+ },
  "signals": [
+  {
+   "key": "move",
+   "state": "down",
+   "facts": {
+    "date": "2026-12-24",
+    "change_pct": -2.4350115169463615,
+    "typical_pct": 0.7760742002649978,
+    "times": 3.137601425372605,
+    "volume_x": 0.7132551991659726,
+    "biggest_in_year": false,
+    "nifty_change_pct": -0.9621562328606115
+   },
+   "items": []
+  },
   {
    "key": "track",
    "state": "none",
@@ -2742,19 +2775,19 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -25.395851233582924,
-    "nifty_return_1y": -2.487474763295472,
-    "close": 303.9,
+    "return_1y": -27.07820954254796,
+    "nifty_return_1y": -3.2962156827492706,
+    "close": 296.5,
     "low_52w": 252.8,
-    "high_52w": 409.5
+    "high_52w": 407.15
    }
   },
   {
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 54.38099999999999,
-    "usual": 54.089000000000006,
+    "recent": 54.036,
+    "usual": 53.98213114754098,
     "months": 3
    }
   },
@@ -2772,5 +2805,17 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": []
+ "events": [
+  {
+   "id": "a6dd22bcdd3648a0",
+   "symbol": "ITC",
+   "kind": "move",
+   "date": "2026-12-24",
+   "facts": {
+    "change_pct": -2.4350115169463615,
+    "times": 3.137601425372605,
+    "biggest_in_year": false
+   }
+  }
+ ]
 }
