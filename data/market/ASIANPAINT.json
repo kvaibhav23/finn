@@ -1,6 +1,6 @@
 {
  "symbol": "ASIANPAINT",
- "generated_at": "2026-12-25T17:54:53Z",
+ "generated_at": "2026-12-25T23:30:55Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-24",
@@ -20,12 +20,6 @@
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-18",
-    2759.7,
-    417994,
-    null
-   ],
    [
     "2025-12-19",
     2799.9,
@@ -1524,10 +1518,6 @@
  },
  "nifty": [
   [
-   "2025-12-18",
-   25815.55
-  ],
-  [
    "2025-12-19",
    25966.4
   ],
@@ -2637,6 +2627,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-25",
+   "filed_at": "2026-12-25T15:22:00+05:30",
+   "tag": "Regulatory or legal",
+   "priority": 1,
+   "worth_a_look": true,
+   "category": "Action(s) taken or orders passed",
+   "subject": "An Order passed under Sections 73 and 122 of both, the Central Goods and Services Tax Act, 2017, Integrated Goods and Services Tax Act, 2017 and the corresponding provisions of the Punjab Goods and Services Tax Act, 2017 ( Acts ) for FY 2022-23 confirming demand of tax amounting ",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_25122026152138_Reg30IntimationPenaltyOrderSigned.pdf"
+  },
+  {
    "date": "2026-12-10",
    "filed_at": "2026-12-10T14:03:00+05:30",
    "tag": "Other",
@@ -2927,13 +2927,21 @@
   },
   {
    "key": "filings",
-   "state": "clear",
+   "state": "flagged",
    "facts": {
-    "count": 0,
+    "count": 1,
     "days": 90,
-    "tags": []
+    "tags": [
+     "Regulatory or legal"
+    ]
    },
-   "items": []
+   "items": [
+    {
+     "date": "2026-12-25",
+     "tag": "Regulatory or legal",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_25122026152138_Reg30IntimationPenaltyOrderSigned.pdf"
+    }
+   ]
   }
  ],
  "rerun": null,
@@ -2946,5 +2954,16 @@
   "Dropped": 1,
   "On track": 1
  },
- "events": []
+ "events": [
+  {
+   "id": "b4cdfcda09423f56",
+   "symbol": "ASIANPAINT",
+   "kind": "flag",
+   "date": "2026-12-25",
+   "facts": {
+    "tag": "Regulatory or legal",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_25122026152138_Reg30IntimationPenaltyOrderSigned.pdf"
+   }
+  }
+ ]
 }
