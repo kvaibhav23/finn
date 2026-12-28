@@ -1,31 +1,25 @@
 {
  "symbol": "ASIANPAINT",
- "generated_at": "2026-12-25T23:30:55Z",
+ "generated_at": "2026-12-28T12:15:36Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-24",
-  "close": 2470.0,
-  "change": -45.0,
-  "change_pct": -1.7892644135188873,
+  "as_of": "2026-12-28",
+  "close": 2477.9,
+  "change": 7.900000000000091,
+  "change_pct": 0.3198380566801662,
   "high_52w": 2914.5,
   "low_52w": 2115.0,
-  "range_position": 0.4440275171982489,
-  "return_1y": -11.326512295817626,
-  "nifty_return_1y": -3.2962156827492706,
-  "delivery_20d": 53.387,
-  "delivery_avg": 53.7575,
+  "range_position": 0.4539086929330833,
+  "return_1y": -9.779719643182228,
+  "nifty_return_1y": -2.5022751446684754,
+  "delivery_20d": 53.265,
+  "delivery_avg": 53.229,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-19",
-    2799.9,
-    3895542,
-    null
-   ],
    [
     "2025-12-22",
     2807.6,
@@ -1158,7 +1152,7 @@
     "2026-09-28",
     2420.0,
     1097754,
-    73.2
+    null
    ],
    [
     "2026-09-29",
@@ -1513,14 +1507,16 @@
     2470.0,
     271326,
     41.42
+   ],
+   [
+    "2026-12-28",
+    2477.9,
+    269527,
+    41.49
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-19",
-   25966.4
-  ],
   [
    "2025-12-22",
    26172.4
@@ -2512,6 +2508,10 @@
   [
    "2026-12-24",
    25280.4
+  ],
+  [
+   "2026-12-28",
+   25390.65
   ]
  ],
  "results": {
@@ -2525,9 +2525,9 @@
   "ttm_pat_cr": 4904.21,
   "ttm_margin_pct": 12.694627301546872,
   "ttm_eps": 50.46000000000001,
-  "pe": 48.94966309948473,
+  "pe": 49.10622275069361,
   "pe_note": null,
-  "market_cap_cr": 236922.4,
+  "market_cap_cr": 237680.168,
   "revenue_yoy_pct": 16.94050241054379,
   "pat_yoy_pct": 6.591830922286723,
   "net_npa_pct": null,
@@ -2909,9 +2909,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -11.326512295817626,
-    "nifty_return_1y": -3.2962156827492706,
-    "close": 2470.0,
+    "return_1y": -9.779719643182228,
+    "nifty_return_1y": -2.5022751446684754,
+    "close": 2477.9,
     "low_52w": 2115.0,
     "high_52w": 2914.5
    }
@@ -2920,8 +2920,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 53.387,
-    "usual": 53.7575,
+    "recent": 53.265,
+    "usual": 53.229,
     "months": 3
    }
   },
@@ -2954,16 +2954,5 @@
   "Dropped": 1,
   "On track": 1
  },
- "events": [
-  {
-   "id": "b4cdfcda09423f56",
-   "symbol": "ASIANPAINT",
-   "kind": "flag",
-   "date": "2026-12-25",
-   "facts": {
-    "tag": "Regulatory or legal",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_25122026152138_Reg30IntimationPenaltyOrderSigned.pdf"
-   }
-  }
- ]
+ "events": []
 }

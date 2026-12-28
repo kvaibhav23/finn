@@ -1,31 +1,25 @@
 {
  "symbol": "LT",
- "generated_at": "2026-12-25T23:31:49Z",
+ "generated_at": "2026-12-28T12:16:30Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-28",
   "close": 4220.0,
-  "change": -65.39999999999964,
-  "change_pct": -1.5261119148737512,
+  "change": 0.0,
+  "change_pct": 0.0,
   "high_52w": 4440.0,
   "low_52w": 3288.1,
   "range_position": 0.8090111988887925,
-  "return_1y": 4.1049930925596945,
-  "nifty_return_1y": -3.2962156827492706,
-  "delivery_20d": 54.6385,
-  "delivery_avg": 56.36866666666666,
+  "return_1y": 4.267042225681306,
+  "nifty_return_1y": -2.5022751446684754,
+  "delivery_20d": 55.0125,
+  "delivery_avg": 56.39366666666667,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-19",
-    4073.5,
-    1327935,
-    null
-   ],
    [
     "2025-12-22",
     4072.4,
@@ -1158,7 +1152,7 @@
     "2026-09-28",
     3766.4,
     1361601,
-    57.82
+    null
    ],
    [
     "2026-09-29",
@@ -1513,14 +1507,16 @@
     4220.0,
     1007074,
     47.28
+   ],
+   [
+    "2026-12-28",
+    4220.0,
+    1423559,
+    59.32
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-19",
-   25966.4
-  ],
   [
    "2025-12-22",
    26172.4
@@ -2512,6 +2508,10 @@
   [
    "2026-12-24",
    25280.4
+  ],
+  [
+   "2026-12-28",
+   25390.65
   ]
  ],
  "results": {
@@ -2616,6 +2616,16 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-28",
+   "filed_at": "2026-12-28T09:47:00+05:30",
+   "tag": "Press release",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Press Release",
+   "subject": "Larsen & Toubro Limited has informed the Exchange regarding a press release dated December 28, 2026, titled \"L&T s Vyoma.AI unveils LTN Compute (LTN) with NVIDIA\".",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_28122026094704_PressRelease28122026.pdf"
+  },
   {
    "date": "2026-12-22",
    "filed_at": "2026-12-22T17:16:00+05:30",
@@ -2984,8 +2994,8 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": 4.1049930925596945,
-    "nifty_return_1y": -3.2962156827492706,
+    "return_1y": 4.267042225681306,
+    "nifty_return_1y": -2.5022751446684754,
     "close": 4220.0,
     "low_52w": 3288.1,
     "high_52w": 4440.0
@@ -2995,8 +3005,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 54.6385,
-    "usual": 56.36866666666666,
+    "recent": 55.0125,
+    "usual": 56.39366666666667,
     "months": 3
    }
   },

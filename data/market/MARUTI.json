@@ -1,31 +1,25 @@
 {
  "symbol": "MARUTI",
- "generated_at": "2026-12-25T23:31:55Z",
+ "generated_at": "2026-12-28T12:16:35Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-24",
-  "close": 13231.0,
-  "change": -219.0,
-  "change_pct": -1.6282527881040898,
+  "as_of": "2026-12-28",
+  "close": 13150.0,
+  "change": -81.0,
+  "change_pct": -0.6121986244425948,
   "high_52w": 17370.0,
   "low_52w": 10985.0,
-  "range_position": 0.35176194205168365,
-  "return_1y": -20.786685026641916,
-  "nifty_return_1y": -3.2962156827492706,
-  "delivery_20d": 44.9055,
-  "delivery_avg": 50.6395,
+  "range_position": 0.33907595927956147,
+  "return_1y": -20.76403952759701,
+  "nifty_return_1y": -2.5022751446684754,
+  "delivery_20d": 45.417500000000004,
+  "delivery_avg": 50.67516666666667,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-19",
-    16414.0,
-    360190,
-    null
-   ],
    [
     "2025-12-22",
     16649.0,
@@ -1158,7 +1152,7 @@
     "2026-09-28",
     12008.0,
     301830,
-    53.67
+    null
    ],
    [
     "2026-09-29",
@@ -1513,14 +1507,16 @@
     13231.0,
     256444,
     47.75
+   ],
+   [
+    "2026-12-28",
+    13150.0,
+    233561,
+    55.81
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-19",
-   25966.4
-  ],
   [
    "2025-12-22",
    26172.4
@@ -2512,6 +2508,10 @@
   [
    "2026-12-24",
    25280.4
+  ],
+  [
+   "2026-12-28",
+   25390.65
   ]
  ],
  "results": {
@@ -2525,9 +2525,9 @@
   "ttm_pat_cr": 13451.1,
   "ttm_margin_pct": 6.460914185422199,
   "ttm_eps": 427.83,
-  "pe": 30.925835027931655,
+  "pe": 30.73650749129327,
   "pe_note": null,
-  "market_cap_cr": 415982.64,
+  "market_cap_cr": 413436.0,
   "revenue_yoy_pct": 26.004269770122,
   "pat_yoy_pct": -26.363093460734543,
   "net_npa_pct": null,
@@ -2935,16 +2935,6 @@
    "category": "Change in Management",
    "subject": "Maruti Suzuki India Limited has informed the Exchange about change in Management",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_30092026094634_STxIntimation_ChangeinManagement_30Sep2026.pdf"
-  },
-  {
-   "date": "2026-09-28",
-   "filed_at": "2026-09-28T17:06:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "Maruti Suzuki India Limited has informed the Exchange about Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTI_28092026170516_STxIntimation_28Sep2026.pdf"
   }
  ],
  "routine": [
@@ -2984,9 +2974,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -20.786685026641916,
-    "nifty_return_1y": -3.2962156827492706,
-    "close": 13231.0,
+    "return_1y": -20.76403952759701,
+    "nifty_return_1y": -2.5022751446684754,
+    "close": 13150.0,
     "low_52w": 10985.0,
     "high_52w": 17370.0
    }
@@ -2995,8 +2985,8 @@
    "key": "delivery",
    "state": "lower",
    "facts": {
-    "recent": 44.9055,
-    "usual": 50.6395,
+    "recent": 45.417500000000004,
+    "usual": 50.67516666666667,
     "months": 3
    }
   },

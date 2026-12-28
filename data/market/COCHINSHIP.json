@@ -1,31 +1,25 @@
 {
  "symbol": "COCHINSHIP",
- "generated_at": "2026-12-25T23:31:09Z",
+ "generated_at": "2026-12-28T12:15:50Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-24",
-  "close": 1065.0,
-  "change": -15.0,
-  "change_pct": -1.388888888888884,
+  "as_of": "2026-12-28",
+  "close": 1066.2,
+  "change": 1.2000000000000455,
+  "change_pct": 0.11267605633802358,
   "high_52w": 1842.8,
-  "low_52w": 1058.5,
-  "range_position": 0.008287645033788092,
-  "return_1y": -35.42715091250833,
-  "nifty_return_1y": -3.2962156827492706,
-  "delivery_20d": 33.281,
-  "delivery_avg": 36.74483333333333,
+  "low_52w": 1054.3,
+  "range_position": 0.015091946734305759,
+  "return_1y": -35.463954966406384,
+  "nifty_return_1y": -2.5022751446684754,
+  "delivery_20d": 33.6495,
+  "delivery_avg": 36.71183333333333,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-19",
-    1548.3,
-    606429,
-    null
-   ],
    [
     "2025-12-22",
     1666.3,
@@ -1158,7 +1152,7 @@
     "2026-09-28",
     1329.0,
     450410,
-    39.3
+    null
    ],
    [
     "2026-09-29",
@@ -1513,14 +1507,16 @@
     1065.0,
     696715,
     33.14
+   ],
+   [
+    "2026-12-28",
+    1066.2,
+    475462,
+    37.32
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-19",
-   25966.4
-  ],
   [
    "2025-12-22",
    26172.4
@@ -2512,6 +2508,10 @@
   [
    "2026-12-24",
    25280.4
+  ],
+  [
+   "2026-12-28",
+   25390.65
   ]
  ],
  "results": {
@@ -2525,9 +2525,9 @@
   "ttm_pat_cr": 626.381,
   "ttm_margin_pct": 12.096750209131036,
   "ttm_eps": 23.809999999999995,
-  "pe": 44.72910541789165,
+  "pe": 44.779504409911816,
   "pe_note": null,
-  "market_cap_cr": 28018.1052,
+  "market_cap_cr": 28049.674896,
   "revenue_yoy_pct": 11.675782779901533,
   "pat_yoy_pct": -49.993397031826305,
   "net_npa_pct": null,
@@ -2765,16 +2765,6 @@
    "category": "Shareholders meeting",
    "subject": "Cochin Shipyard Limited has submitted the Exchange a copy Srutinizers report of Annual General Meeting held on September 29, 2026. Further, the company has informed the Exchange regarding voting results.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/Aswi4739_30092026141622_SE_Intimation_sd.pdf"
-  },
-  {
-   "date": "2026-09-29",
-   "filed_at": "2026-09-29T15:01:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Shareholders meeting",
-   "subject": "Cochin Shipyard Limited has informed the Exchange regarding Proceedings of Annual General Meeting held on September 29, 2026",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/Aswi4739_29092026150133_SE_Intimation_sd.pdf"
   }
  ],
  "routine": [
@@ -2798,10 +2788,10 @@
    "key": "price",
    "state": "low",
    "facts": {
-    "return_1y": -35.42715091250833,
-    "nifty_return_1y": -3.2962156827492706,
-    "close": 1065.0,
-    "low_52w": 1058.5,
+    "return_1y": -35.463954966406384,
+    "nifty_return_1y": -2.5022751446684754,
+    "close": 1066.2,
+    "low_52w": 1054.3,
     "high_52w": 1842.8
    }
   },
@@ -2809,8 +2799,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 33.281,
-    "usual": 36.74483333333333,
+    "recent": 33.6495,
+    "usual": 36.71183333333333,
     "months": 3
    }
   },

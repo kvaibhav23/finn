@@ -1,31 +1,25 @@
 {
  "symbol": "SUNPHARMA",
- "generated_at": "2026-12-25T23:32:08Z",
+ "generated_at": "2026-12-28T12:16:48Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-24",
-  "close": 2130.5,
-  "change": -23.5,
-  "change_pct": -1.0909935004642546,
+  "as_of": "2026-12-28",
+  "close": 2149.0,
+  "change": 18.5,
+  "change_pct": 0.8683407650786235,
   "high_52w": 2182.2,
   "low_52w": 1583.7,
-  "range_position": 0.9136173767752718,
-  "return_1y": 22.654001151410476,
-  "nifty_return_1y": -3.2962156827492706,
-  "delivery_20d": 59.82899999999999,
-  "delivery_avg": 59.87266666666667,
+  "range_position": 0.9445279866332501,
+  "return_1y": 24.978191334690326,
+  "nifty_return_1y": -2.5022751446684754,
+  "delivery_20d": 59.052,
+  "delivery_avg": 59.64433333333333,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-19",
-    1744.9,
-    2768986,
-    null
-   ],
    [
     "2025-12-22",
     1769.8,
@@ -1158,7 +1152,7 @@
     "2026-09-28",
     1838.0,
     947719,
-    64.31
+    null
    ],
    [
     "2026-09-29",
@@ -1513,14 +1507,16 @@
     2130.5,
     1163659,
     52.95
+   ],
+   [
+    "2026-12-28",
+    2149.0,
+    1601578,
+    50.61
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-19",
-   25966.4
-  ],
   [
    "2025-12-22",
    26172.4
@@ -2512,6 +2508,10 @@
   [
    "2026-12-24",
    25280.4
+  ],
+  [
+   "2026-12-28",
+   25390.65
   ]
  ],
  "results": {
@@ -2525,9 +2525,9 @@
   "ttm_pat_cr": 10987.13,
   "ttm_margin_pct": 17.827301620680007,
   "ttm_eps": 45.7,
-  "pe": 46.61925601750547,
+  "pe": 47.02407002188183,
   "pe_note": null,
-  "market_cap_cr": 511170.865,
+  "market_cap_cr": 515609.57,
   "revenue_yoy_pct": 11.88260232029843,
   "pat_yoy_pct": -36.15673850781612,
   "net_npa_pct": null,
@@ -2913,39 +2913,10 @@
    "category": "Press Release",
    "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange regarding a press release dated October 01, 2026, titled \"New LEQSELVI® (deuruxolitinib) Two-YearData in Severe Alopecia Areata Showed Sustained Efficacy and Safety at EADV Congress 2026\".",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA123_01102026174411_SEIntimationPR_1Oct2026.pdf"
-  },
-  {
-   "date": "2026-09-29",
-   "filed_at": "2026-09-29T19:22:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Updates",
-   "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange regarding 'ESG Overview for FY 2025-26'.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_29092026192130_ESGOVerview2025-26.pdf"
-  },
-  {
-   "date": "2026-09-28",
-   "filed_at": "2026-09-28T20:09:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Updates",
-   "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange regarding 'Completion and Result of Postal Ballot dated 25 August 2026'.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_28092026200828_SEIntimationforVR.pdf"
-  },
-  {
-   "date": "2026-09-28",
-   "filed_at": "2026-09-28T08:20:00+05:30",
-   "tag": "Press release",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Press Release",
-   "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange regarding a press release for Lerodalcibep licensing agreement.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_28092026082027_SE_Intimation_of_PR_for_lerodalcibep_licensing.pdf"
   }
  ],
  "routine": [
+  "2026-12-26T20:28:00+05:30",
   "2026-12-02T17:17:00+05:30"
  ],
  "calls": [
@@ -2981,9 +2952,9 @@
    "key": "price",
    "state": "high",
    "facts": {
-    "return_1y": 22.654001151410476,
-    "nifty_return_1y": -3.2962156827492706,
-    "close": 2130.5,
+    "return_1y": 24.978191334690326,
+    "nifty_return_1y": -2.5022751446684754,
+    "close": 2149.0,
     "low_52w": 1583.7,
     "high_52w": 2182.2
    }
@@ -2992,8 +2963,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 59.82899999999999,
-    "usual": 59.87266666666667,
+    "recent": 59.052,
+    "usual": 59.64433333333333,
     "months": 3
    }
   },

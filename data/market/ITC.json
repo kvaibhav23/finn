@@ -1,31 +1,25 @@
 {
  "symbol": "ITC",
- "generated_at": "2026-12-25T23:31:40Z",
+ "generated_at": "2026-12-28T12:16:21Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-24",
-  "close": 296.5,
-  "change": -7.399999999999977,
-  "change_pct": -2.4350115169463615,
-  "high_52w": 407.15,
+  "as_of": "2026-12-28",
+  "close": 297.2,
+  "change": 0.6999999999999886,
+  "change_pct": 0.23608768971332683,
+  "high_52w": 404.8,
   "low_52w": 252.8,
-  "range_position": 0.28312277291869126,
-  "return_1y": -27.07820954254796,
-  "nifty_return_1y": -3.2962156827492706,
-  "delivery_20d": 54.036,
-  "delivery_avg": 53.948,
+  "range_position": 0.2921052631578946,
+  "return_1y": -26.462946925646413,
+  "nifty_return_1y": -2.5022751446684754,
+  "delivery_20d": 55.434000000000005,
+  "delivery_avg": 54.20433333333334,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-19",
-    401.05,
-    10654835,
-    null
-   ],
    [
     "2025-12-22",
     402.7,
@@ -1158,7 +1152,7 @@
     "2026-09-28",
     265.2,
     7863377,
-    60.83
+    null
    ],
    [
     "2026-09-29",
@@ -1513,14 +1507,16 @@
     296.5,
     13117553,
     47.57
+   ],
+   [
+    "2026-12-28",
+    297.2,
+    30423744,
+    76.21
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-19",
-   25966.4
-  ],
   [
    "2025-12-22",
    26172.4
@@ -2512,6 +2508,10 @@
   [
    "2026-12-24",
    25280.4
+  ],
+  [
+   "2026-12-28",
+   25390.65
   ]
  ],
  "results": {
@@ -2525,9 +2525,9 @@
   "ttm_pat_cr": 19226.31,
   "ttm_margin_pct": 18.20159307286522,
   "ttm_eps": 15.07,
-  "pe": 19.674850696748507,
+  "pe": 19.721300597213006,
   "pe_note": null,
-  "market_cap_cr": 371529.325,
+  "market_cap_cr": 372406.46,
   "revenue_yoy_pct": 43.85868179410291,
   "pat_yoy_pct": -18.455813594778803,
   "net_npa_pct": null,
@@ -2705,47 +2705,15 @@
    "category": "ESOP/ESOS/ESPS",
    "subject": "ITC Limited has informed the Exchange regarding Allotment of 1395500 Shares.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ITC_15102026192000_SE.pdf"
-  },
-  {
-   "date": "2026-09-28",
-   "filed_at": "2026-09-28T20:28:00+05:30",
-   "tag": "Expansion",
-   "priority": 1,
-   "worth_a_look": false,
-   "category": "Acquisition",
-   "subject": "ITC Limited has informed the Exchange about Acquisition of shares of Sproutlife Foods Private Limited",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ITC_28092026202850_SE_SFPL_.pdf"
   }
  ],
  "routine": [
+  "2026-12-28T16:49:00+05:30",
   "2026-12-17T11:55:00+05:30"
  ],
  "calls": [],
- "move": {
-  "date": "2026-12-24",
-  "change_pct": -2.4350115169463615,
-  "typical_pct": 0.7777593910309522,
-  "times": 3.1308031057248353,
-  "volume_x": 0.7132551991659726,
-  "biggest_in_year": false,
-  "nifty_change_pct": -0.9621562328606115,
-  "filings": []
- },
+ "move": null,
  "signals": [
-  {
-   "key": "move",
-   "state": "down",
-   "facts": {
-    "date": "2026-12-24",
-    "change_pct": -2.4350115169463615,
-    "typical_pct": 0.7777593910309522,
-    "times": 3.1308031057248353,
-    "volume_x": 0.7132551991659726,
-    "biggest_in_year": false,
-    "nifty_change_pct": -0.9621562328606115
-   },
-   "items": []
-  },
   {
    "key": "track",
    "state": "none",
@@ -2755,19 +2723,19 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -27.07820954254796,
-    "nifty_return_1y": -3.2962156827492706,
-    "close": 296.5,
+    "return_1y": -26.462946925646413,
+    "nifty_return_1y": -2.5022751446684754,
+    "close": 297.2,
     "low_52w": 252.8,
-    "high_52w": 407.15
+    "high_52w": 404.8
    }
   },
   {
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 54.036,
-    "usual": 53.948,
+    "recent": 55.434000000000005,
+    "usual": 54.20433333333334,
     "months": 3
    }
   },

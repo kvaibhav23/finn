@@ -1,31 +1,25 @@
 {
  "symbol": "HDFCBANK",
- "generated_at": "2026-12-25T23:31:27Z",
+ "generated_at": "2026-12-28T12:16:08Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-24",
-  "close": 859.8,
-  "change": -5.2000000000000455,
-  "change_pct": -0.6011560693641727,
+  "as_of": "2026-12-28",
+  "close": 857.55,
+  "change": -2.25,
+  "change_pct": -0.2616887648290267,
   "high_52w": 1006.4,
   "low_52w": 669.2,
-  "range_position": 0.5652431791221825,
-  "return_1y": -13.778580024067399,
-  "nifty_return_1y": -3.2962156827492706,
-  "delivery_20d": 53.952,
-  "delivery_avg": 57.71216666666667,
+  "range_position": 0.5585705812574139,
+  "return_1y": -13.562140913214405,
+  "nifty_return_1y": -2.5022751446684754,
+  "delivery_20d": 53.0265,
+  "delivery_avg": 57.5475,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-19",
-    985.5,
-    25952384,
-    null
-   ],
    [
     "2025-12-22",
     987.7,
@@ -1158,7 +1152,7 @@
     "2026-09-28",
     719.05,
     21675579,
-    57.58
+    null
    ],
    [
     "2026-09-29",
@@ -1513,14 +1507,16 @@
     859.8,
     15537659,
     54.89
+   ],
+   [
+    "2026-12-28",
+    857.55,
+    15191390,
+    47.7
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-19",
-   25966.4
-  ],
   [
    "2025-12-22",
    26172.4
@@ -2512,6 +2508,10 @@
   [
    "2026-12-24",
    25280.4
+  ],
+  [
+   "2026-12-28",
+   25390.65
   ]
  ],
  "results": {
@@ -2525,9 +2525,9 @@
   "ttm_pat_cr": 82124.52,
   "ttm_margin_pct": 16.220004469143458,
   "ttm_eps": 51.879999999999995,
-  "pe": 16.572860447185814,
+  "pe": 16.529491133384735,
   "pe_note": null,
-  "market_cap_cr": 1325691.228,
+  "market_cap_cr": 1322222.043,
   "revenue_yoy_pct": 9.10762704280501,
   "pat_yoy_pct": 5.554935145000139,
   "net_npa_pct": null,
@@ -3005,22 +3005,11 @@
    "category": "Change in Management",
    "subject": "HDFC Bank Limited has informed the Exchange about change in Management",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_30092026183242_SE_Intimation-_CCO.pdf"
-  },
-  {
-   "date": "2026-09-29",
-   "filed_at": "2026-09-29T12:12:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "Newspaper publication regarding special window for transfer and dematerialization of physical shares of HDFC Bank Limited.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_29092026121137_SE_Intimation_-_Special_window.pdf"
   }
  ],
  "routine": [
   "2026-12-14T19:52:00+05:30",
-  "2026-12-10T12:10:00+05:30",
-  "2026-11-27T16:12:00+05:30"
+  "2026-12-10T12:10:00+05:30"
  ],
  "calls": [
   {
@@ -3055,9 +3044,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -13.778580024067399,
-    "nifty_return_1y": -3.2962156827492706,
-    "close": 859.8,
+    "return_1y": -13.562140913214405,
+    "nifty_return_1y": -2.5022751446684754,
+    "close": 857.55,
     "low_52w": 669.2,
     "high_52w": 1006.4
    }
@@ -3066,8 +3055,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 53.952,
-    "usual": 57.71216666666667,
+    "recent": 53.0265,
+    "usual": 57.5475,
     "months": 3
    }
   },

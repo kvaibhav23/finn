@@ -1,31 +1,25 @@
 {
  "symbol": "DIXON",
- "generated_at": "2026-12-25T23:31:14Z",
+ "generated_at": "2026-12-28T12:15:55Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-24",
-  "close": 12384.0,
-  "change": -36.0,
-  "change_pct": -0.28985507246376274,
+  "as_of": "2026-12-28",
+  "close": 12325.0,
+  "change": -59.0,
+  "change_pct": -0.47642118863049365,
   "high_52w": 15000.0,
   "low_52w": 9600.0,
-  "range_position": 0.5155555555555555,
-  "return_1y": -1.9399794124633774,
-  "nifty_return_1y": -3.2962156827492706,
-  "delivery_20d": 32.947500000000005,
-  "delivery_avg": 35.03916666666667,
+  "range_position": 0.5046296296296297,
+  "return_1y": -0.024334847501616963,
+  "nifty_return_1y": -2.5022751446684754,
+  "delivery_20d": 32.8525,
+  "delivery_avg": 34.756499999999996,
   "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-19",
-    13268.0,
-    585596,
-    null
-   ],
    [
     "2025-12-22",
     12845.0,
@@ -1158,7 +1152,7 @@
     "2026-09-28",
     13640.0,
     571209,
-    45.26
+    null
    ],
    [
     "2026-09-29",
@@ -1513,14 +1507,16 @@
     12384.0,
     324311,
     54.21
+   ],
+   [
+    "2026-12-28",
+    12325.0,
+    255988,
+    28.3
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-19",
-   25966.4
-  ],
   [
    "2025-12-22",
    26172.4
@@ -2512,6 +2508,10 @@
   [
    "2026-12-24",
    25280.4
+  ],
+  [
+   "2026-12-28",
+   25390.65
   ]
  ],
  "results": {
@@ -2525,9 +2525,9 @@
   "ttm_pat_cr": 1747.23,
   "ttm_margin_pct": 2.98552373922226,
   "ttm_eps": 286.67,
-  "pe": 43.199497680259526,
+  "pe": 42.99368611992884,
   "pe_note": null,
-  "market_cap_cr": 75728.16,
+  "market_cap_cr": 75367.375,
   "revenue_yoy_pct": 46.70872646589979,
   "pat_yoy_pct": -44.90143489338876,
   "net_npa_pct": null,
@@ -2945,36 +2945,6 @@
    "category": "General Updates",
    "subject": "Dixon Technologies (India) Limited has informed the Exchange about Execution of Intellectual Property License Agreement between Dixon Electro Appliances Private Limited, a Subsidiary / Joint Venture of Dixon Technologies (India) Limited and Aviat Networks (India) Private Limited",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_30092026144453_AnnouncementAviat30092026.pdf"
-  },
-  {
-   "date": "2026-09-29",
-   "filed_at": "2026-09-29T18:33:00+05:30",
-   "tag": "Appointment",
-   "priority": 1,
-   "worth_a_look": false,
-   "category": "Change in Management",
-   "subject": "Dixon Technologies (India) Limited has informed the Exchange about change in Management",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_29092026182828_Regulation30DisclosureAGM28092026.pdf"
-  },
-  {
-   "date": "2026-09-29",
-   "filed_at": "2026-09-29T17:38:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Shareholders meeting",
-   "subject": "Dixon Technologies (India) Limited has submitted the Exchange a copy Srutinizers report of Annual General Meeting held on September 28, 2026. Further, the company has informed the Exchange regarding voting results.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_29092026173545_Scrutinizer_Report_Cover_Page29092026.pdf"
-  },
-  {
-   "date": "2026-09-28",
-   "filed_at": "2026-09-28T19:26:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Shareholders meeting",
-   "subject": "Proceeding of 33rd AGM of Dixon Technologies (India) Limited held on 28th September, 2026.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_28092026192515_Proceedingsof33rdAGM28092026.pdf"
   }
  ],
  "routine": [
@@ -3018,9 +2988,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -1.9399794124633774,
-    "nifty_return_1y": -3.2962156827492706,
-    "close": 12384.0,
+    "return_1y": -0.024334847501616963,
+    "nifty_return_1y": -2.5022751446684754,
+    "close": 12325.0,
     "low_52w": 9600.0,
     "high_52w": 15000.0
    }
@@ -3029,8 +2999,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 32.947500000000005,
-    "usual": 35.03916666666667,
+    "recent": 32.8525,
+    "usual": 34.756499999999996,
     "months": 3
    }
   },
