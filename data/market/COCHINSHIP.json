@@ -1,6 +1,6 @@
 {
  "symbol": "COCHINSHIP",
- "generated_at": "2026-12-28T12:15:50Z",
+ "generated_at": "2026-12-28T23:29:55Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-28",
@@ -13,8 +13,8 @@
   "return_1y": -35.463954966406384,
   "nifty_return_1y": -2.5022751446684754,
   "delivery_20d": 33.6495,
-  "delivery_avg": 36.71183333333333,
-  "delivery_sessions": 60
+  "delivery_avg": 36.65728813559323,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1158,7 +1158,7 @@
     "2026-09-29",
     1359.3,
     1450465,
-    39.93
+    null
    ],
    [
     "2026-09-30",
@@ -2755,16 +2755,6 @@
    "category": "Shareholders meeting",
    "subject": "Cochin Shipyard Limited has informed the Exchange regarding Notice of Postal Ballot",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/Aswi4739_08102026103735_SE_Intimation_PB_Notice_08_10_2026_sd.pdf"
-  },
-  {
-   "date": "2026-09-30",
-   "filed_at": "2026-09-30T14:16:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Shareholders meeting",
-   "subject": "Cochin Shipyard Limited has submitted the Exchange a copy Srutinizers report of Annual General Meeting held on September 29, 2026. Further, the company has informed the Exchange regarding voting results.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/Aswi4739_30092026141622_SE_Intimation_sd.pdf"
   }
  ],
  "routine": [
@@ -2800,7 +2790,7 @@
    "state": "usual",
    "facts": {
     "recent": 33.6495,
-    "usual": 36.71183333333333,
+    "usual": 36.65728813559323,
     "months": 3
    }
   },

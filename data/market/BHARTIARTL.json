@@ -1,6 +1,6 @@
 {
  "symbol": "BHARTIARTL",
- "generated_at": "2026-12-28T12:15:46Z",
+ "generated_at": "2026-12-28T23:29:50Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-28",
@@ -13,8 +13,8 @@
   "return_1y": -7.552009119407243,
   "nifty_return_1y": -2.5022751446684754,
   "delivery_20d": 63.05650000000001,
-  "delivery_avg": 65.06416666666667,
-  "delivery_sessions": 60
+  "delivery_avg": 64.93779661016949,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1158,7 +1158,7 @@
     "2026-09-29",
     1771.2,
     9811381,
-    72.52
+    null
    ],
    [
     "2026-09-30",
@@ -2985,7 +2985,7 @@
    "state": "usual",
    "facts": {
     "recent": 63.05650000000001,
-    "usual": 65.06416666666667,
+    "usual": 64.93779661016949,
     "months": 3
    }
   },
@@ -3031,16 +3031,5 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": [
-  {
-   "id": "84a98abb0480aa1a",
-   "symbol": "BHARTIARTL",
-   "kind": "flag",
-   "date": "2026-12-28",
-   "facts": {
-    "tag": "Regulatory or legal",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_28122026173254_BhartiAirtelReg30disclosure.pdf"
-   }
-  }
- ]
+ "events": []
 }

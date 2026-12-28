@@ -1,6 +1,6 @@
 {
  "symbol": "LT",
- "generated_at": "2026-12-28T12:16:30Z",
+ "generated_at": "2026-12-28T23:30:34Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-28",
@@ -13,8 +13,8 @@
   "return_1y": 4.267042225681306,
   "nifty_return_1y": -2.5022751446684754,
   "delivery_20d": 55.0125,
-  "delivery_avg": 56.39366666666667,
-  "delivery_sessions": 60
+  "delivery_avg": 56.25,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1158,7 +1158,7 @@
     "2026-09-29",
     3749.1,
     2546475,
-    64.87
+    null
    ],
    [
     "2026-09-30",
@@ -2935,26 +2935,6 @@
    "category": "Bagging/Receiving of orders/contracts",
    "subject": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_05102026093512_PressRelease05102026.pdf"
-  },
-  {
-   "date": "2026-09-30",
-   "filed_at": "2026-09-30T15:29:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "Larsen & Toubro Limited has informed the Exchange about General Updates",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_30092026152845_IntimationLTMRHL30092026.pdf"
-  },
-  {
-   "date": "2026-09-30",
-   "filed_at": "2026-09-30T12:16:00+05:30",
-   "tag": "Order or contract",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Bagging/Receiving of orders/contracts",
-   "subject": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_30092026121641_PressRelease30092026.pdf"
   }
  ],
  "routine": [
@@ -3006,7 +2986,7 @@
    "state": "usual",
    "facts": {
     "recent": 55.0125,
-    "usual": 56.39366666666667,
+    "usual": 56.25,
     "months": 3
    }
   },

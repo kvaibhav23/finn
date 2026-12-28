@@ -1,6 +1,6 @@
 {
  "symbol": "ETERNAL",
- "generated_at": "2026-12-28T12:16:03Z",
+ "generated_at": "2026-12-28T23:30:08Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-28",
@@ -13,8 +13,8 @@
   "return_1y": 46.28216503992901,
   "nifty_return_1y": -2.5022751446684754,
   "delivery_20d": 55.036,
-  "delivery_avg": 56.187,
-  "delivery_sessions": 60
+  "delivery_avg": 55.97084745762712,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1158,7 +1158,7 @@
     "2026-09-29",
     327.85,
     30822496,
-    68.94
+    null
    ],
    [
     "2026-09-30",
@@ -2815,7 +2815,7 @@
    "state": "usual",
    "facts": {
     "recent": 55.036,
-    "usual": 56.187,
+    "usual": 55.97084745762712,
     "months": 3
    }
   },

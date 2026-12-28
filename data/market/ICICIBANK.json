@@ -1,6 +1,6 @@
 {
  "symbol": "ICICIBANK",
- "generated_at": "2026-12-28T12:16:12Z",
+ "generated_at": "2026-12-28T23:30:17Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-28",
@@ -13,8 +13,8 @@
   "return_1y": 21.88981042654028,
   "nifty_return_1y": -2.5022751446684754,
   "delivery_20d": 54.859500000000004,
-  "delivery_avg": 60.08533333333333,
-  "delivery_sessions": 60
+  "delivery_avg": 59.90762711864407,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1158,7 +1158,7 @@
     "2026-09-29",
     1292.2,
     14811396,
-    70.57
+    null
    ],
    [
     "2026-09-30",
@@ -3136,7 +3136,7 @@
    "state": "lower",
    "facts": {
     "recent": 54.859500000000004,
-    "usual": 60.08533333333333,
+    "usual": 59.90762711864407,
     "months": 3
    }
   },

@@ -1,6 +1,6 @@
 {
  "symbol": "DIXON",
- "generated_at": "2026-12-28T12:15:55Z",
+ "generated_at": "2026-12-28T23:29:59Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-28",
@@ -13,8 +13,8 @@
   "return_1y": -0.024334847501616963,
   "nifty_return_1y": -2.5022751446684754,
   "delivery_20d": 32.8525,
-  "delivery_avg": 34.756499999999996,
-  "delivery_sessions": 60
+  "delivery_avg": 34.789661016949154,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1158,7 +1158,7 @@
     "2026-09-29",
     13250.0,
     305508,
-    32.8
+    null
    ],
    [
     "2026-09-30",
@@ -2935,16 +2935,6 @@
    "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "subject": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst/ Institutional Investors Meet",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_01102026155912_InvestorMeetOutcome01102026.pdf"
-  },
-  {
-   "date": "2026-09-30",
-   "filed_at": "2026-09-30T14:45:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "Dixon Technologies (India) Limited has informed the Exchange about Execution of Intellectual Property License Agreement between Dixon Electro Appliances Private Limited, a Subsidiary / Joint Venture of Dixon Technologies (India) Limited and Aviat Networks (India) Private Limited",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_30092026144453_AnnouncementAviat30092026.pdf"
   }
  ],
  "routine": [
@@ -3000,7 +2990,7 @@
    "state": "usual",
    "facts": {
     "recent": 32.8525,
-    "usual": 34.756499999999996,
+    "usual": 34.789661016949154,
     "months": 3
    }
   },

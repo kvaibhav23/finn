@@ -1,6 +1,6 @@
 {
  "symbol": "DMART",
- "generated_at": "2026-12-28T12:15:59Z",
+ "generated_at": "2026-12-28T23:30:04Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-28",
@@ -13,8 +13,8 @@
   "return_1y": -9.38374610550774,
   "nifty_return_1y": -2.5022751446684754,
   "delivery_20d": 48.8685,
-  "delivery_avg": 49.88366666666666,
-  "delivery_sessions": 60
+  "delivery_avg": 49.72779661016949,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1158,7 +1158,7 @@
     "2026-09-29",
     3750.0,
     656759,
-    59.08
+    null
    ],
    [
     "2026-09-30",
@@ -2627,6 +2627,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-28",
+   "filed_at": "2026-12-28T18:17:00+05:30",
+   "tag": "Regulatory or legal",
+   "priority": 1,
+   "worth_a_look": true,
+   "category": "Action(s) initiated or orders passed",
+   "subject": "Avenue Supermarts Limited has informed the Exchange about Action(s) initiated or orders passed",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_28122026181735_ASLInitmationReg30_28122026_GST.pdf"
+  },
+  {
    "date": "2026-12-24",
    "filed_at": "2026-12-24T18:03:00+05:30",
    "tag": "Business update",
@@ -2778,6 +2788,7 @@
   }
  ],
  "routine": [
+  "2026-12-28T18:20:00+05:30",
   "2026-12-16T18:00:00+05:30",
   "2026-12-11T16:58:00+05:30",
   "2026-12-09T18:17:00+05:30",
@@ -2814,7 +2825,7 @@
    "state": "usual",
    "facts": {
     "recent": 48.8685,
-    "usual": 49.88366666666666,
+    "usual": 49.72779661016949,
     "months": 3
    }
   },
@@ -2822,14 +2833,19 @@
    "key": "filings",
    "state": "flagged",
    "facts": {
-    "count": 3,
+    "count": 4,
     "days": 90,
     "tags": [
-     "Credit rating",
-     "Regulatory or legal"
+     "Regulatory or legal",
+     "Credit rating"
     ]
    },
    "items": [
+    {
+     "date": "2026-12-28",
+     "tag": "Regulatory or legal",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_28122026181735_ASLInitmationReg30_28122026_GST.pdf"
+    },
     {
      "date": "2026-11-24",
      "tag": "Credit rating",
@@ -2851,5 +2867,16 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": []
+ "events": [
+  {
+   "id": "4af50f2b1218d994",
+   "symbol": "DMART",
+   "kind": "flag",
+   "date": "2026-12-28",
+   "facts": {
+    "tag": "Regulatory or legal",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_28122026181735_ASLInitmationReg30_28122026_GST.pdf"
+   }
+  }
+ ]
 }

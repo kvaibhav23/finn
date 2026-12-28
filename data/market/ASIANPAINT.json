@@ -1,6 +1,6 @@
 {
  "symbol": "ASIANPAINT",
- "generated_at": "2026-12-28T12:15:36Z",
+ "generated_at": "2026-12-28T23:29:40Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-28",
@@ -13,8 +13,8 @@
   "return_1y": -9.779719643182228,
   "nifty_return_1y": -2.5022751446684754,
   "delivery_20d": 53.265,
-  "delivery_avg": 53.229,
-  "delivery_sessions": 60
+  "delivery_avg": 52.971525423728814,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1158,7 +1158,7 @@
     "2026-09-29",
     2415.0,
     909789,
-    68.42
+    null
    ],
    [
     "2026-09-30",
@@ -2921,7 +2921,7 @@
    "state": "usual",
    "facts": {
     "recent": 53.265,
-    "usual": 53.229,
+    "usual": 52.971525423728814,
     "months": 3
    }
   },

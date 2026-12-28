@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "generated_at": "2026-12-28T12:16:08Z",
+ "generated_at": "2026-12-28T23:30:12Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-28",
@@ -13,8 +13,8 @@
   "return_1y": -13.562140913214405,
   "nifty_return_1y": -2.5022751446684754,
   "delivery_20d": 53.0265,
-  "delivery_avg": 57.5475,
-  "delivery_sessions": 60
+  "delivery_avg": 57.436949152542375,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1158,7 +1158,7 @@
     "2026-09-29",
     722.7,
     42755901,
-    64.07
+    null
    ],
    [
     "2026-09-30",
@@ -2985,26 +2985,6 @@
    "category": "Change in Director(s)",
    "subject": "HDFC Bank Limited has informed the Exchange regarding Change in Director(s) of the company.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_01102026182319_SE_Intimation-_Anup_Bagchi.pdf"
-  },
-  {
-   "date": "2026-09-30",
-   "filed_at": "2026-09-30T20:36:00+05:30",
-   "tag": "Appointment",
-   "priority": 1,
-   "worth_a_look": false,
-   "category": "Change in Management",
-   "subject": "HDFC Bank Limited has informed the Exchange about change in Management",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_30092026203611_SE_intimation-_sudhir.pdf"
-  },
-  {
-   "date": "2026-09-30",
-   "filed_at": "2026-09-30T18:33:00+05:30",
-   "tag": "Appointment",
-   "priority": 1,
-   "worth_a_look": false,
-   "category": "Change in Management",
-   "subject": "HDFC Bank Limited has informed the Exchange about change in Management",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_30092026183242_SE_Intimation-_CCO.pdf"
   }
  ],
  "routine": [
@@ -3056,7 +3036,7 @@
    "state": "usual",
    "facts": {
     "recent": 53.0265,
-    "usual": 57.5475,
+    "usual": 57.436949152542375,
     "months": 3
    }
   },

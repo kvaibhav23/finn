@@ -1,6 +1,6 @@
 {
  "symbol": "INFY",
- "generated_at": "2026-12-28T12:16:17Z",
+ "generated_at": "2026-12-28T23:30:21Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-28",
@@ -13,8 +13,8 @@
   "return_1y": -33.98345510536803,
   "nifty_return_1y": -2.5022751446684754,
   "delivery_20d": 50.928,
-  "delivery_avg": 52.13183333333333,
-  "delivery_sessions": 60
+  "delivery_avg": 51.92847457627119,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1158,7 +1158,7 @@
     "2026-09-29",
     1015.4,
     12992711,
-    64.13
+    null
    ],
    [
     "2026-09-30",
@@ -2895,16 +2895,6 @@
    "category": "Updates",
    "subject": "Infosys Limited has informed the Exchange regarding 'Infosys and Columbia University Launch Strategic Collaboration Across Deep Research to Drive Innovation and Unlock Business Value'.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/Infosys_01102026173153_PR_01102026.pdf"
-  },
-  {
-   "date": "2026-09-30",
-   "filed_at": "2026-09-30T15:29:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Updates",
-   "subject": "Infosys Limited has informed the Exchange regarding 'Infosys and ABN Amro Extend Strategic Collaboration to Simplify IT Landscape and Accelerate AI-Driven Transformation'.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/INFY_30092026152928_PR_30092026.pdf"
   }
  ],
  "routine": [
@@ -2956,7 +2946,7 @@
    "state": "usual",
    "facts": {
     "recent": 50.928,
-    "usual": 52.13183333333333,
+    "usual": 51.92847457627119,
     "months": 3
    }
   },

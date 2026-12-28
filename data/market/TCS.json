@@ -1,6 +1,6 @@
 {
  "symbol": "TCS",
- "generated_at": "2026-12-28T12:16:57Z",
+ "generated_at": "2026-12-28T23:31:02Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-28",
@@ -13,8 +13,8 @@
   "return_1y": -24.01219512195122,
   "nifty_return_1y": -2.5022751446684754,
   "delivery_20d": 45.109500000000004,
-  "delivery_avg": 46.80166666666666,
-  "delivery_sessions": 60
+  "delivery_avg": 46.47016949152542,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1158,7 +1158,7 @@
     "2026-09-29",
     2032.4,
     4437783,
-    66.36
+    null
    ],
    [
     "2026-09-30",
@@ -2973,7 +2973,7 @@
    "state": "usual",
    "facts": {
     "recent": 45.109500000000004,
-    "usual": 46.80166666666666,
+    "usual": 46.47016949152542,
     "months": 3
    }
   },

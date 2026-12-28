@@ -1,6 +1,6 @@
 {
  "symbol": "KPITTECH",
- "generated_at": "2026-12-28T12:16:25Z",
+ "generated_at": "2026-12-28T23:30:30Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-28",
@@ -13,8 +13,8 @@
   "return_1y": -55.350645054581534,
   "nifty_return_1y": -2.5022751446684754,
   "delivery_20d": 29.7115,
-  "delivery_avg": 31.55933333333333,
-  "delivery_sessions": 60
+  "delivery_avg": 31.1364406779661,
+  "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1158,7 +1158,7 @@
     "2026-09-29",
     519.7,
     3351279,
-    56.51
+    null
    ],
    [
     "2026-09-30",
@@ -2861,7 +2861,7 @@
    "state": "usual",
    "facts": {
     "recent": 29.7115,
-    "usual": 31.55933333333333,
+    "usual": 31.1364406779661,
     "months": 3
    }
   },
