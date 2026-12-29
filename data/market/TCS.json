@@ -1,6 +1,6 @@
 {
  "symbol": "TCS",
- "generated_at": "2026-12-29T11:31:13Z",
+ "generated_at": "2026-12-29T20:57:49Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-29",
@@ -11,21 +11,15 @@
   "low_52w": 1976.8,
   "range_position": 0.3596708418293037,
   "return_1y": -24.01353221590036,
-  "nifty_return_1y": null,
-  "delivery_20d": 45.109500000000004,
-  "delivery_avg": 46.47016949152542,
+  "nifty_return_1y": -2.572073964713728,
+  "delivery_20d": 45.709500000000006,
+  "delivery_avg": 46.49627118644068,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-22",
-    3324.9,
-    2632816,
-    null
-   ],
    [
     "2025-12-23",
     3310.0,
@@ -1164,7 +1158,7 @@
     "2026-09-30",
     2050.6,
     3656425,
-    50.49
+    null
    ],
    [
     "2026-10-01",
@@ -1518,15 +1512,11 @@
     "2026-12-29",
     2470.7,
     2253976,
-    null
+    52.03
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-22",
-   26172.4
-  ],
   [
    "2025-12-23",
    26177.15
@@ -2518,6 +2508,10 @@
   [
    "2026-12-28",
    25390.65
+  ],
+  [
+   "2026-12-29",
+   25274.85
   ]
  ],
  "results": {
@@ -2881,49 +2875,11 @@
    "category": "Outcome of Board Meeting",
    "subject": "Tata Consultancy Services Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_08102026153124_Post_BM_SE_Letter_fin.pdf"
-  },
-  {
-   "date": "2026-10-01",
-   "filed_at": "2026-10-01T21:42:00+05:30",
-   "tag": "Press release",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Press Release",
-   "subject": "Tata Consultancy Services Limited has informed the Exchange regarding a press release dated October 01, 2026, titled \"Best Buy s Global Capability Center in India to transition to TCS\".",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_01102026214236_Signed_PRSEInt01102026.pdf"
-  },
-  {
-   "date": "2026-10-01",
-   "filed_at": "2026-10-01T20:08:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Tata Consultancy Services Limited has informed the Exchange about Schedule of meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_01102026200753_Signed_SEInt01102026.pdf"
-  },
-  {
-   "date": "2026-10-01",
-   "filed_at": "2026-10-01T18:41:00+05:30",
-   "tag": "Expansion",
-   "priority": 1,
-   "worth_a_look": false,
-   "category": "Acquisition",
-   "subject": "Tata Consultancy Services Limited has informed the Exchange about Acquisition",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_01102026184041_Signed_SE_Letter.pdf"
-  },
-  {
-   "date": "2026-10-01",
-   "filed_at": "2026-10-01T18:39:00+05:30",
-   "tag": "Board meeting",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Outcome of Board Meeting",
-   "subject": "Tata Consultancy Services Limited has informed the Exchange regarding Outcome of Meeting of Investment Committee, as empowered by the Board, held on October 01, 2026.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_01102026182634_Signed_SE_Letter.pdf"
   }
  ],
- "routine": [],
+ "routine": [
+  "2026-12-29T19:04:00+05:30"
+ ],
  "calls": [
   {
    "quarter": "Q2FY26",
@@ -2968,7 +2924,7 @@
    "state": "middle",
    "facts": {
     "return_1y": -24.01353221590036,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -2.572073964713728,
     "close": 2470.7,
     "low_52w": 1976.8,
     "high_52w": 3350.0
@@ -2978,8 +2934,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 45.109500000000004,
-    "usual": 46.47016949152542,
+    "recent": 45.709500000000006,
+    "usual": 46.49627118644068,
     "months": 3
    }
   },

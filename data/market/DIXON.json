@@ -1,6 +1,6 @@
 {
  "symbol": "DIXON",
- "generated_at": "2026-12-29T11:31:10Z",
+ "generated_at": "2026-12-29T20:56:45Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-29",
@@ -11,21 +11,15 @@
   "low_52w": 9600.0,
   "range_position": 0.4666666666666667,
   "return_1y": 2.218099013241126,
-  "nifty_return_1y": null,
-  "delivery_20d": 32.8525,
-  "delivery_avg": 34.789661016949154,
+  "nifty_return_1y": -2.572073964713728,
+  "delivery_20d": 32.707,
+  "delivery_avg": 34.6935593220339,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-22",
-    12845.0,
-    508602,
-    null
-   ],
    [
     "2025-12-23",
     12832.0,
@@ -1164,7 +1158,7 @@
     "2026-09-30",
     13100.0,
     273569,
-    46.22
+    null
    ],
    [
     "2026-10-01",
@@ -1518,15 +1512,11 @@
     "2026-12-29",
     12120.0,
     270756,
-    null
+    40.55
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-22",
-   26172.4
-  ],
   [
    "2025-12-23",
    26177.15
@@ -2518,6 +2508,10 @@
   [
    "2026-12-28",
    25390.65
+  ],
+  [
+   "2026-12-29",
+   25274.85
   ]
  ],
  "results": {
@@ -2632,6 +2626,17 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-29",
+   "filed_at": "2026-12-29T19:16:00+05:30",
+   "tag": "Resignation",
+   "priority": 1,
+   "worth_a_look": true,
+   "category": "Updates",
+   "subject": "Dixon Technologies (India) Limited has informed the Exchange regarding Cessation of proposed joint venture arrangement with HKC Overseas Limited.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_29122026191520_HKCAnnouncement.pdf",
+   "profile": null
+  },
   {
    "date": "2026-12-17",
    "filed_at": "2026-12-17T13:52:00+05:30",
@@ -2931,16 +2936,6 @@
    "category": "Agreements",
    "subject": "Dixon Technologies (India) Limited has informed the Exchange about Joint Venture Agreement executed between Dixon Technologies (India) Limited, Dixon Electroconnect Private Limited and Gemtek Technology Co., Ltd",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_07102026150006_Regulation30_DisclosureGemtek07102026.pdf"
-  },
-  {
-   "date": "2026-10-01",
-   "filed_at": "2026-10-01T15:59:00+05:30",
-   "tag": "Earnings call",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "subject": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst/ Institutional Investors Meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_01102026155912_InvestorMeetOutcome01102026.pdf"
   }
  ],
  "routine": [
@@ -2985,7 +2980,7 @@
    "state": "middle",
    "facts": {
     "return_1y": 2.218099013241126,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -2.572073964713728,
     "close": 12120.0,
     "low_52w": 9600.0,
     "high_52w": 15000.0
@@ -2995,20 +2990,28 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 32.8525,
-    "usual": 34.789661016949154,
+    "recent": 32.707,
+    "usual": 34.6935593220339,
     "months": 3
    }
   },
   {
    "key": "filings",
-   "state": "clear",
+   "state": "flagged",
    "facts": {
-    "count": 0,
+    "count": 1,
     "days": 90,
-    "tags": []
+    "tags": [
+     "Resignation"
+    ]
    },
-   "items": []
+   "items": [
+    {
+     "date": "2026-12-29",
+     "tag": "Resignation",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_29122026191520_HKCAnnouncement.pdf"
+    }
+   ]
   }
  ],
  "rerun": null,
@@ -3022,5 +3025,16 @@
   "Dropped": 1,
   "On track": 1
  },
- "events": []
+ "events": [
+  {
+   "id": "8d5c1135cd035694",
+   "symbol": "DIXON",
+   "kind": "flag",
+   "date": "2026-12-29",
+   "facts": {
+    "tag": "Resignation",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_29122026191520_HKCAnnouncement.pdf"
+   }
+  }
+ ]
 }

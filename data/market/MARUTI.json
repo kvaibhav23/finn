@@ -1,6 +1,6 @@
 {
  "symbol": "MARUTI",
- "generated_at": "2026-12-29T11:31:12Z",
+ "generated_at": "2026-12-29T20:57:27Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-29",
@@ -11,21 +11,15 @@
   "low_52w": 10985.0,
   "range_position": 0.309788566953798,
   "return_1y": -21.635836053681533,
-  "nifty_return_1y": null,
-  "delivery_20d": 45.417500000000004,
-  "delivery_avg": 50.685254237288135,
+  "nifty_return_1y": -2.572073964713728,
+  "delivery_20d": 45.463,
+  "delivery_avg": 50.767627118644064,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-22",
-    16649.0,
-    271590,
-    null
-   ],
    [
     "2025-12-23",
     16585.0,
@@ -1164,7 +1158,7 @@
     "2026-09-30",
     11967.0,
     430286,
-    55.68
+    null
    ],
    [
     "2026-10-01",
@@ -1518,15 +1512,11 @@
     "2026-12-29",
     12963.0,
     424033,
-    null
+    60.54
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-22",
-   26172.4
-  ],
   [
    "2025-12-23",
    26177.15
@@ -2518,6 +2508,10 @@
   [
    "2026-12-28",
    25390.65
+  ],
+  [
+   "2026-12-29",
+   25274.85
   ]
  ],
  "results": {
@@ -2901,26 +2895,6 @@
    "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "subject": "Maruti Suzuki India Limited has informed the Exchange about Schedule of meet",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTI_05102026163802_STxIntimation_InvstConcall_8Sep2026.pdf"
-  },
-  {
-   "date": "2026-10-01",
-   "filed_at": "2026-10-01T13:34:00+05:30",
-   "tag": "Business update",
-   "priority": 2,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "Maruti Suzuki India Limited has informed the Exchange about Maruti Suzuki Production Volume: September 2026",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTI_01102026133208_Production_Oct2026.pdf"
-  },
-  {
-   "date": "2026-10-01",
-   "filed_at": "2026-10-01T12:59:00+05:30",
-   "tag": "Press release",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Press Release",
-   "subject": "Maruti Suzuki India Limited has informed the Exchange regarding a press release dated October 01, 2026, titled \"Maruti Suzuki sales in September 2026\".",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTI_01102026125916_Sales.pdf"
   }
  ],
  "routine": [
@@ -2961,7 +2935,7 @@
    "state": "middle",
    "facts": {
     "return_1y": -21.635836053681533,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -2.572073964713728,
     "close": 12963.0,
     "low_52w": 10985.0,
     "high_52w": 17370.0
@@ -2971,8 +2945,8 @@
    "key": "delivery",
    "state": "lower",
    "facts": {
-    "recent": 45.417500000000004,
-    "usual": 50.685254237288135,
+    "recent": 45.463,
+    "usual": 50.767627118644064,
     "months": 3
    }
   },

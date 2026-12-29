@@ -1,6 +1,6 @@
 {
  "symbol": "SUNPHARMA",
- "generated_at": "2026-12-29T11:31:12Z",
+ "generated_at": "2026-12-29T20:57:40Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-29",
@@ -11,21 +11,15 @@
   "low_52w": 1583.7,
   "range_position": 0.9754385964912283,
   "return_1y": 26.222921034241775,
-  "nifty_return_1y": null,
-  "delivery_20d": 59.052,
-  "delivery_avg": 59.5728813559322,
+  "nifty_return_1y": -2.572073964713728,
+  "delivery_20d": 58.029999999999994,
+  "delivery_avg": 59.44084745762712,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-22",
-    1769.8,
-    1467257,
-    null
-   ],
    [
     "2025-12-23",
     1755.9,
@@ -1164,7 +1158,7 @@
     "2026-09-30",
     1816.6,
     2401495,
-    63.77
+    null
    ],
    [
     "2026-10-01",
@@ -1518,15 +1512,11 @@
     "2026-12-29",
     2167.5,
     2864364,
-    null
+    55.98
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-22",
-   26172.4
-  ],
   [
    "2025-12-23",
    26177.15
@@ -2518,6 +2508,10 @@
   [
    "2026-12-28",
    25390.65
+  ],
+  [
+   "2026-12-29",
+   25274.85
   ]
  ],
  "results": {
@@ -2899,26 +2893,6 @@
    "category": "Press Release",
    "subject": "Sun Pharma Establishes Endowed Professorship at Mount Sinai to Advance Dermatologic Care",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_06102026182517_SEintimationPRforMSP.pdf"
-  },
-  {
-   "date": "2026-10-01",
-   "filed_at": "2026-10-01T18:51:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Shareholders meeting",
-   "subject": "Notice of Postal Ballot October 2026",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_01102026184724_SEintimationfornoticeofpostalballot.pdf"
-  },
-  {
-   "date": "2026-10-01",
-   "filed_at": "2026-10-01T17:47:00+05:30",
-   "tag": "Press release",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Press Release",
-   "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange regarding a press release dated October 01, 2026, titled \"New LEQSELVI® (deuruxolitinib) Two-YearData in Severe Alopecia Areata Showed Sustained Efficacy and Safety at EADV Congress 2026\".",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA123_01102026174411_SEIntimationPR_1Oct2026.pdf"
   }
  ],
  "routine": [
@@ -2959,7 +2933,7 @@
    "state": "high",
    "facts": {
     "return_1y": 26.222921034241775,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -2.572073964713728,
     "close": 2167.5,
     "low_52w": 1583.7,
     "high_52w": 2182.2
@@ -2969,8 +2943,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 59.052,
-    "usual": 59.5728813559322,
+    "recent": 58.029999999999994,
+    "usual": 59.44084745762712,
     "months": 3
    }
   },

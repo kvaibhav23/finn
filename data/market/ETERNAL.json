@@ -1,6 +1,6 @@
 {
  "symbol": "ETERNAL",
- "generated_at": "2026-12-29T11:31:10Z",
+ "generated_at": "2026-12-29T20:56:55Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-29",
@@ -11,21 +11,15 @@
   "low_52w": 212.6,
   "range_position": 0.9918073485600796,
   "return_1y": 45.783984444051605,
-  "nifty_return_1y": null,
-  "delivery_20d": 55.036,
-  "delivery_avg": 55.97084745762712,
+  "nifty_return_1y": -2.572073964713728,
+  "delivery_20d": 54.517999999999994,
+  "delivery_avg": 55.861525423728814,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-22",
-    286.7,
-    14987454,
-    null
-   ],
    [
     "2025-12-23",
     284.35,
@@ -1164,7 +1158,7 @@
     "2026-09-30",
     320.0,
     28850208,
-    65.57
+    null
    ],
    [
     "2026-10-01",
@@ -1518,15 +1512,11 @@
     "2026-12-29",
     412.35,
     17914765,
-    null
+    59.12
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-22",
-   26172.4
-  ],
   [
    "2025-12-23",
    26177.15
@@ -2518,6 +2508,10 @@
   [
    "2026-12-28",
    25390.65
+  ],
+  [
+   "2026-12-29",
+   25274.85
   ]
  ],
  "results": {
@@ -2632,6 +2626,16 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-29",
+   "filed_at": "2026-12-29T19:24:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "Eternal Limited has informed the exchange regarding the order received from Additional Commissioner, CGST Gurugram Commissionerate.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_29122026192351_newSignedEternalTaxfiling29Dec2026__1_.pdf"
+  },
   {
    "date": "2026-12-25",
    "filed_at": "2026-12-25T10:24:00+05:30",
@@ -2761,16 +2765,6 @@
    "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "subject": "Eternal Limited has informed the exchange that the Company will hold its Earnings Conference Call on Wednesday, October 21, 2026 at 5 P.M. (IST), to discuss the financial results for the quarter and half year ended September 30, 2026.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_13102026181942_PriorintimationSept2026signed.pdf"
-  },
-  {
-   "date": "2026-10-01",
-   "filed_at": "2026-10-01T17:16:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "ESOP/ESOS/ESPS",
-   "subject": "Eternal Limited for informed the exchange regarding grant of stock options pursuant to approval of nomination and remuneration committee.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_01102026171038_grantDisclosureOctober12026signed.pdf"
   }
  ],
  "routine": [
@@ -2810,7 +2804,7 @@
    "state": "high",
    "facts": {
     "return_1y": 45.783984444051605,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -2.572073964713728,
     "close": 412.35,
     "low_52w": 212.6,
     "high_52w": 414.0
@@ -2820,8 +2814,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 55.036,
-    "usual": 55.97084745762712,
+    "recent": 54.517999999999994,
+    "usual": 55.861525423728814,
     "months": 3
    }
   },

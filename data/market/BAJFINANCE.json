@@ -1,6 +1,6 @@
 {
  "symbol": "BAJFINANCE",
- "generated_at": "2026-12-29T11:31:09Z",
+ "generated_at": "2026-12-29T20:56:32Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-29",
@@ -11,21 +11,15 @@
   "low_52w": 787.9,
   "range_position": 0.7783783783783781,
   "return_1y": 9.248496993987976,
-  "nifty_return_1y": null,
-  "delivery_20d": 58.742999999999995,
-  "delivery_avg": 60.03016949152542,
+  "nifty_return_1y": -2.572073964713728,
+  "delivery_20d": 57.849000000000004,
+  "delivery_avg": 59.77016949152542,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-22",
-    1007.8,
-    3921237,
-    null
-   ],
    [
     "2025-12-23",
     1011.4,
@@ -1164,7 +1158,7 @@
     "2026-09-30",
     959.4,
     6625616,
-    65.87
+    null
    ],
    [
     "2026-10-01",
@@ -1518,15 +1512,11 @@
     "2026-12-29",
     1090.3,
     3003277,
-    null
+    50.53
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-22",
-   26172.4
-  ],
   [
    "2025-12-23",
    26177.15
@@ -2518,6 +2508,10 @@
   [
    "2026-12-28",
    25390.65
+  ],
+  [
+   "2026-12-29",
+   25274.85
   ]
  ],
  "results": {
@@ -2871,7 +2865,7 @@
    "worth_a_look": false,
    "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "subject": "Bajaj Finance Limited has informed the Exchange about Schedule of meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_16102026160355_SE_Analyst_Meet.pdf"
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_16102026160340_SE_Analyst_Meet.pdf"
   },
   {
    "date": "2026-10-16",
@@ -2881,7 +2875,7 @@
    "worth_a_look": false,
    "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
    "subject": "Bajaj Finance Limited has informed the Exchange about Schedule of meet",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_16102026160340_SE_Analyst_Meet.pdf"
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_16102026160355_SE_Analyst_Meet.pdf"
   },
   {
    "date": "2026-10-13",
@@ -2912,39 +2906,10 @@
    "category": "General Updates",
    "subject": "Bajaj Finance Limited has informed the Exchange about information under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015 r/w Schedule A of Regulation 8 of SEBI (Prohibition of Insider Trading) Regulations, 2015",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_03102026110139_BFL_Pre-results_earning_intimation_Q2FY2027.pdf"
-  },
-  {
-   "date": "2026-10-01",
-   "filed_at": "2026-10-01T23:24:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Qualified Institutional Placement",
-   "subject": "Bajaj Finance Limited has informed the Exchange about qualified Institutional Placement",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_01102026232348_Outcome_post_SE_Intimation_01102026_Final.pdf"
-  },
-  {
-   "date": "2026-10-01",
-   "filed_at": "2026-10-01T23:21:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Preferential issue",
-   "subject": "Bajaj Finance Limited has informed the Exchange about Preferential issue",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_01102026232111_Outcome_post_SE_Intimation_01102026_Final.pdf"
-  },
-  {
-   "date": "2026-10-01",
-   "filed_at": "2026-10-01T23:17:00+05:30",
-   "tag": "Board meeting",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Outcome of Board Meeting",
-   "subject": "Bajaj Finance Limited has informed the Exchange regarding Outcome of Board Meeting held on October 01, 2026 - Capital raise through QIP and Preferential Issue.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_01102026231622_Outcome_post_SE_Intimation_01102026_Final.pdf"
   }
  ],
  "routine": [
+  "2026-12-29T16:37:00+05:30",
   "2026-12-03T15:23:00+05:30",
   "2026-12-03T13:13:00+05:30"
  ],
@@ -2982,7 +2947,7 @@
    "state": "middle",
    "facts": {
     "return_1y": 9.248496993987976,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -2.572073964713728,
     "close": 1090.3,
     "low_52w": 787.9,
     "high_52w": 1176.4
@@ -2992,8 +2957,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 58.742999999999995,
-    "usual": 60.03016949152542,
+    "recent": 57.849000000000004,
+    "usual": 59.77016949152542,
     "months": 3
    }
   },

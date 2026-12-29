@@ -1,6 +1,6 @@
 {
  "symbol": "RELIANCE",
- "generated_at": "2026-12-29T11:31:12Z",
+ "generated_at": "2026-12-29T20:57:36Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-29",
@@ -11,21 +11,15 @@
   "low_52w": 1152.2,
   "range_position": 0.14969538729329845,
   "return_1y": -21.001552795031053,
-  "nifty_return_1y": null,
-  "delivery_20d": 51.082499999999996,
-  "delivery_avg": 51.75559322033898,
+  "nifty_return_1y": -2.572073964713728,
+  "delivery_20d": 50.7635,
+  "delivery_avg": 51.45949152542373,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-22",
-    1575.4,
-    10184852,
-    null
-   ],
    [
     "2025-12-23",
     1570.7,
@@ -1164,7 +1158,7 @@
     "2026-09-30",
     1187.0,
     16376789,
-    69.68
+    null
    ],
    [
     "2026-10-01",
@@ -1518,15 +1512,11 @@
     "2026-12-29",
     1221.0,
     9867865,
-    null
+    52.21
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-22",
-   26172.4
-  ],
   [
    "2025-12-23",
    26177.15
@@ -2518,6 +2508,10 @@
   [
    "2026-12-28",
    25390.65
+  ],
+  [
+   "2026-12-29",
+   25274.85
   ]
  ],
  "results": {
@@ -2931,19 +2925,11 @@
    "category": "Action(s) taken or orders passed",
    "subject": "Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 is attached.",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/PVIVINMA_07102026223504_RIL_SEletter07102026.pdf"
-  },
-  {
-   "date": "2026-10-01",
-   "filed_at": "2026-10-01T15:02:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Allotment of Securities",
-   "subject": "We wish to inform that the Company has today allotted 13,00,000 Unsecured, Redeemable, Non-Convertible Debentures (\"NCDs\") of the face value of Rs. 1,00,000 each (\"PPD Series R\"), issued on private placement basis.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_01102026150203_SE_01102026.pdf"
   }
  ],
- "routine": [],
+ "routine": [
+  "2026-12-29T17:25:00+05:30"
+ ],
  "calls": [
   {
    "quarter": "Q3FY26",
@@ -2978,7 +2964,7 @@
    "state": "low",
    "facts": {
     "return_1y": -21.001552795031053,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -2.572073964713728,
     "close": 1221.0,
     "low_52w": 1152.2,
     "high_52w": 1611.8
@@ -2988,8 +2974,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 51.082499999999996,
-    "usual": 51.75559322033898,
+    "recent": 50.7635,
+    "usual": 51.45949152542373,
     "months": 3
    }
   },

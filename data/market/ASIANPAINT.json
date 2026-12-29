@@ -1,6 +1,6 @@
 {
  "symbol": "ASIANPAINT",
- "generated_at": "2026-12-29T11:31:09Z",
+ "generated_at": "2026-12-29T20:56:26Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-29",
@@ -11,21 +11,15 @@
   "low_52w": 2115.0,
   "range_position": 0.41901188242651655,
   "return_1y": -11.724436117316428,
-  "nifty_return_1y": null,
-  "delivery_20d": 53.265,
-  "delivery_avg": 52.971525423728814,
+  "nifty_return_1y": -2.572073964713728,
+  "delivery_20d": 52.21,
+  "delivery_avg": 52.80423728813559,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-22",
-    2807.6,
-    463953,
-    null
-   ],
    [
     "2025-12-23",
     2807.8,
@@ -1164,7 +1158,7 @@
     "2026-09-30",
     2402.6,
     553695,
-    68.65
+    null
    ],
    [
     "2026-10-01",
@@ -1518,15 +1512,11 @@
     "2026-12-29",
     2450.0,
     690598,
-    null
+    58.78
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-22",
-   26172.4
-  ],
   [
    "2025-12-23",
    26177.15
@@ -2518,6 +2508,10 @@
   [
    "2026-12-28",
    25390.65
+  ],
+  [
+   "2026-12-29",
+   25274.85
   ]
  ],
  "results": {
@@ -2632,6 +2626,16 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-29",
+   "filed_at": "2026-12-29T13:41:00+05:30",
+   "tag": "Regulatory or legal",
+   "priority": 1,
+   "worth_a_look": true,
+   "category": "Action(s) taken or orders passed",
+   "subject": "An order has been passed under section 73 of the Central Goods and Services Act 2017 and Integrated Goods and Services Act, 2017, imposing penalty",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29122026134034_Reg30IntimationPenaltyOrderHaryana_Signed.pdf"
+  },
   {
    "date": "2026-12-25",
    "filed_at": "2026-12-25T15:22:00+05:30",
@@ -2916,7 +2920,7 @@
    "state": "middle",
    "facts": {
     "return_1y": -11.724436117316428,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -2.572073964713728,
     "close": 2450.0,
     "low_52w": 2115.0,
     "high_52w": 2914.5
@@ -2926,8 +2930,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 53.265,
-    "usual": 52.971525423728814,
+    "recent": 52.21,
+    "usual": 52.80423728813559,
     "months": 3
    }
   },
@@ -2935,13 +2939,18 @@
    "key": "filings",
    "state": "flagged",
    "facts": {
-    "count": 1,
+    "count": 2,
     "days": 90,
     "tags": [
      "Regulatory or legal"
     ]
    },
    "items": [
+    {
+     "date": "2026-12-29",
+     "tag": "Regulatory or legal",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29122026134034_Reg30IntimationPenaltyOrderHaryana_Signed.pdf"
+    },
     {
      "date": "2026-12-25",
      "tag": "Regulatory or legal",
@@ -2960,5 +2969,16 @@
   "Dropped": 1,
   "On track": 1
  },
- "events": []
+ "events": [
+  {
+   "id": "05d062d907f1a987",
+   "symbol": "ASIANPAINT",
+   "kind": "flag",
+   "date": "2026-12-29",
+   "facts": {
+    "tag": "Regulatory or legal",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29122026134034_Reg30IntimationPenaltyOrderHaryana_Signed.pdf"
+   }
+  }
+ ]
 }

@@ -1,6 +1,6 @@
 {
  "symbol": "ICICIBANK",
- "generated_at": "2026-12-29T11:31:11Z",
+ "generated_at": "2026-12-29T20:57:04Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-29",
@@ -11,21 +11,15 @@
   "low_52w": 1187.6,
   "range_position": 0.91356783919598,
   "return_1y": 22.243728132211714,
-  "nifty_return_1y": null,
-  "delivery_20d": 54.859500000000004,
-  "delivery_avg": 59.90762711864407,
+  "nifty_return_1y": -2.572073964713728,
+  "delivery_20d": 53.95399999999999,
+  "delivery_avg": 59.5735593220339,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-22",
-    1368.5,
-    9375294,
-    null
-   ],
    [
     "2025-12-23",
     1363.0,
@@ -1164,7 +1158,7 @@
     "2026-09-30",
     1321.7,
     14095232,
-    68.37
+    null
    ],
    [
     "2026-10-01",
@@ -1518,15 +1512,11 @@
     "2026-12-29",
     1642.1,
     9577197,
-    null
+    48.66
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-22",
-   26172.4
-  ],
   [
    "2025-12-23",
    26177.15
@@ -2518,6 +2508,10 @@
   [
    "2026-12-28",
    25390.65
+  ],
+  [
+   "2026-12-29",
+   25274.85
   ]
  ],
  "results": {
@@ -3081,16 +3075,6 @@
    "category": "General Updates",
    "subject": "ICICI Bank Limited has informed the Exchange about Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_02102026174507_NSEBSE_02102026.pdf"
-  },
-  {
-   "date": "2026-10-01",
-   "filed_at": "2026-10-01T17:02:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "ICICI Bank Limited has informed the Exchange about Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_01102026170118_BSENSE01102926.pdf"
   }
  ],
  "routine": [
@@ -3131,7 +3115,7 @@
    "state": "high",
    "facts": {
     "return_1y": 22.243728132211714,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -2.572073964713728,
     "close": 1642.1,
     "low_52w": 1187.6,
     "high_52w": 1685.1
@@ -3141,8 +3125,8 @@
    "key": "delivery",
    "state": "lower",
    "facts": {
-    "recent": 54.859500000000004,
-    "usual": 59.90762711864407,
+    "recent": 53.95399999999999,
+    "usual": 59.5735593220339,
     "months": 3
    }
   },

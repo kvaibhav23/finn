@@ -1,6 +1,6 @@
 {
  "symbol": "INFY",
- "generated_at": "2026-12-29T11:31:11Z",
+ "generated_at": "2026-12-29T20:57:08Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-29",
@@ -11,21 +11,15 @@
   "low_52w": 980.4,
   "range_position": 0.1445960406634564,
   "return_1y": -33.81771751687238,
-  "nifty_return_1y": null,
-  "delivery_20d": 50.928,
-  "delivery_avg": 51.92847457627119,
+  "nifty_return_1y": -2.572073964713728,
+  "delivery_20d": 50.3015,
+  "delivery_avg": 51.76711864406779,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-22",
-    1689.6,
-    23098923,
-    null
-   ],
    [
     "2025-12-23",
     1668.3,
@@ -1164,7 +1158,7 @@
     "2026-09-30",
     994.1,
     13508984,
-    55.54
+    null
    ],
    [
     "2026-10-01",
@@ -1518,15 +1512,11 @@
     "2026-12-29",
     1088.5,
     4099265,
-    null
+    46.02
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-22",
-   26172.4
-  ],
   [
    "2025-12-23",
    26177.15
@@ -2518,6 +2508,10 @@
   [
    "2026-12-28",
    25390.65
+  ],
+  [
+   "2026-12-29",
+   25274.85
   ]
  ],
  "results": {
@@ -2891,19 +2885,10 @@
    "category": "General Updates",
    "subject": "Infosys Limited has informed the Exchange about General Updates",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/INFY_10102026224330_Infosys_October102026.pdf"
-  },
-  {
-   "date": "2026-10-01",
-   "filed_at": "2026-10-01T17:32:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Updates",
-   "subject": "Infosys Limited has informed the Exchange regarding 'Infosys and Columbia University Launch Strategic Collaboration Across Deep Research to Drive Innovation and Unlock Business Value'.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/Infosys_01102026173153_PR_01102026.pdf"
   }
  ],
  "routine": [
+  "2026-12-29T15:44:00+05:30",
   "2026-12-16T20:56:00+05:30",
   "2026-12-11T20:28:00+05:30"
  ],
@@ -2941,7 +2926,7 @@
    "state": "low",
    "facts": {
     "return_1y": -33.81771751687238,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -2.572073964713728,
     "close": 1088.5,
     "low_52w": 980.4,
     "high_52w": 1728.0
@@ -2951,8 +2936,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 50.928,
-    "usual": 51.92847457627119,
+    "recent": 50.3015,
+    "usual": 51.76711864406779,
     "months": 3
    }
   },
