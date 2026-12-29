@@ -1,17 +1,17 @@
 {
  "symbol": "TITAN",
- "generated_at": "2026-12-29T02:34:32Z",
+ "generated_at": "2026-12-29T11:31:13Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-28",
-  "close": 4791.9,
-  "change": 15.899999999999636,
-  "change_pct": 0.3329145728643068,
+  "as_of": "2026-12-29",
+  "close": 4772.0,
+  "change": -19.899999999999636,
+  "change_pct": -0.415284125294757,
   "high_52w": 5186.7,
   "low_52w": 3825.0,
-  "range_position": 0.7100682969817138,
-  "return_1y": 20.0375751503006,
-  "nifty_return_1y": -2.5022751446684754,
+  "range_position": 0.6954542116472058,
+  "return_1y": 19.788136656876777,
+  "nifty_return_1y": null,
   "delivery_20d": 55.011,
   "delivery_avg": 54.06576271186441,
   "delivery_sessions": 59
@@ -1513,6 +1513,12 @@
     4791.9,
     381807,
     53.06
+   ],
+   [
+    "2026-12-29",
+    4772.0,
+    418832,
+    null
    ]
   ]
  },
@@ -2525,9 +2531,9 @@
   "ttm_pat_cr": 7032.73,
   "ttm_margin_pct": 7.457351600110279,
   "ttm_eps": 78.94999999999999,
-  "pe": 60.695376820772644,
+  "pe": 60.44331855604814,
   "pe_note": null,
-  "market_cap_cr": 425424.8819999999,
+  "market_cap_cr": 423658.16,
   "revenue_yoy_pct": 10.088117489986658,
   "pat_yoy_pct": 113.63660714285713,
   "net_npa_pct": null,
@@ -2896,9 +2902,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": 20.0375751503006,
-    "nifty_return_1y": -2.5022751446684754,
-    "close": 4791.9,
+    "return_1y": 19.788136656876777,
+    "nifty_return_1y": null,
+    "close": 4772.0,
     "low_52w": 3825.0,
     "high_52w": 5186.7
    }

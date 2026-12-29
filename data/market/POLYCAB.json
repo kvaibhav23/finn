@@ -1,17 +1,17 @@
 {
  "symbol": "POLYCAB",
- "generated_at": "2026-12-29T02:34:31Z",
+ "generated_at": "2026-12-29T11:31:12Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-28",
-  "close": 7100.0,
-  "change": 15.0,
-  "change_pct": 0.21171489061397875,
+  "as_of": "2026-12-29",
+  "close": 7112.5,
+  "change": 12.5,
+  "change_pct": 0.17605633802817433,
   "high_52w": 10126.0,
   "low_52w": 6663.0,
-  "range_position": 0.1261911637308692,
-  "return_1y": -6.041156620128363,
-  "nifty_return_1y": -2.5022751446684754,
+  "range_position": 0.12980075079410916,
+  "return_1y": -5.084406485620874,
+  "nifty_return_1y": null,
   "delivery_20d": 48.9755,
   "delivery_avg": 50.345423728813564,
   "delivery_sessions": 59
@@ -1513,6 +1513,12 @@
     7100.0,
     191195,
     43.98
+   ],
+   [
+    "2026-12-29",
+    7112.5,
+    473862,
+    null
    ]
   ]
  },
@@ -2525,9 +2531,9 @@
   "ttm_pat_cr": 3202.423,
   "ttm_margin_pct": 9.253087282649794,
   "ttm_eps": 209.91,
-  "pe": 33.82401981801725,
+  "pe": 33.88356914868277,
   "pe_note": null,
-  "market_cap_cr": 106991.32,
+  "market_cap_cr": 107179.685,
   "revenue_yoy_pct": 52.82659465624941,
   "pat_yoy_pct": 42.86516229675925,
   "net_npa_pct": null,
@@ -2974,9 +2980,9 @@
    "key": "price",
    "state": "low",
    "facts": {
-    "return_1y": -6.041156620128363,
-    "nifty_return_1y": -2.5022751446684754,
-    "close": 7100.0,
+    "return_1y": -5.084406485620874,
+    "nifty_return_1y": null,
+    "close": 7112.5,
     "low_52w": 6663.0,
     "high_52w": 10126.0
    }

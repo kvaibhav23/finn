@@ -3,21 +3,5 @@
  "close": 25390.65,
  "change_pct": 0.43610860587648403,
  "big": false,
- "movers": [
-  {
-   "symbol": "KPITTECH",
-   "name": "KPIT Technologies Limited",
-   "change_pct": -1.4781021897810276
-  },
-  {
-   "symbol": "SUPREMEIND",
-   "name": "Supreme Industries Limited",
-   "change_pct": 1.3174729416646436
-  },
-  {
-   "symbol": "TCS",
-   "name": "Tata Consultancy Services Limited",
-   "change_pct": 0.7070992767384432
-  }
- ]
+ "movers": []
 }

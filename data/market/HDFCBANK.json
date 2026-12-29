@@ -1,17 +1,17 @@
 {
  "symbol": "HDFCBANK",
- "generated_at": "2026-12-29T02:34:30Z",
+ "generated_at": "2026-12-29T11:31:10Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-28",
-  "close": 857.55,
-  "change": -2.25,
-  "change_pct": -0.2616887648290267,
+  "as_of": "2026-12-29",
+  "close": 850.75,
+  "change": -6.7999999999999545,
+  "change_pct": -0.79295667891085,
   "high_52w": 1006.4,
   "low_52w": 669.2,
-  "range_position": 0.5585705812574139,
-  "return_1y": -13.562140913214405,
-  "nifty_return_1y": -2.5022751446684754,
+  "range_position": 0.5384045077105575,
+  "return_1y": -14.212967631340124,
+  "nifty_return_1y": null,
   "delivery_20d": 53.0265,
   "delivery_avg": 57.436949152542375,
   "delivery_sessions": 59
@@ -1513,6 +1513,12 @@
     857.55,
     15191390,
     47.7
+   ],
+   [
+    "2026-12-29",
+    850.75,
+    23532295,
+    null
    ]
   ]
  },
@@ -2525,9 +2531,9 @@
   "ttm_pat_cr": 82124.52,
   "ttm_margin_pct": 16.220004469143458,
   "ttm_eps": 51.879999999999995,
-  "pe": 16.529491133384735,
+  "pe": 16.398419429452584,
   "pe_note": null,
-  "market_cap_cr": 1322222.043,
+  "market_cap_cr": 1311737.395,
   "revenue_yoy_pct": 9.10762704280501,
   "pat_yoy_pct": 5.554935145000139,
   "net_npa_pct": null,
@@ -3024,9 +3030,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -13.562140913214405,
-    "nifty_return_1y": -2.5022751446684754,
-    "close": 857.55,
+    "return_1y": -14.212967631340124,
+    "nifty_return_1y": null,
+    "close": 850.75,
     "low_52w": 669.2,
     "high_52w": 1006.4
    }

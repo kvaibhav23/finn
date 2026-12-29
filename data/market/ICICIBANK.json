@@ -1,17 +1,17 @@
 {
  "symbol": "ICICIBANK",
- "generated_at": "2026-12-29T02:34:30Z",
+ "generated_at": "2026-12-29T11:31:11Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-28",
-  "close": 1646.0,
-  "change": 16.0,
-  "change_pct": 0.9815950920245342,
+  "as_of": "2026-12-29",
+  "close": 1642.1,
+  "change": -3.900000000000091,
+  "change_pct": -0.23693803159173799,
   "high_52w": 1685.1,
   "low_52w": 1187.6,
-  "range_position": 0.9214070351758796,
-  "return_1y": 21.88981042654028,
-  "nifty_return_1y": -2.5022751446684754,
+  "range_position": 0.91356783919598,
+  "return_1y": 22.243728132211714,
+  "nifty_return_1y": null,
   "delivery_20d": 54.859500000000004,
   "delivery_avg": 59.90762711864407,
   "delivery_sessions": 59
@@ -1513,6 +1513,12 @@
     1646.0,
     5451873,
     51.24
+   ],
+   [
+    "2026-12-29",
+    1642.1,
+    9577197,
+    null
    ]
   ]
  },
@@ -2525,9 +2531,9 @@
   "ttm_pat_cr": 62544.81,
   "ttm_margin_pct": 18.99636849197382,
   "ttm_eps": 81.42999999999999,
-  "pe": 20.213680461746286,
+  "pe": 20.16578656514798,
   "pe_note": null,
-  "market_cap_cr": 1181795.08,
+  "market_cap_cr": 1178994.958,
   "revenue_yoy_pct": 15.778237738551383,
   "pat_yoy_pct": 21.432269016020868,
   "net_npa_pct": 0.0032,
@@ -3124,9 +3130,9 @@
    "key": "price",
    "state": "high",
    "facts": {
-    "return_1y": 21.88981042654028,
-    "nifty_return_1y": -2.5022751446684754,
-    "close": 1646.0,
+    "return_1y": 22.243728132211714,
+    "nifty_return_1y": null,
+    "close": 1642.1,
     "low_52w": 1187.6,
     "high_52w": 1685.1
    }
