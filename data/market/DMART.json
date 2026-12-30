@@ -1,17 +1,17 @@
 {
  "symbol": "DMART",
- "generated_at": "2026-12-30T00:56:35Z",
+ "generated_at": "2026-12-30T11:10:14Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-29",
-  "close": 3409.5,
-  "change": -22.5,
-  "change_pct": -0.6555944055944063,
+  "as_of": "2026-12-30",
+  "close": 3520.0,
+  "change": 110.5,
+  "change_pct": 3.2409444200029336,
   "high_52w": 4644.0,
   "low_52w": 3102.3,
-  "range_position": 0.1992605565285074,
-  "return_1y": -9.99208025343189,
-  "nifty_return_1y": -2.572073964713728,
+  "range_position": 0.2709346824933514,
+  "return_1y": -6.2208605301718345,
+  "nifty_return_1y": null,
   "delivery_20d": 48.304,
   "delivery_avg": 49.75254237288136,
   "delivery_sessions": 59
@@ -1513,6 +1513,12 @@
     3409.5,
     287429,
     60.92
+   ],
+   [
+    "2026-12-30",
+    3520.0,
+    625373,
+    null
    ]
   ]
  },
@@ -2525,9 +2531,9 @@
   "ttm_pat_cr": 3115.62,
   "ttm_margin_pct": 4.197631794229519,
   "ttm_eps": 47.82,
-  "pe": 71.29861982434127,
+  "pe": 73.60936846507737,
   "pe_note": null,
-  "market_cap_cr": 222384.6375,
+  "market_cap_cr": 229592.0,
   "revenue_yoy_pct": 17.79597392707015,
   "pat_yoy_pct": 8.48799007081842,
   "net_npa_pct": null,
@@ -2803,8 +2809,31 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_04082026124725_ASLTranscriptIntimation04082026.pdf"
   }
  ],
- "move": null,
+ "move": {
+  "date": "2026-12-30",
+  "change_pct": 3.2409444200029336,
+  "typical_pct": 0.9358445820713324,
+  "times": 3.4631224907341513,
+  "volume_x": 1.4325804577326537,
+  "biggest_in_year": false,
+  "nifty_change_pct": null,
+  "filings": []
+ },
  "signals": [
+  {
+   "key": "move",
+   "state": "up",
+   "facts": {
+    "date": "2026-12-30",
+    "change_pct": 3.2409444200029336,
+    "typical_pct": 0.9358445820713324,
+    "times": 3.4631224907341513,
+    "volume_x": 1.4325804577326537,
+    "biggest_in_year": false,
+    "nifty_change_pct": null
+   },
+   "items": []
+  },
   {
    "key": "track",
    "state": "none",
@@ -2814,9 +2843,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -9.99208025343189,
-    "nifty_return_1y": -2.572073964713728,
-    "close": 3409.5,
+    "return_1y": -6.2208605301718345,
+    "nifty_return_1y": null,
+    "close": 3520.0,
     "low_52w": 3102.3,
     "high_52w": 4644.0
    }
@@ -2868,5 +2897,17 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": []
+ "events": [
+  {
+   "id": "473719e4c7ee864f",
+   "symbol": "DMART",
+   "kind": "move",
+   "date": "2026-12-30",
+   "facts": {
+    "change_pct": 3.2409444200029336,
+    "times": 3.4631224907341513,
+    "biggest_in_year": false
+   }
+  }
+ ]
 }

@@ -1,17 +1,17 @@
 {
  "symbol": "DIXON",
- "generated_at": "2026-12-30T00:56:35Z",
+ "generated_at": "2026-12-30T11:10:14Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-29",
-  "close": 12120.0,
-  "change": -205.0,
-  "change_pct": -1.6632860040567965,
+  "as_of": "2026-12-30",
+  "close": 11400.0,
+  "change": -720.0,
+  "change_pct": -5.940594059405946,
   "high_52w": 15000.0,
   "low_52w": 9600.0,
-  "range_position": 0.4666666666666667,
-  "return_1y": 2.218099013241126,
-  "nifty_return_1y": -2.572073964713728,
+  "range_position": 0.3333333333333333,
+  "return_1y": -3.118891816095859,
+  "nifty_return_1y": null,
   "delivery_20d": 32.707,
   "delivery_avg": 34.6935593220339,
   "delivery_sessions": 59
@@ -1513,6 +1513,12 @@
     12120.0,
     270756,
     40.55
+   ],
+   [
+    "2026-12-30",
+    11400.0,
+    4172811,
+    null
    ]
   ]
  },
@@ -2525,9 +2531,9 @@
   "ttm_pat_cr": 1747.23,
   "ttm_margin_pct": 2.98552373922226,
   "ttm_eps": 286.67,
-  "pe": 42.27857815606795,
+  "pe": 39.76697945372728,
   "pe_note": null,
-  "market_cap_cr": 74113.8,
+  "market_cap_cr": 69711.0,
   "revenue_yoy_pct": 46.70872646589979,
   "pat_yoy_pct": -44.90143489338876,
   "net_npa_pct": null,
@@ -2963,8 +2969,43 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_05112026163605_EarningCallTranscriptQ2Intimation.pdf"
   }
  ],
- "move": null,
+ "move": {
+  "date": "2026-12-30",
+  "change_pct": -5.940594059405946,
+  "typical_pct": 1.4325713499954928,
+  "times": 4.146805015627764,
+  "volume_x": 11.398637674080897,
+  "biggest_in_year": true,
+  "nifty_change_pct": null,
+  "filings": [
+   {
+    "date": "2026-12-29",
+    "tag": "Resignation",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_29122026191520_HKCAnnouncement.pdf"
+   }
+  ]
+ },
  "signals": [
+  {
+   "key": "move",
+   "state": "down",
+   "facts": {
+    "date": "2026-12-30",
+    "change_pct": -5.940594059405946,
+    "typical_pct": 1.4325713499954928,
+    "times": 4.146805015627764,
+    "volume_x": 11.398637674080897,
+    "biggest_in_year": true,
+    "nifty_change_pct": null
+   },
+   "items": [
+    {
+     "date": "2026-12-29",
+     "tag": "Resignation",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_29122026191520_HKCAnnouncement.pdf"
+    }
+   ]
+  },
   {
    "key": "track",
    "state": "enough",
@@ -2979,9 +3020,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": 2.218099013241126,
-    "nifty_return_1y": -2.572073964713728,
-    "close": 12120.0,
+    "return_1y": -3.118891816095859,
+    "nifty_return_1y": null,
+    "close": 11400.0,
     "low_52w": 9600.0,
     "high_52w": 15000.0
    }
@@ -3025,5 +3066,17 @@
   "Dropped": 1,
   "On track": 1
  },
- "events": []
+ "events": [
+  {
+   "id": "4d8e5177e41a1bff",
+   "symbol": "DIXON",
+   "kind": "move",
+   "date": "2026-12-30",
+   "facts": {
+    "change_pct": -5.940594059405946,
+    "times": 4.146805015627764,
+    "biggest_in_year": true
+   }
+  }
+ ]
 }

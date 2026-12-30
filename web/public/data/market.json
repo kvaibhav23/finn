@@ -3,21 +3,5 @@
  "close": 25274.85,
  "change_pct": -0.4560733970969788,
  "big": false,
- "movers": [
-  {
-   "symbol": "DIXON",
-   "name": "Dixon Technologies (India) Limited",
-   "change_pct": -1.6632860040567965
-  },
-  {
-   "symbol": "SUPREMEIND",
-   "name": "Supreme Industries Limited",
-   "change_pct": -1.412969283276455
-  },
-  {
-   "symbol": "ASIANPAINT",
-   "name": "Asian Paints Limited",
-   "change_pct": -1.1259534283062256
-  }
- ]
+ "movers": []
 }

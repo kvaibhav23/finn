@@ -1,17 +1,17 @@
 {
  "symbol": "KPITTECH",
- "generated_at": "2026-12-30T00:56:35Z",
+ "generated_at": "2026-12-30T11:10:14Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-29",
-  "close": 539.6,
-  "change": -0.2999999999999545,
-  "change_pct": -0.05556584552693922,
+  "as_of": "2026-12-30",
+  "close": 531.85,
+  "change": -7.75,
+  "change_pct": -1.4362490733876965,
   "high_52w": 1242.7,
   "low_52w": 470.1,
-  "range_position": 0.08995599275174734,
-  "return_1y": -54.58676990405655,
-  "nifty_return_1y": -2.572073964713728,
+  "range_position": 0.0799249288118043,
+  "return_1y": -54.21795644314366,
+  "nifty_return_1y": null,
   "delivery_20d": 30.0945,
   "delivery_avg": 31.278813559322035,
   "delivery_sessions": 59
@@ -1513,6 +1513,12 @@
     539.6,
     747787,
     40.6
+   ],
+   [
+    "2026-12-30",
+    531.85,
+    1664754,
+    null
    ]
   ]
  },
@@ -2525,9 +2531,9 @@
   "ttm_pat_cr": 533.453,
   "ttm_margin_pct": 7.968622818500007,
   "ttm_eps": 19.5,
-  "pe": 27.671794871794873,
+  "pe": 27.274358974358975,
   "pe_note": null,
-  "market_cap_cr": 14707.01384,
+  "market_cap_cr": 14495.78449,
   "revenue_yoy_pct": 6.50338758124116,
   "pat_yoy_pct": -28.64206000461301,
   "net_npa_pct": null,
@@ -2849,9 +2855,9 @@
    "key": "price",
    "state": "low",
    "facts": {
-    "return_1y": -54.58676990405655,
-    "nifty_return_1y": -2.572073964713728,
-    "close": 539.6,
+    "return_1y": -54.21795644314366,
+    "nifty_return_1y": null,
+    "close": 531.85,
     "low_52w": 470.1,
     "high_52w": 1242.7
    }

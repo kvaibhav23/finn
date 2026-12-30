@@ -1,19 +1,19 @@
 {
  "symbol": "HDFCBANK",
- "generated_at": "2026-12-30T00:56:35Z",
+ "generated_at": "2026-12-30T11:10:14Z",
  "errors": {
   "filings": "JSONDecodeError: Expecting value: line 2 column 1 (char 1)"
  },
  "price": {
-  "as_of": "2026-12-29",
-  "close": 850.75,
-  "change": -6.7999999999999545,
-  "change_pct": -0.79295667891085,
+  "as_of": "2026-12-30",
+  "close": 831.8,
+  "change": -18.950000000000045,
+  "change_pct": -2.227446370849251,
   "high_52w": 1006.4,
   "low_52w": 669.2,
-  "range_position": 0.5384045077105575,
-  "return_1y": -14.212967631340124,
-  "nifty_return_1y": -2.572073964713728,
+  "range_position": 0.48220640569395,
+  "return_1y": -16.056110606519326,
+  "nifty_return_1y": null,
   "delivery_20d": 52.7615,
   "delivery_avg": 57.24813559322034,
   "delivery_sessions": 59
@@ -1515,6 +1515,12 @@
     850.75,
     23532295,
     55.48
+   ],
+   [
+    "2026-12-30",
+    831.8,
+    23825125,
+    null
    ]
   ]
  },
@@ -2527,9 +2533,9 @@
   "ttm_pat_cr": 82124.52,
   "ttm_margin_pct": 16.220004469143458,
   "ttm_eps": 51.879999999999995,
-  "pe": 16.398419429452584,
+  "pe": 16.033153430994602,
   "pe_note": null,
-  "market_cap_cr": 1311737.395,
+  "market_cap_cr": 1282519.148,
   "revenue_yoy_pct": 9.10762704280501,
   "pat_yoy_pct": 5.554935145000139,
   "net_npa_pct": null,
@@ -2639,9 +2645,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -14.212967631340124,
-    "nifty_return_1y": -2.572073964713728,
-    "close": 850.75,
+    "return_1y": -16.056110606519326,
+    "nifty_return_1y": null,
+    "close": 831.8,
     "low_52w": 669.2,
     "high_52w": 1006.4
    }

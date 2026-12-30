@@ -1,17 +1,17 @@
 {
  "symbol": "SUNPHARMA",
- "generated_at": "2026-12-30T00:56:36Z",
+ "generated_at": "2026-12-30T11:10:15Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-29",
-  "close": 2167.5,
-  "change": 18.5,
-  "change_pct": 0.8608655188459657,
-  "high_52w": 2182.2,
+  "as_of": "2026-12-30",
+  "close": 2206.2,
+  "change": 38.69999999999982,
+  "change_pct": 1.7854671280276735,
+  "high_52w": 2206.2,
   "low_52w": 1583.7,
-  "range_position": 0.9754385964912283,
-  "return_1y": 26.222921034241775,
-  "nifty_return_1y": -2.572073964713728,
+  "range_position": 1.0,
+  "return_1y": 28.25252877572373,
+  "nifty_return_1y": null,
   "delivery_20d": 58.029999999999994,
   "delivery_avg": 59.44084745762712,
   "delivery_sessions": 59
@@ -1513,6 +1513,12 @@
     2167.5,
     2864364,
     55.98
+   ],
+   [
+    "2026-12-30",
+    2206.2,
+    4270122,
+    null
    ]
   ]
  },
@@ -2525,9 +2531,9 @@
   "ttm_pat_cr": 10987.13,
   "ttm_margin_pct": 17.827301620680007,
   "ttm_eps": 45.7,
-  "pe": 47.4288840262582,
+  "pe": 48.27571115973741,
   "pe_note": null,
-  "market_cap_cr": 520048.275,
+  "market_cap_cr": 529333.566,
   "revenue_yoy_pct": 11.88260232029843,
   "pat_yoy_pct": -36.15673850781612,
   "net_npa_pct": null,
@@ -2932,11 +2938,11 @@
    "key": "price",
    "state": "high",
    "facts": {
-    "return_1y": 26.222921034241775,
-    "nifty_return_1y": -2.572073964713728,
-    "close": 2167.5,
+    "return_1y": 28.25252877572373,
+    "nifty_return_1y": null,
+    "close": 2206.2,
     "low_52w": 1583.7,
-    "high_52w": 2182.2
+    "high_52w": 2206.2
    }
   },
   {
