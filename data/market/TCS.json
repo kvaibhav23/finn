@@ -1,6 +1,6 @@
 {
  "symbol": "TCS",
- "generated_at": "2026-12-30T11:10:15Z",
+ "generated_at": "2026-12-30T18:41:57Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-30",
@@ -11,21 +11,15 @@
   "low_52w": 1976.8,
   "range_position": 0.3317797844450918,
   "return_1y": -25.08315880251325,
-  "nifty_return_1y": null,
-  "delivery_20d": 45.709500000000006,
-  "delivery_avg": 46.49627118644068,
+  "nifty_return_1y": -3.316261129541198,
+  "delivery_20d": 46.4245,
+  "delivery_avg": 46.58474576271186,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-23",
-    3310.0,
-    2365420,
-    null
-   ],
    [
     "2025-12-24",
     3319.0,
@@ -1164,7 +1158,7 @@
     "2026-10-01",
     2075.0,
     3428501,
-    54.9
+    null
    ],
    [
     "2026-10-05",
@@ -1518,15 +1512,11 @@
     "2026-12-30",
     2432.4,
     2120474,
-    null
+    60.12
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-23",
-   26177.15
-  ],
   [
    "2025-12-24",
    26142.1
@@ -2518,6 +2508,10 @@
   [
    "2026-12-29",
    25274.85
+  ],
+  [
+   "2026-12-30",
+   25078.65
   ]
  ],
  "results": {
@@ -2632,6 +2626,16 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-30",
+   "filed_at": "2026-12-30T18:46:00+05:30",
+   "tag": "Earnings call",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "subject": "Tata Consultancy Services Limited has informed the Exchange about Schedule of meet",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_30122026184453_SEIntimation12127.pdf"
+  },
   {
    "date": "2026-12-23",
    "filed_at": "2026-12-23T16:49:00+05:30",
@@ -2888,11 +2892,6 @@
  ],
  "calls": [
   {
-   "quarter": "Q2FY26",
-   "date": "2025-12-23",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_23122025195649_Signed_SEInt_letter.pdf"
-  },
-  {
    "quarter": "Q3FY26",
    "date": "2026-01-12",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_16012026163741_Signed_SEIntimation.pdf"
@@ -2930,7 +2929,7 @@
    "state": "middle",
    "facts": {
     "return_1y": -25.08315880251325,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -3.316261129541198,
     "close": 2432.4,
     "low_52w": 1976.8,
     "high_52w": 3350.0
@@ -2940,8 +2939,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 45.709500000000006,
-    "usual": 46.49627118644068,
+    "recent": 46.4245,
+    "usual": 46.58474576271186,
     "months": 3
    }
   },

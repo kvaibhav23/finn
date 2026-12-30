@@ -1,9 +1,7 @@
 {
  "symbol": "HDFCBANK",
- "generated_at": "2026-12-30T11:10:14Z",
- "errors": {
-  "filings": "JSONDecodeError: Expecting value: line 2 column 1 (char 1)"
- },
+ "generated_at": "2026-12-30T18:41:07Z",
+ "errors": {},
  "price": {
   "as_of": "2026-12-30",
   "close": 831.8,
@@ -13,21 +11,15 @@
   "low_52w": 669.2,
   "range_position": 0.48220640569395,
   "return_1y": -16.056110606519326,
-  "nifty_return_1y": null,
-  "delivery_20d": 52.7615,
-  "delivery_avg": 57.24813559322034,
+  "nifty_return_1y": -3.316261129541198,
+  "delivery_20d": 53.787,
+  "delivery_avg": 57.30271186440678,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-23",
-    996.6,
-    17927849,
-    null
-   ],
    [
     "2025-12-24",
     997.2,
@@ -1166,7 +1158,7 @@
     "2026-10-01",
     721.2,
     37389857,
-    63.31
+    null
    ],
    [
     "2026-10-05",
@@ -1520,15 +1512,11 @@
     "2026-12-30",
     831.8,
     23825125,
-    null
+    66.53
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-23",
-   26177.15
-  ],
   [
    "2025-12-24",
    26142.1
@@ -2520,6 +2508,10 @@
   [
    "2026-12-29",
    25274.85
+  ],
+  [
+   "2026-12-30",
+   25078.65
   ]
  ],
  "results": {
@@ -2633,7 +2625,383 @@
    }
   ]
  },
- "filings": null,
+ "filings": [
+  {
+   "date": "2026-12-24",
+   "filed_at": "2026-12-24T12:43:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "ESOP/ESOS/ESPS",
+   "subject": "HDFC Bank Limited has informed the Exchange regarding Allotment of 242242 Shares.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_24122026124024_SELetterESOP24122026.pdf"
+  },
+  {
+   "date": "2026-12-17",
+   "filed_at": "2026-12-17T14:21:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "ESOP/ESOS/ESPS",
+   "subject": "HDFC Bank Limited has informed the Exchange regarding Allotment of 1296876 Shares.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_17122026142050_SELetterESOP17122026.pdf"
+  },
+  {
+   "date": "2026-12-16",
+   "filed_at": "2026-12-16T16:51:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Updates",
+   "subject": "HDFC Bank Limited has informed the Exchange regarding 'ESG Ratings'.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_16122026165028_SE_Intimation-_ESG_rating.pdf"
+  },
+  {
+   "date": "2026-12-15",
+   "filed_at": "2026-12-15T17:46:00+05:30",
+   "tag": "Appointment",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "Change in Director(s)",
+   "subject": "HDFC Bank Limited has informed the Exchange regarding Change in Director(s) of the company.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_15122026174617_SE_Intimation_-_ID_appointment.pdf",
+   "profile": {
+    "page": 1,
+    "excerpt": "Anand is enclosed as Annexure II. CIN: L65920MH1994PLC080618 Email: shareholder.grievances@hdfc.bank.in Website: www.hdfc.bank.in HDFC Bank Limited, HDFC House, H.T. Parekh Marg 165-166, Backbay Reclamation, Churchgate, Mumbai- 400020 Tel.:022-66316000",
+    "name": "Mr. Bharat Anand",
+    "role": "Additional (Independent) Director",
+    "effective": "December 16, 2026",
+    "previous": []
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "filed_at": "2026-12-14T20:06:00+05:30",
+   "tag": "Appointment",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "Change in Management",
+   "subject": "HDFC Bank Limited has informed the Exchange about change in Management",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_14122026200527_SE_Intimation-_N_Srinivasan.pdf",
+   "profile": {
+    "page": 1,
+    "excerpt": "Mr. N Srinivasan is enclosed herewith as Annexure I. This is for your information and appropriate dissemination. Thank you. Yours faithfully, For HDFC Bank Limited Ajay Agarwal Company Secretary Group Head - Secretarial & Group Oversight Copy to: 1. New York Stock Exchange 2. Singapore Exchange Securities Trading Limited 11, Wall Street, New York 2 Shenton Way 068804 NY 10005, USA # 02-00 SGX Centre 1 Singapore CIN: L65920MH1994PLC080618 Email: shareholder.grievances@hdfc.bank.in Website: www.hdfc.bank.in HDFC Bank Limited, HDFC House, H.T.",
+    "name": "Mr. N. Srinivasan",
+    "role": "Group Head - Operations, ATM and Administration",
+    "effective": "January 1, 2027",
+    "previous": [
+     "Group Head - Lending Operations & Transaction Banking Operations"
+    ]
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "filed_at": "2026-12-09T16:08:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Shareholders meeting",
+   "subject": "HDFC Bank Limited has informed the Exchange regarding Notice of Postal Ballot",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_09122026160728_SE_Intimation-_Postal_Ballot_Notice-_Dec_2026.pdf"
+  },
+  {
+   "date": "2026-12-07",
+   "filed_at": "2026-12-07T23:22:00+05:30",
+   "tag": "Appointment",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "Change in Management",
+   "subject": "HDFC Bank Limited has informed the Exchange about change in Management",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_07122026232143_SE_Intimation-_Rakesh_Singh.pdf",
+   "profile": null
+  },
+  {
+   "date": "2026-11-30",
+   "filed_at": "2026-11-30T20:39:00+05:30",
+   "tag": "Appointment",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "Change in Management",
+   "subject": "HDFC Bank Limited has informed the Exchange about change in Management",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_30112026203613_Stock_exchange_intimation_-_Srini_V.pdf"
+  },
+  {
+   "date": "2026-11-30",
+   "filed_at": "2026-11-30T12:26:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "ESOP/ESOS/ESPS",
+   "subject": "HDFC Bank Limited has informed the Exchange regarding Allotment of 1194520 Shares.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_30112026122539_SELetterESOP30112026.pdf"
+  },
+  {
+   "date": "2026-11-25",
+   "filed_at": "2026-11-25T18:01:00+05:30",
+   "tag": "Appointment",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "Change in Director(s)",
+   "subject": "HDFC Bank Limited has informed the Exchange regarding Change in Director(s) of the company.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_25112026180104_SE_intimation-_HKB.pdf"
+  },
+  {
+   "date": "2026-11-20",
+   "filed_at": "2026-11-20T20:43:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Shareholders meeting",
+   "subject": "HDFC Bank Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot. Further, the company has informed the Exchange regarding voting results.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_20112026204256_SE_Intimation_-_PB_Results_-20112026.pdf"
+  },
+  {
+   "date": "2026-11-17",
+   "filed_at": "2026-11-17T15:54:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Updates",
+   "subject": "HDFC Bank Limited has informed the Exchange regarding 'Grant of stock options under Employee Stock Option Scheme (ESOS Plan H-2024) and Grant of Restricted Stock Units under Employees Stock Incentive Master Scheme 2022'.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_17112026155359_SE_Intimation_grant_of_ESOP_17112026.pdf"
+  },
+  {
+   "date": "2026-11-17",
+   "filed_at": "2026-11-17T13:59:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "ESOP/ESOS/ESPS",
+   "subject": "HDFC Bank Limited has informed the Exchange regarding Allotment of 1412278 Shares.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_17112026135613_SELetterESOP17112026.pdf"
+  },
+  {
+   "date": "2026-11-13",
+   "filed_at": "2026-11-13T16:35:00+05:30",
+   "tag": "Appointment",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "Change in Director(s)",
+   "subject": "HDFC Bank Limited has informed the Exchange regarding Change in Director(s) of the company.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_13112026163422_SE_Intimation-_VSR.pdf"
+  },
+  {
+   "date": "2026-11-12",
+   "filed_at": "2026-11-12T17:33:00+05:30",
+   "tag": "Appointment",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "HDFC Bank Limited has informed the Exchange about Approval from the Reserve Bank of India for re-appointment of Mr. V. Srinivasa Rangan asthe Whole-time Director (designated as Executive Director) of HDFC Bank Limited",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_12112026173223_SE_Intimation-_VSR.pdf"
+  },
+  {
+   "date": "2026-11-12",
+   "filed_at": "2026-11-12T14:27:00+05:30",
+   "tag": "Earnings call",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "subject": "HDFC Bank Limited has informed the Exchange about Schedule of meet",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_12112026142725_Analystmeetintimation12112026.pdf"
+  },
+  {
+   "date": "2026-11-06",
+   "filed_at": "2026-11-06T22:27:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Shareholders meeting",
+   "subject": "HDFC Bank Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot. Further, the company has informed the Exchange regarding voting results.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_06112026222722_SEIntimation_PBResults_06112026.pdf"
+  },
+  {
+   "date": "2026-11-06",
+   "filed_at": "2026-11-06T15:21:00+05:30",
+   "tag": "Appointment",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "Change in Management",
+   "subject": "HDFC Bank Limited has informed the Exchange about change in Management",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_06112026152141_SE_Intimation-Srivatsan.pdf"
+  },
+  {
+   "date": "2026-10-31",
+   "filed_at": "2026-10-31T22:16:00+05:30",
+   "tag": "Appointment",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "Change in Management",
+   "subject": "HDFC Bank Limited has informed the Exchange about change in Management",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_31102026221631_SE_INTIMATION-_Sanjay_Dsouza.pdf"
+  },
+  {
+   "date": "2026-10-30",
+   "filed_at": "2026-10-30T13:24:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "ESOP/ESOS/ESPS",
+   "subject": "HDFC Bank Limited has informed the Exchange regarding Allotment of 4675598 Shares.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_30102026132409_SELetterESOP30102026.pdf"
+  },
+  {
+   "date": "2026-10-27",
+   "filed_at": "2026-10-27T08:02:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "HDFC Bank Limited has informed the Exchange regarding disclosure under Regulation 30 and other applicable regulations of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Change in Managing Director and Chief Executive Officer of the Bank",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_27102026080232_SEIntimation_appt_of_AB.pdf"
+  },
+  {
+   "date": "2026-10-24",
+   "filed_at": "2026-10-24T22:27:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "ESOP/ESOS/ESPS",
+   "subject": "HDFC Bank Limited has informed the Exchange regarding Grant of 1302379 Options.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_24102026222634_SE_Intimation_grant_of_ESOPs.pdf"
+  },
+  {
+   "date": "2026-10-23",
+   "filed_at": "2026-10-23T22:50:00+05:30",
+   "tag": "Earnings call",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "subject": "HDFC Bank Limited has informed the Exchange about Transcript",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_23102026224657_SEintimationTranscriptofearningscall17oct2026.pdf"
+  },
+  {
+   "date": "2026-10-22",
+   "filed_at": "2026-10-22T13:57:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "ESOP/ESOS/ESPS",
+   "subject": "HDFC Bank Limited has informed the Exchange regarding Allotment of 9138522 Shares.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_22102026135701_SELetterESOP22102026.pdf"
+  },
+  {
+   "date": "2026-10-21",
+   "filed_at": "2026-10-21T11:52:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Shareholders meeting",
+   "subject": "HDFC Bank Limited has informed the Exchange regarding Notice of Postal Ballot",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_21102026115151_SEIntimationPostalBallotNoticeOct2026.pdf"
+  },
+  {
+   "date": "2026-10-17",
+   "filed_at": "2026-10-17T22:09:00+05:30",
+   "tag": "Earnings call",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "subject": "HDFC Bank Limited has informed the Exchange about Link of Recording",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_17102026220738_SEintimation-RECORDING-17oct2026.pdf"
+  },
+  {
+   "date": "2026-10-17",
+   "filed_at": "2026-10-17T16:14:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "HDFC Bank Limited has informed the Exchange regarding disclosure under Regulation 30 and other applicable regulations of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_17102026161248_Stockexchangeintimation_LV_KB.pdf"
+  },
+  {
+   "date": "2026-10-17",
+   "filed_at": "2026-10-17T15:15:00+05:30",
+   "tag": "Earnings call",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "subject": "HDFC Bank Limited has informed the Exchange about Presentation",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_17102026151509_SE_Intimation_earningcall_presentation17oct2026.pdf"
+  },
+  {
+   "date": "2026-10-17",
+   "filed_at": "2026-10-17T13:56:00+05:30",
+   "tag": "Results",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "Outcome of Board Meeting",
+   "subject": "HDFC Bank Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_17102026135520_OutcomeofBMResults_17oct2026.pdf"
+  },
+  {
+   "date": "2026-10-13",
+   "filed_at": "2026-10-13T16:19:00+05:30",
+   "tag": "Earnings call",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "subject": "HDFC Bank Limited has informed the Exchange about Schedule of meet",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_13102026161935_SE_Intimation_-_Earnings_call.pdf"
+  },
+  {
+   "date": "2026-10-08",
+   "filed_at": "2026-10-08T12:23:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "HDFC Bank Limited has informed the Exchange about General Updates",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_08102026122324_SE_Intimation-_Newspaper_adv.pdf"
+  },
+  {
+   "date": "2026-10-07",
+   "filed_at": "2026-10-07T16:10:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Shareholders meeting",
+   "subject": "HDFC Bank Limited has informed the Exchange regarding Notice of Postal Ballot",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_07102026160736_SEIntimationPostalBallotNoticeOct2026.pdf"
+  },
+  {
+   "date": "2026-10-04",
+   "filed_at": "2026-10-04T22:03:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "HDFC Bank Limited has informed the Exchange regarding intimation under SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_04102026220033_initial_Final_disclosure_Sep2026.pdf"
+  }
+ ],
+ "routine": [
+  "2026-12-14T19:52:00+05:30",
+  "2026-12-10T12:10:00+05:30"
+ ],
+ "calls": [
+  {
+   "quarter": "Q3FY26",
+   "date": "2026-01-17",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_23012026155630_SEintimationTranscriptofearningscall17_Jan_2026.pdf"
+  },
+  {
+   "quarter": "Q4FY26",
+   "date": "2026-04-18",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_24042026154113_SEintimationTranscriptofearningscall18April2026.pdf"
+  },
+  {
+   "quarter": "Q1FY27",
+   "date": "2026-07-18",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_24072026154746_SEintimationTranscriptofearningscall18jul2026.pdf"
+  },
+  {
+   "quarter": "Q2FY27",
+   "date": "2026-10-17",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_23102026224657_SEintimationTranscriptofearningscall17oct2026.pdf"
+  }
+ ],
  "move": null,
  "signals": [
   {
@@ -2646,7 +3014,7 @@
    "state": "middle",
    "facts": {
     "return_1y": -16.056110606519326,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -3.316261129541198,
     "close": 831.8,
     "low_52w": 669.2,
     "high_52w": 1006.4
@@ -2656,14 +3024,35 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 52.7615,
-    "usual": 57.24813559322034,
+    "recent": 53.787,
+    "usual": 57.30271186440678,
     "months": 3
    }
+  },
+  {
+   "key": "filings",
+   "state": "clear",
+   "facts": {
+    "count": 0,
+    "days": 90,
+    "tags": []
+   },
+   "items": []
   }
  ],
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": []
+ "events": [
+  {
+   "id": "cababaf739937da7",
+   "symbol": "HDFCBANK",
+   "kind": "results",
+   "date": "2026-10-17",
+   "facts": {
+    "tag": "Results",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_17102026135520_OutcomeofBMResults_17oct2026.pdf"
+   }
+  }
+ ]
 }

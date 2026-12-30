@@ -1,6 +1,6 @@
 {
  "symbol": "ASIANPAINT",
- "generated_at": "2026-12-30T11:10:13Z",
+ "generated_at": "2026-12-30T18:40:35Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-30",
@@ -11,21 +11,15 @@
   "low_52w": 2115.0,
   "range_position": 0.3813633520950595,
   "return_1y": -12.268426204546278,
-  "nifty_return_1y": null,
-  "delivery_20d": 52.21,
-  "delivery_avg": 52.80423728813559,
+  "nifty_return_1y": -3.316261129541198,
+  "delivery_20d": 53.693000000000005,
+  "delivery_avg": 52.78677966101695,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-23",
-    2807.8,
-    431068,
-    null
-   ],
    [
     "2025-12-24",
     2785.5,
@@ -1164,7 +1158,7 @@
     "2026-10-01",
     2407.0,
     1005836,
-    70.4
+    null
    ],
    [
     "2026-10-05",
@@ -1518,15 +1512,11 @@
     "2026-12-30",
     2419.9,
     1409264,
-    null
+    69.37
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-23",
-   26177.15
-  ],
   [
    "2025-12-24",
    26142.1
@@ -2518,6 +2508,10 @@
   [
    "2026-12-29",
    25274.85
+  ],
+  [
+   "2026-12-30",
+   25078.65
   ]
  ],
  "results": {
@@ -2632,6 +2626,26 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-30",
+   "filed_at": "2026-12-30T17:09:00+05:30",
+   "tag": "Regulatory or legal",
+   "priority": 1,
+   "worth_a_look": true,
+   "category": "Action(s) taken or orders passed",
+   "subject": "Find enclosed details with respect to Order dated 29th December 2026 passed by Additional Commissioner of Central Tax, Bengaluru, Karnataka imposing penalty.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_30122026170906_SE_Intimation_-_Reg_30_-_imposition_of_fine_-_Karnataka-_final.pdf"
+  },
+  {
+   "date": "2026-12-30",
+   "filed_at": "2026-12-30T16:00:00+05:30",
+   "tag": "Regulatory or legal",
+   "priority": 1,
+   "worth_a_look": true,
+   "category": "Action(s) taken or orders passed",
+   "subject": "find enclosed communication in this regard",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_30122026155949_SE_Intimation_-_Reg_30_-_imposition_of_fine_-_Rajasthan_final_signed.pdf"
+  },
   {
    "date": "2026-12-29",
    "filed_at": "2026-12-29T13:41:00+05:30",
@@ -2926,7 +2940,7 @@
    "state": "middle",
    "facts": {
     "return_1y": -12.268426204546278,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -3.316261129541198,
     "close": 2419.9,
     "low_52w": 2115.0,
     "high_52w": 2914.5
@@ -2936,8 +2950,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 52.21,
-    "usual": 52.80423728813559,
+    "recent": 53.693000000000005,
+    "usual": 52.78677966101695,
     "months": 3
    }
   },
@@ -2945,13 +2959,23 @@
    "key": "filings",
    "state": "flagged",
    "facts": {
-    "count": 2,
+    "count": 4,
     "days": 90,
     "tags": [
      "Regulatory or legal"
     ]
    },
    "items": [
+    {
+     "date": "2026-12-30",
+     "tag": "Regulatory or legal",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_30122026170906_SE_Intimation_-_Reg_30_-_imposition_of_fine_-_Karnataka-_final.pdf"
+    },
+    {
+     "date": "2026-12-30",
+     "tag": "Regulatory or legal",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_30122026155949_SE_Intimation_-_Reg_30_-_imposition_of_fine_-_Rajasthan_final_signed.pdf"
+    },
     {
      "date": "2026-12-29",
      "tag": "Regulatory or legal",
@@ -2975,5 +2999,26 @@
   "Dropped": 1,
   "On track": 1
  },
- "events": []
+ "events": [
+  {
+   "id": "1ca73fd20e0fb866",
+   "symbol": "ASIANPAINT",
+   "kind": "flag",
+   "date": "2026-12-30",
+   "facts": {
+    "tag": "Regulatory or legal",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_30122026170906_SE_Intimation_-_Reg_30_-_imposition_of_fine_-_Karnataka-_final.pdf"
+   }
+  },
+  {
+   "id": "de95d1bd586fe918",
+   "symbol": "ASIANPAINT",
+   "kind": "flag",
+   "date": "2026-12-30",
+   "facts": {
+    "tag": "Regulatory or legal",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_30122026155949_SE_Intimation_-_Reg_30_-_imposition_of_fine_-_Rajasthan_final_signed.pdf"
+   }
+  }
+ ]
 }

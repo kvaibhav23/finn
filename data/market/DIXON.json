@@ -1,6 +1,6 @@
 {
  "symbol": "DIXON",
- "generated_at": "2026-12-30T11:10:14Z",
+ "generated_at": "2026-12-30T18:40:54Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-30",
@@ -11,21 +11,15 @@
   "low_52w": 9600.0,
   "range_position": 0.3333333333333333,
   "return_1y": -3.118891816095859,
-  "nifty_return_1y": null,
-  "delivery_20d": 32.707,
-  "delivery_avg": 34.6935593220339,
+  "nifty_return_1y": -3.316261129541198,
+  "delivery_20d": 32.669,
+  "delivery_avg": 34.58661016949152,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-23",
-    12832.0,
-    730977,
-    null
-   ],
    [
     "2025-12-24",
     12629.0,
@@ -1164,7 +1158,7 @@
     "2026-10-01",
     12700.0,
     258830,
-    34.75
+    null
    ],
    [
     "2026-10-05",
@@ -1518,15 +1512,11 @@
     "2026-12-30",
     11400.0,
     4172811,
-    null
+    28.44
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-23",
-   26177.15
-  ],
   [
    "2025-12-24",
    26142.1
@@ -2518,6 +2508,10 @@
   [
    "2026-12-29",
    25274.85
+  ],
+  [
+   "2026-12-30",
+   25078.65
   ]
  ],
  "results": {
@@ -2632,6 +2626,36 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-30",
+   "filed_at": "2026-12-30T10:00:00+05:30",
+   "tag": "Earnings call",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "subject": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst or Institutional Investor Meet",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_30122026100016_InvestorMeetOutcome30122026.pdf"
+  },
+  {
+   "date": "2026-12-30",
+   "filed_at": "2026-12-30T09:17:00+05:30",
+   "tag": "Earnings call",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "subject": "Dixon Technologies (India) Limited has informed the Exchange about Schedule of meet",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_30122026091655_InvestorMeetIntimation301202026.pdf"
+  },
+  {
+   "date": "2026-12-30",
+   "filed_at": "2026-12-30T09:14:00+05:30",
+   "tag": "Earnings call",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "subject": "Dixon Technologies (India) Limited has informed the Exchange about Schedule of meet",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_30122026091350_InvestorMeetIntimation301202026.pdf"
+  },
   {
    "date": "2026-12-29",
    "filed_at": "2026-12-29T19:16:00+05:30",
@@ -2945,6 +2969,7 @@
   }
  ],
  "routine": [
+  "2026-12-30T18:03:00+05:30",
   "2026-12-08T15:01:00+05:30"
  ],
  "calls": [
@@ -2972,12 +2997,27 @@
  "move": {
   "date": "2026-12-30",
   "change_pct": -5.940594059405946,
-  "typical_pct": 1.4325713499954928,
-  "times": 4.146805015627764,
+  "typical_pct": 1.4191761855313234,
+  "times": 4.185945423810685,
   "volume_x": 11.398637674080897,
   "biggest_in_year": true,
-  "nifty_change_pct": null,
+  "nifty_change_pct": -0.7762657345147361,
   "filings": [
+   {
+    "date": "2026-12-30",
+    "tag": "Earnings call",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_30122026100016_InvestorMeetOutcome30122026.pdf"
+   },
+   {
+    "date": "2026-12-30",
+    "tag": "Earnings call",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_30122026091655_InvestorMeetIntimation301202026.pdf"
+   },
+   {
+    "date": "2026-12-30",
+    "tag": "Earnings call",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_30122026091350_InvestorMeetIntimation301202026.pdf"
+   },
    {
     "date": "2026-12-29",
     "tag": "Resignation",
@@ -2992,13 +3032,28 @@
    "facts": {
     "date": "2026-12-30",
     "change_pct": -5.940594059405946,
-    "typical_pct": 1.4325713499954928,
-    "times": 4.146805015627764,
+    "typical_pct": 1.4191761855313234,
+    "times": 4.185945423810685,
     "volume_x": 11.398637674080897,
     "biggest_in_year": true,
-    "nifty_change_pct": null
+    "nifty_change_pct": -0.7762657345147361
    },
    "items": [
+    {
+     "date": "2026-12-30",
+     "tag": "Earnings call",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_30122026100016_InvestorMeetOutcome30122026.pdf"
+    },
+    {
+     "date": "2026-12-30",
+     "tag": "Earnings call",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_30122026091655_InvestorMeetIntimation301202026.pdf"
+    },
+    {
+     "date": "2026-12-30",
+     "tag": "Earnings call",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_30122026091350_InvestorMeetIntimation301202026.pdf"
+    },
     {
      "date": "2026-12-29",
      "tag": "Resignation",
@@ -3021,7 +3076,7 @@
    "state": "middle",
    "facts": {
     "return_1y": -3.118891816095859,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -3.316261129541198,
     "close": 11400.0,
     "low_52w": 9600.0,
     "high_52w": 15000.0
@@ -3031,8 +3086,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 32.707,
-    "usual": 34.6935593220339,
+    "recent": 32.669,
+    "usual": 34.58661016949152,
     "months": 3
    }
   },
@@ -3066,17 +3121,5 @@
   "Dropped": 1,
   "On track": 1
  },
- "events": [
-  {
-   "id": "4d8e5177e41a1bff",
-   "symbol": "DIXON",
-   "kind": "move",
-   "date": "2026-12-30",
-   "facts": {
-    "change_pct": -5.940594059405946,
-    "times": 4.146805015627764,
-    "biggest_in_year": true
-   }
-  }
- ]
+ "events": []
 }

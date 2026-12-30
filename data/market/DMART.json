@@ -1,6 +1,6 @@
 {
  "symbol": "DMART",
- "generated_at": "2026-12-30T11:10:14Z",
+ "generated_at": "2026-12-30T18:40:58Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-30",
@@ -11,21 +11,15 @@
   "low_52w": 3102.3,
   "range_position": 0.2709346824933514,
   "return_1y": -6.2208605301718345,
-  "nifty_return_1y": null,
-  "delivery_20d": 48.304,
-  "delivery_avg": 49.75254237288136,
+  "nifty_return_1y": -3.316261129541198,
+  "delivery_20d": 47.5185,
+  "delivery_avg": 49.561694915254236,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-23",
-    3828.2,
-    240671,
-    null
-   ],
    [
     "2025-12-24",
     3800.2,
@@ -1164,7 +1158,7 @@
     "2026-10-01",
     3813.0,
     652283,
-    49.44
+    null
    ],
    [
     "2026-10-05",
@@ -1518,15 +1512,11 @@
     "2026-12-30",
     3520.0,
     625373,
-    null
+    38.18
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-23",
-   26177.15
-  ],
   [
    "2025-12-24",
    26142.1
@@ -2518,6 +2508,10 @@
   [
    "2026-12-29",
    25274.85
+  ],
+  [
+   "2026-12-30",
+   25078.65
   ]
  ],
  "results": {
@@ -2632,6 +2626,16 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-30",
+   "filed_at": "2026-12-30T17:49:00+05:30",
+   "tag": "Business update",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "Updates",
+   "subject": "Avenue Supermarts Limited has informed the Exchange regarding 'Store Opening Intimation'.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_30122026174915_ASLInitmationStoreOpening30122026.pdf"
+  },
   {
    "date": "2026-12-28",
    "filed_at": "2026-12-28T18:17:00+05:30",
@@ -2812,12 +2816,18 @@
  "move": {
   "date": "2026-12-30",
   "change_pct": 3.2409444200029336,
-  "typical_pct": 0.9358445820713324,
-  "times": 3.4631224907341513,
+  "typical_pct": 0.9403676240802294,
+  "times": 3.4464653365463223,
   "volume_x": 1.4325804577326537,
   "biggest_in_year": false,
-  "nifty_change_pct": null,
-  "filings": []
+  "nifty_change_pct": -0.7762657345147361,
+  "filings": [
+   {
+    "date": "2026-12-30",
+    "tag": "Business update",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_30122026174915_ASLInitmationStoreOpening30122026.pdf"
+   }
+  ]
  },
  "signals": [
   {
@@ -2826,13 +2836,19 @@
    "facts": {
     "date": "2026-12-30",
     "change_pct": 3.2409444200029336,
-    "typical_pct": 0.9358445820713324,
-    "times": 3.4631224907341513,
+    "typical_pct": 0.9403676240802294,
+    "times": 3.4464653365463223,
     "volume_x": 1.4325804577326537,
     "biggest_in_year": false,
-    "nifty_change_pct": null
+    "nifty_change_pct": -0.7762657345147361
    },
-   "items": []
+   "items": [
+    {
+     "date": "2026-12-30",
+     "tag": "Business update",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_30122026174915_ASLInitmationStoreOpening30122026.pdf"
+    }
+   ]
   },
   {
    "key": "track",
@@ -2844,7 +2860,7 @@
    "state": "middle",
    "facts": {
     "return_1y": -6.2208605301718345,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -3.316261129541198,
     "close": 3520.0,
     "low_52w": 3102.3,
     "high_52w": 4644.0
@@ -2854,8 +2870,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 48.304,
-    "usual": 49.75254237288136,
+    "recent": 47.5185,
+    "usual": 49.561694915254236,
     "months": 3
    }
   },
@@ -2897,17 +2913,5 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": [
-  {
-   "id": "473719e4c7ee864f",
-   "symbol": "DMART",
-   "kind": "move",
-   "date": "2026-12-30",
-   "facts": {
-    "change_pct": 3.2409444200029336,
-    "times": 3.4631224907341513,
-    "biggest_in_year": false
-   }
-  }
- ]
+ "events": []
 }

@@ -1,6 +1,6 @@
 {
  "symbol": "BAJFINANCE",
- "generated_at": "2026-12-30T11:10:13Z",
+ "generated_at": "2026-12-30T18:40:41Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-30",
@@ -11,21 +11,15 @@
   "low_52w": 787.9,
   "range_position": 0.842985842985843,
   "return_1y": 12.746386333771365,
-  "nifty_return_1y": null,
-  "delivery_20d": 57.849000000000004,
-  "delivery_avg": 59.77016949152542,
+  "nifty_return_1y": -3.316261129541198,
+  "delivery_20d": 58.510000000000005,
+  "delivery_avg": 59.9664406779661,
   "delivery_sessions": 59
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-23",
-    1011.4,
-    4712043,
-    null
-   ],
    [
     "2025-12-24",
     1011.7,
@@ -1164,7 +1158,7 @@
     "2026-10-01",
     948.3,
     5698769,
-    59.38
+    null
    ],
    [
     "2026-10-05",
@@ -1518,15 +1512,11 @@
     "2026-12-30",
     1115.4,
     13394283,
-    null
+    70.96
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-23",
-   26177.15
-  ],
   [
    "2025-12-24",
    26142.1
@@ -2518,6 +2508,10 @@
   [
    "2026-12-29",
    25274.85
+  ],
+  [
+   "2026-12-30",
+   25078.65
   ]
  ],
  "results": {
@@ -2633,6 +2627,16 @@
  },
  "filings": [
   {
+   "date": "2026-12-30",
+   "filed_at": "2026-12-30T11:40:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Allotment of Securities",
+   "subject": "BAJFINANCE: Bajaj Finance Limited has informed the Exchange regarding allotment of 1,12,000 Secured Redeemable Non-Convertible Debentures, at its meeting held on December 30, 2026.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_30122026113951_REG30_Allotment_intimation.pdf"
+  },
+  {
    "date": "2026-12-21",
    "filed_at": "2026-12-21T15:04:00+05:30",
    "tag": "Appointment",
@@ -2701,17 +2705,7 @@
    "worth_a_look": false,
    "category": "Appointment",
    "subject": "Bajaj Finance Limited has informed the Exchange regarding Appointment of Mathan Babu Kasilingam as Group Chief Resilience and Information Security Officer w.e.f. November 30, 2026.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_30112026181642_Change_in_SMT_Appoitment_Mathan_Babu_Kasilingam.pdf",
-   "profile": {
-    "page": 2,
-    "excerpt": "Shri Mathan Babu Kasilingam is a seasoned cybersecurity leader with 25+ years of experience across financial services, payments, telecommunications and technology. He is joining us from Vodafone Idea Limited where he was appointed as the Chief Technology Security Officer & Data Privacy Officer. Previously he has held senior cybersecurity leadership roles at NPCI and HDFC Bank. At NPCI, he led cybersecurity and data privacy across the payments ecosystem, including security requirements covering UPI, IMPS and a network of ~1,100 member banks.",
-    "name": "Shri Mathan Babu Kasilingam",
-    "role": "Group Chief Resilience and Information Security Officer",
-    "effective": "30 November 2026",
-    "previous": [
-     "senior cybersecurity leadership roles at NPCI"
-    ]
-   }
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_30112026181642_Change_in_SMT_Appoitment_Mathan_Babu_Kasilingam.pdf"
   },
   {
    "date": "2026-11-28",
@@ -2953,7 +2947,7 @@
    "state": "middle",
    "facts": {
     "return_1y": 12.746386333771365,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -3.316261129541198,
     "close": 1115.4,
     "low_52w": 787.9,
     "high_52w": 1176.4
@@ -2963,8 +2957,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 57.849000000000004,
-    "usual": 59.77016949152542,
+    "recent": 58.510000000000005,
+    "usual": 59.9664406779661,
     "months": 3
    }
   },
