@@ -1,6 +1,6 @@
 {
  "symbol": "BHARTIARTL",
- "generated_at": "2026-12-29T20:56:36Z",
+ "generated_at": "2026-12-30T00:56:34Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-29",
@@ -3051,36 +3051,5 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": [
-  {
-   "id": "5f070215b8a62767",
-   "symbol": "BHARTIARTL",
-   "kind": "flag",
-   "date": "2026-12-29",
-   "facts": {
-    "tag": "Regulatory or legal",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_29122026190022_BhartiAirtelReg30discl.pdf"
-   }
-  },
-  {
-   "id": "aaa37b1af2106397",
-   "symbol": "BHARTIARTL",
-   "kind": "flag",
-   "date": "2026-12-29",
-   "facts": {
-    "tag": "Regulatory or legal",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_29122026185910_BhartiAirtelReg30discl.pdf"
-   }
-  },
-  {
-   "id": "eb8a968f6b21f3a4",
-   "symbol": "BHARTIARTL",
-   "kind": "flag",
-   "date": "2026-12-29",
-   "facts": {
-    "tag": "Regulatory or legal",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_29122026185810_BhartiAirtelReg30discl.pdf"
-   }
-  }
- ]
+ "events": []
 }
