@@ -1,6 +1,6 @@
 {
  "symbol": "ASIANPAINT",
- "generated_at": "2026-12-30T18:40:35Z",
+ "generated_at": "2026-12-31T00:36:35Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-30",
@@ -2999,26 +2999,5 @@
   "Dropped": 1,
   "On track": 1
  },
- "events": [
-  {
-   "id": "1ca73fd20e0fb866",
-   "symbol": "ASIANPAINT",
-   "kind": "flag",
-   "date": "2026-12-30",
-   "facts": {
-    "tag": "Regulatory or legal",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_30122026170906_SE_Intimation_-_Reg_30_-_imposition_of_fine_-_Karnataka-_final.pdf"
-   }
-  },
-  {
-   "id": "de95d1bd586fe918",
-   "symbol": "ASIANPAINT",
-   "kind": "flag",
-   "date": "2026-12-30",
-   "facts": {
-    "tag": "Regulatory or legal",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_30122026155949_SE_Intimation_-_Reg_30_-_imposition_of_fine_-_Rajasthan_final_signed.pdf"
-   }
-  }
- ]
+ "events": []
 }
