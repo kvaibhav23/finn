@@ -1,6 +1,6 @@
 {
  "symbol": "BAJFINANCE",
- "generated_at": "2026-12-31T11:28:30Z",
+ "generated_at": "2026-12-31T18:58:36Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-31",
@@ -11,21 +11,15 @@
   "low_52w": 787.9,
   "range_position": 0.8138996138996135,
   "return_1y": 11.886907174706106,
-  "nifty_return_1y": null,
-  "delivery_20d": 58.510000000000005,
-  "delivery_avg": 59.9664406779661,
-  "delivery_sessions": 59
+  "nifty_return_1y": -3.1370552936133667,
+  "delivery_20d": 57.2125,
+  "delivery_avg": 59.68816666666667,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-24",
-    1011.7,
-    5984816,
-    null
-   ],
    [
     "2025-12-26",
     1000.0,
@@ -1518,15 +1512,11 @@
     "2026-12-31",
     1104.1,
     4973449,
-    null
+    43.27
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-24",
-   26142.1
-  ],
   [
    "2025-12-26",
    26042.3
@@ -2518,6 +2508,10 @@
   [
    "2026-12-30",
    25078.65
+  ],
+  [
+   "2026-12-31",
+   25309.9
   ]
  ],
  "results": {
@@ -2902,16 +2896,6 @@
    "category": "Shareholders meeting",
    "subject": "Bajaj Finance Limited has informed the Exchange regarding Notice of Extraordinary General Meeting to be held on November 02, 2026",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_09102026224649_SEIntimationEGMNotice.pdf"
-  },
-  {
-   "date": "2026-10-03",
-   "filed_at": "2026-10-03T11:02:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "Bajaj Finance Limited has informed the Exchange about information under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015 r/w Schedule A of Regulation 8 of SEBI (Prohibition of Insider Trading) Regulations, 2015",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_03102026110139_BFL_Pre-results_earning_intimation_Q2FY2027.pdf"
   }
  ],
  "routine": [
@@ -2953,7 +2937,7 @@
    "state": "middle",
    "facts": {
     "return_1y": 11.886907174706106,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -3.1370552936133667,
     "close": 1104.1,
     "low_52w": 787.9,
     "high_52w": 1176.4
@@ -2963,8 +2947,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 58.510000000000005,
-    "usual": 59.9664406779661,
+    "recent": 57.2125,
+    "usual": 59.68816666666667,
     "months": 3
    }
   },

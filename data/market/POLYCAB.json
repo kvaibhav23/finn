@@ -1,6 +1,6 @@
 {
  "symbol": "POLYCAB",
- "generated_at": "2026-12-31T11:28:32Z",
+ "generated_at": "2026-12-31T18:59:38Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-31",
@@ -11,21 +11,15 @@
   "low_52w": 6663.0,
   "range_position": 0.18394455674270863,
   "return_1y": -4.186901168132295,
-  "nifty_return_1y": null,
-  "delivery_20d": 50.028,
-  "delivery_avg": 50.56084745762712,
-  "delivery_sessions": 59
+  "nifty_return_1y": -3.1370552936133667,
+  "delivery_20d": 48.525,
+  "delivery_avg": 50.16116666666667,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-24",
-    7630.5,
-    94994,
-    null
-   ],
    [
     "2025-12-26",
     7556.5,
@@ -1518,15 +1512,11 @@
     "2026-12-31",
     7300.0,
     3194285,
-    null
+    26.58
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-24",
-   26142.1
-  ],
   [
    "2025-12-26",
    26042.3
@@ -2518,6 +2508,10 @@
   [
    "2026-12-30",
    25078.65
+  ],
+  [
+   "2026-12-31",
+   25309.9
   ]
  ],
  "results": {
@@ -2944,8 +2938,7 @@
   }
  ],
  "routine": [
-  "2026-12-28T16:08:00+05:30",
-  "2026-12-02T15:07:00+05:30"
+  "2026-12-28T16:08:00+05:30"
  ],
  "calls": [
   {
@@ -2972,11 +2965,11 @@
  "move": {
   "date": "2026-12-31",
   "change_pct": 8.156159715534494,
-  "typical_pct": 1.1525488482946433,
-  "times": 7.0766282293394065,
+  "typical_pct": 1.1543820075631928,
+  "times": 7.0653905397845636,
   "volume_x": 8.233722089811634,
   "biggest_in_year": true,
-  "nifty_change_pct": null,
+  "nifty_change_pct": 0.9220990763059378,
   "filings": []
  },
  "signals": [
@@ -2986,11 +2979,11 @@
    "facts": {
     "date": "2026-12-31",
     "change_pct": 8.156159715534494,
-    "typical_pct": 1.1525488482946433,
-    "times": 7.0766282293394065,
+    "typical_pct": 1.1543820075631928,
+    "times": 7.0653905397845636,
     "volume_x": 8.233722089811634,
     "biggest_in_year": true,
-    "nifty_change_pct": null
+    "nifty_change_pct": 0.9220990763059378
    },
    "items": []
   },
@@ -3004,7 +2997,7 @@
    "state": "middle",
    "facts": {
     "return_1y": -4.186901168132295,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -3.1370552936133667,
     "close": 7300.0,
     "low_52w": 6663.0,
     "high_52w": 10126.0
@@ -3014,8 +3007,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 50.028,
-    "usual": 50.56084745762712,
+    "recent": 48.525,
+    "usual": 50.16116666666667,
     "months": 3
    }
   },
@@ -3061,17 +3054,5 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": [
-  {
-   "id": "39e02122b34edb15",
-   "symbol": "POLYCAB",
-   "kind": "move",
-   "date": "2026-12-31",
-   "facts": {
-    "change_pct": 8.156159715534494,
-    "times": 7.0766282293394065,
-    "biggest_in_year": true
-   }
-  }
- ]
+ "events": []
 }

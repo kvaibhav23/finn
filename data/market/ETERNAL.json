@@ -1,6 +1,6 @@
 {
  "symbol": "ETERNAL",
- "generated_at": "2026-12-31T11:28:31Z",
+ "generated_at": "2026-12-31T18:58:59Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-31",
@@ -11,21 +11,15 @@
   "low_52w": 212.6,
   "range_position": 1.0,
   "return_1y": 49.97302643409458,
-  "nifty_return_1y": null,
-  "delivery_20d": 55.1995,
-  "delivery_avg": 56.073389830508475,
-  "delivery_sessions": 59
+  "nifty_return_1y": -3.1370552936133667,
+  "delivery_20d": 55.133500000000005,
+  "delivery_avg": 56.041500000000006,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-24",
-    284.85,
-    12973814,
-    null
-   ],
    [
     "2025-12-26",
     281.75,
@@ -1518,15 +1512,11 @@
     "2026-12-31",
     417.0,
     12776692,
-    null
+    54.16
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-24",
-   26142.1
-  ],
   [
    "2025-12-26",
    26042.3
@@ -2518,6 +2508,10 @@
   [
    "2026-12-30",
    25078.65
+  ],
+  [
+   "2026-12-31",
+   25309.9
   ]
  ],
  "results": {
@@ -2632,6 +2626,26 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-31",
+   "filed_at": "2026-12-31T20:20:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "Eternal Limited has filed with exchange order received from Additional Commissioner, Chennai North Commissionerate, Tamil Nadu",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_31122026201826_EternalDecember2026TNsigned.pdf"
+  },
+  {
+   "date": "2026-12-31",
+   "filed_at": "2026-12-31T13:26:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "Eternal Limited has informed the exchange regarding the order received from Deputy Commissioner of State Tax, Large Taxpayer Unit (WBGST) and State Tax Officer, Vadodara, Gujarat.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_31122026132521_signedEternalorderfilingDecember2026.pdf"
+  },
   {
    "date": "2026-12-29",
    "filed_at": "2026-12-29T19:24:00+05:30",
@@ -2810,7 +2824,7 @@
    "state": "high",
    "facts": {
     "return_1y": 49.97302643409458,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -3.1370552936133667,
     "close": 417.0,
     "low_52w": 212.6,
     "high_52w": 417.0
@@ -2820,8 +2834,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 55.1995,
-    "usual": 56.073389830508475,
+    "recent": 55.133500000000005,
+    "usual": 56.041500000000006,
     "months": 3
    }
   },

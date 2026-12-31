@@ -1,6 +1,6 @@
 {
  "symbol": "COCHINSHIP",
- "generated_at": "2026-12-31T11:28:30Z",
+ "generated_at": "2026-12-31T18:58:45Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-31",
@@ -11,21 +11,15 @@
   "low_52w": 1023.4,
   "range_position": 0.028435440566268084,
   "return_1y": -35.39287698290229,
-  "nifty_return_1y": null,
-  "delivery_20d": 34.6105,
-  "delivery_avg": 36.753389830508475,
-  "delivery_sessions": 59
+  "nifty_return_1y": -3.1370552936133667,
+  "delivery_20d": 34.367000000000004,
+  "delivery_avg": 36.75866666666666,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-24",
-    1649.3,
-    1155083,
-    null
-   ],
    [
     "2025-12-26",
     1652.1,
@@ -1518,15 +1512,11 @@
     "2026-12-31",
     1046.7,
     497981,
-    null
+    37.07
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-24",
-   26142.1
-  ],
   [
    "2025-12-26",
    26042.3
@@ -2518,6 +2508,10 @@
   [
    "2026-12-30",
    25078.65
+  ],
+  [
+   "2026-12-31",
+   25309.9
   ]
  ],
  "results": {
@@ -2632,6 +2626,27 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-31",
+   "filed_at": "2026-12-31T17:36:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Updates",
+   "subject": "Cochin Shipyard Limited has informed the Exchange regarding 'ESG Rating'.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/Aswi4739_31122026173546_SE_Intimation_ESG_sgd.pdf"
+  },
+  {
+   "date": "2026-12-31",
+   "filed_at": "2026-12-31T17:22:00+05:30",
+   "tag": "Appointment",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "Change in Management",
+   "subject": "Cochin Shipyard Limited has informed the Exchange about change in Management",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/Aswi4739_31122026171959_SE_Intimation_sgd.pdf",
+   "profile": null
+  },
   {
    "date": "2026-12-01",
    "filed_at": "2026-12-01T09:20:00+05:30",
@@ -2785,7 +2800,7 @@
    "state": "low",
    "facts": {
     "return_1y": -35.39287698290229,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -3.1370552936133667,
     "close": 1046.7,
     "low_52w": 1023.4,
     "high_52w": 1842.8
@@ -2795,8 +2810,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 34.6105,
-    "usual": 36.753389830508475,
+    "recent": 34.367000000000004,
+    "usual": 36.75866666666666,
     "months": 3
    }
   },

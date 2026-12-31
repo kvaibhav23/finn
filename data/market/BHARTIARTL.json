@@ -1,6 +1,6 @@
 {
  "symbol": "BHARTIARTL",
- "generated_at": "2026-12-31T11:28:30Z",
+ "generated_at": "2026-12-31T18:58:41Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-31",
@@ -11,21 +11,15 @@
   "low_52w": 1726.3,
   "range_position": 0.5277653381101657,
   "return_1y": -6.81990881458966,
-  "nifty_return_1y": null,
-  "delivery_20d": 62.8,
-  "delivery_avg": 64.67101694915254,
-  "delivery_sessions": 59
+  "nifty_return_1y": -3.1370552936133667,
+  "delivery_20d": 62.4885,
+  "delivery_avg": 64.674,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-24",
-    2123.7,
-    3145464,
-    null
-   ],
    [
     "2025-12-26",
     2105.4,
@@ -1518,15 +1512,11 @@
     "2026-12-31",
     1962.0,
     2861451,
-    null
+    64.85
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-24",
-   26142.1
-  ],
   [
    "2025-12-26",
    26042.3
@@ -2518,6 +2508,10 @@
   [
    "2026-12-30",
    25078.65
+  ],
+  [
+   "2026-12-31",
+   25309.9
   ]
  ],
  "results": {
@@ -2632,6 +2626,16 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-31",
+   "filed_at": "2026-12-31T15:50:00+05:30",
+   "tag": "Regulatory or legal",
+   "priority": 1,
+   "worth_a_look": true,
+   "category": "Action(s) taken or orders passed",
+   "subject": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_31122026154456_BhartiAirtelReg30disclosure.pdf"
+  },
   {
    "date": "2026-12-29",
    "filed_at": "2026-12-29T19:01:00+05:30",
@@ -3000,7 +3004,7 @@
    "state": "middle",
    "facts": {
     "return_1y": -6.81990881458966,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -3.1370552936133667,
     "close": 1962.0,
     "low_52w": 1726.3,
     "high_52w": 2172.9
@@ -3010,8 +3014,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 62.8,
-    "usual": 64.67101694915254,
+    "recent": 62.4885,
+    "usual": 64.674,
     "months": 3
    }
   },
@@ -3019,13 +3023,18 @@
    "key": "filings",
    "state": "flagged",
    "facts": {
-    "count": 15,
+    "count": 16,
     "days": 90,
     "tags": [
      "Regulatory or legal"
     ]
    },
    "items": [
+    {
+     "date": "2026-12-31",
+     "tag": "Regulatory or legal",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_31122026154456_BhartiAirtelReg30disclosure.pdf"
+    },
     {
      "date": "2026-12-29",
      "tag": "Regulatory or legal",
@@ -3045,11 +3054,6 @@
      "date": "2026-12-28",
      "tag": "Regulatory or legal",
      "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_28122026173254_BhartiAirtelReg30disclosure.pdf"
-    },
-    {
-     "date": "2026-12-18",
-     "tag": "Regulatory or legal",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_18122026120249_BhartiAirtelReg30discl_dec18.pdf"
     }
    ]
   }
@@ -3057,5 +3061,16 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": []
+ "events": [
+  {
+   "id": "79c9765bff845513",
+   "symbol": "BHARTIARTL",
+   "kind": "flag",
+   "date": "2026-12-31",
+   "facts": {
+    "tag": "Regulatory or legal",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_31122026154456_BhartiAirtelReg30disclosure.pdf"
+   }
+  }
+ ]
 }

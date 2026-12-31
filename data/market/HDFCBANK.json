@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "generated_at": "2026-12-31T11:28:31Z",
+ "generated_at": "2026-12-31T18:59:04Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-31",
@@ -11,21 +11,15 @@
   "low_52w": 669.2,
   "range_position": 0.5299525504151837,
   "return_1y": -14.457223567393063,
-  "nifty_return_1y": null,
-  "delivery_20d": 53.787,
-  "delivery_avg": 57.30271186440678,
-  "delivery_sessions": 59
+  "nifty_return_1y": -3.1370552936133667,
+  "delivery_20d": 54.065999999999995,
+  "delivery_avg": 57.26583333333333,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-24",
-    997.2,
-    13699996,
-    null
-   ],
    [
     "2025-12-26",
     992.1,
@@ -1518,15 +1512,11 @@
     "2026-12-31",
     847.9,
     15517410,
-    null
+    55.09
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-24",
-   26142.1
-  ],
   [
    "2025-12-26",
    26042.3
@@ -2518,6 +2508,10 @@
   [
    "2026-12-30",
    25078.65
+  ],
+  [
+   "2026-12-31",
+   25309.9
   ]
  ],
  "results": {
@@ -2632,6 +2626,28 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-31",
+   "filed_at": "2026-12-31T20:25:00+05:30",
+   "tag": "Resignation",
+   "priority": 1,
+   "worth_a_look": true,
+   "category": "Cessation",
+   "subject": "HDFC Bank Limited has informed the Exchange regarding Cessation of Mr Kaizad Bharucha as Executive Director of the company w.e.f. December 31, 2026.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_31122026202447_SE_Intimation_-_KB.pdf",
+   "profile": null
+  },
+  {
+   "date": "2026-12-31",
+   "filed_at": "2026-12-31T18:53:00+05:30",
+   "tag": "Appointment",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "Change in Management",
+   "subject": "HDFC Bank Limited has informed the Exchange about change in Management",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_31122026185319_SE_Intimation_Gourab_Roy.pdf",
+   "profile": null
+  },
   {
    "date": "2026-12-24",
    "filed_at": "2026-12-24T12:43:00+05:30",
@@ -3020,7 +3036,7 @@
    "state": "middle",
    "facts": {
     "return_1y": -14.457223567393063,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -3.1370552936133667,
     "close": 847.9,
     "low_52w": 669.2,
     "high_52w": 1006.4
@@ -3030,24 +3046,43 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 53.787,
-    "usual": 57.30271186440678,
+    "recent": 54.065999999999995,
+    "usual": 57.26583333333333,
     "months": 3
    }
   },
   {
    "key": "filings",
-   "state": "clear",
+   "state": "flagged",
    "facts": {
-    "count": 0,
+    "count": 1,
     "days": 90,
-    "tags": []
+    "tags": [
+     "Resignation"
+    ]
    },
-   "items": []
+   "items": [
+    {
+     "date": "2026-12-31",
+     "tag": "Resignation",
+     "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_31122026202447_SE_Intimation_-_KB.pdf"
+    }
+   ]
   }
  ],
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": []
+ "events": [
+  {
+   "id": "4a4147a54732dbd4",
+   "symbol": "HDFCBANK",
+   "kind": "flag",
+   "date": "2026-12-31",
+   "facts": {
+    "tag": "Resignation",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_31122026202447_SE_Intimation_-_KB.pdf"
+   }
+  }
+ ]
 }

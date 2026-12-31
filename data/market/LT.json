@@ -1,6 +1,6 @@
 {
  "symbol": "LT",
- "generated_at": "2026-12-31T11:28:32Z",
+ "generated_at": "2026-12-31T18:59:28Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-31",
@@ -11,21 +11,15 @@
   "low_52w": 3288.1,
   "range_position": 0.7916485806059554,
   "return_1y": 2.852944777764166,
-  "nifty_return_1y": null,
-  "delivery_20d": 55.2145,
-  "delivery_avg": 56.02016949152542,
-  "delivery_sessions": 59
+  "nifty_return_1y": -3.1370552936133667,
+  "delivery_20d": 54.7075,
+  "delivery_avg": 55.91383333333333,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-24",
-    4053.6,
-    1021436,
-    null
-   ],
    [
     "2025-12-26",
     4047.3,
@@ -1518,15 +1512,11 @@
     "2026-12-31",
     4200.0,
     749528,
-    null
+    49.64
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-24",
-   26142.1
-  ],
   [
    "2025-12-26",
    26042.3
@@ -2518,6 +2508,10 @@
   [
    "2026-12-30",
    25078.65
+  ],
+  [
+   "2026-12-31",
+   25309.9
   ]
  ],
  "results": {
@@ -2622,6 +2616,16 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-31",
+   "filed_at": "2026-12-31T17:06:00+05:30",
+   "tag": "Expansion",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "Larsen & Toubro Limited has informed the Exchange about Completion of Business Transfer Agreement with Vyoma.AI Limited (Vyoma), Wholly owned Subsidiary of the Company and Share Purchase Agreement towards sale of entire stake held in L&T Network Services Private Limited (LTNSPL) ",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_31122026170608_Intimation311226.pdf"
+  },
   {
    "date": "2026-12-28",
    "filed_at": "2026-12-28T09:47:00+05:30",
@@ -2981,7 +2985,7 @@
    "state": "middle",
    "facts": {
     "return_1y": 2.852944777764166,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -3.1370552936133667,
     "close": 4200.0,
     "low_52w": 3288.1,
     "high_52w": 4440.0
@@ -2991,8 +2995,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 55.2145,
-    "usual": 56.02016949152542,
+    "recent": 54.7075,
+    "usual": 55.91383333333333,
     "months": 3
    }
   },

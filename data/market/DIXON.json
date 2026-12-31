@@ -1,6 +1,6 @@
 {
  "symbol": "DIXON",
- "generated_at": "2026-12-31T11:28:31Z",
+ "generated_at": "2026-12-31T18:58:50Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-31",
@@ -11,21 +11,15 @@
   "low_52w": 9600.0,
   "range_position": 0.3887037037037037,
   "return_1y": -3.3300280945298244,
-  "nifty_return_1y": null,
-  "delivery_20d": 32.669,
-  "delivery_avg": 34.58661016949152,
-  "delivery_sessions": 59
+  "nifty_return_1y": -3.1370552936133667,
+  "delivery_20d": 31.750999999999998,
+  "delivery_avg": 34.31733333333333,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-24",
-    12629.0,
-    754957,
-    null
-   ],
    [
     "2025-12-26",
     12328.0,
@@ -1518,15 +1512,11 @@
     "2026-12-31",
     11699.0,
     588841,
-    null
+    18.43
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-24",
-   26142.1
-  ],
   [
    "2025-12-26",
    26042.3
@@ -2518,6 +2508,10 @@
   [
    "2026-12-30",
    25078.65
+  ],
+  [
+   "2026-12-31",
+   25309.9
   ]
  ],
  "results": {
@@ -2632,6 +2626,16 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-31",
+   "filed_at": "2026-12-31T12:41:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Updates",
+   "subject": "Dixon Technologies (India) Limited has informed the Exchange regarding 'ESG Rating assigned by NSE Sustainability Ratings & Analytics Limited for FY 2026'.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_31122026124044_ESGRating-_NSE30122026.pdf"
+  },
   {
    "date": "2026-12-30",
    "filed_at": "2026-12-30T10:00:00+05:30",
@@ -3017,7 +3021,7 @@
    "state": "middle",
    "facts": {
     "return_1y": -3.3300280945298244,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -3.1370552936133667,
     "close": 11699.0,
     "low_52w": 9600.0,
     "high_52w": 15000.0
@@ -3027,8 +3031,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 32.669,
-    "usual": 34.58661016949152,
+    "recent": 31.750999999999998,
+    "usual": 34.31733333333333,
     "months": 3
    }
   },

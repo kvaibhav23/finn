@@ -1,6 +1,6 @@
 {
  "symbol": "DMART",
- "generated_at": "2026-12-31T11:28:31Z",
+ "generated_at": "2026-12-31T18:58:55Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-31",
@@ -11,21 +11,15 @@
   "low_52w": 3102.3,
   "range_position": 0.244989297528702,
   "return_1y": -7.990058695997037,
-  "nifty_return_1y": null,
-  "delivery_20d": 47.5185,
-  "delivery_avg": 49.561694915254236,
-  "delivery_sessions": 59
+  "nifty_return_1y": -3.1370552936133667,
+  "delivery_20d": 47.731,
+  "delivery_avg": 49.549499999999995,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-24",
-    3800.2,
-    363697,
-    null
-   ],
    [
     "2025-12-26",
     3787.4,
@@ -1518,15 +1512,11 @@
     "2026-12-31",
     3480.0,
     172287,
-    null
+    48.83
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-24",
-   26142.1
-  ],
   [
    "2025-12-26",
    26042.3
@@ -2518,6 +2508,10 @@
   [
    "2026-12-30",
    25078.65
+  ],
+  [
+   "2026-12-31",
+   25309.9
   ]
  ],
  "results": {
@@ -2632,6 +2626,16 @@
   ]
  },
  "filings": [
+  {
+   "date": "2026-12-31",
+   "filed_at": "2026-12-31T18:11:00+05:30",
+   "tag": "Business update",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "Updates",
+   "subject": "Avenue Supermarts Limited has informed the Exchange regarding 'Store Opening '.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_31122026181103_ASLInitmationStoreOpening31122026.pdf"
+  },
   {
    "date": "2026-12-30",
    "filed_at": "2026-12-30T17:49:00+05:30",
@@ -2791,16 +2795,6 @@
    "category": "Credit Rating",
    "subject": "Avenue Supermarts Limited has informed the Exchange about Credit Rating",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_09102026183437_ASLICRACreditRatingIntimation09102026.pdf"
-  },
-  {
-   "date": "2026-10-03",
-   "filed_at": "2026-10-03T12:23:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "Updates",
-   "subject": "Avenue Supermarts Limited has informed the Exchange regarding 'Company Update at the end of Quarter 2 (Q2) of Financial Year 2026-27'.",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_03102026122118_ASLQuarterUpdateSep2026.pdf"
   }
  ],
  "routine": [
@@ -2809,8 +2803,7 @@
   "2026-12-16T18:00:00+05:30",
   "2026-12-11T16:58:00+05:30",
   "2026-12-09T18:17:00+05:30",
-  "2026-12-07T18:06:00+05:30",
-  "2026-12-02T17:35:00+05:30"
+  "2026-12-07T18:06:00+05:30"
  ],
  "calls": [
   {
@@ -2831,7 +2824,7 @@
    "state": "middle",
    "facts": {
     "return_1y": -7.990058695997037,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -3.1370552936133667,
     "close": 3480.0,
     "low_52w": 3102.3,
     "high_52w": 4644.0
@@ -2841,8 +2834,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 47.5185,
-    "usual": 49.561694915254236,
+    "recent": 47.731,
+    "usual": 49.549499999999995,
     "months": 3
    }
   },

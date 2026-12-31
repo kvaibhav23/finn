@@ -1,7 +1,23 @@
 {
- "date": "2026-12-30",
- "close": 25078.65,
- "change_pct": -0.7762657345147361,
+ "date": "2026-12-31",
+ "close": 25309.9,
+ "change_pct": 0.9220990763059378,
  "big": false,
- "movers": []
+ "movers": [
+  {
+   "symbol": "TCS",
+   "name": "Tata Consultancy Services Limited",
+   "change_pct": 3.5561585265581286
+  },
+  {
+   "symbol": "DIXON",
+   "name": "Dixon Technologies (India) Limited",
+   "change_pct": 2.622807017543849
+  },
+  {
+   "symbol": "ASIANPAINT",
+   "name": "Asian Paints Limited",
+   "change_pct": 1.289309475598155
+  }
+ ]
 }

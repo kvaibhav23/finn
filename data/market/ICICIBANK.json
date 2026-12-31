@@ -1,6 +1,6 @@
 {
  "symbol": "ICICIBANK",
- "generated_at": "2026-12-31T11:28:31Z",
+ "generated_at": "2026-12-31T18:59:10Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-31",
@@ -11,21 +11,15 @@
   "low_52w": 1187.6,
   "range_position": 0.8767839195979901,
   "return_1y": 20.917417529227777,
-  "nifty_return_1y": null,
-  "delivery_20d": 55.655499999999996,
-  "delivery_avg": 59.862033898305086,
-  "delivery_sessions": 59
+  "nifty_return_1y": -3.1370552936133667,
+  "delivery_20d": 55.477,
+  "delivery_avg": 59.885666666666665,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-24",
-    1359.8,
-    8955140,
-    null
-   ],
    [
     "2025-12-26",
     1350.4,
@@ -1518,15 +1512,11 @@
     "2026-12-31",
     1623.8,
     10380805,
-    null
+    61.28
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-24",
-   26142.1
-  ],
   [
    "2025-12-26",
    26042.3
@@ -2518,6 +2508,10 @@
   [
    "2026-12-30",
    25078.65
+  ],
+  [
+   "2026-12-31",
+   25309.9
   ]
  ],
  "results": {
@@ -3121,7 +3115,7 @@
    "state": "high",
    "facts": {
     "return_1y": 20.917417529227777,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -3.1370552936133667,
     "close": 1623.8,
     "low_52w": 1187.6,
     "high_52w": 1685.1
@@ -3131,8 +3125,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 55.655499999999996,
-    "usual": 59.862033898305086,
+    "recent": 55.477,
+    "usual": 59.885666666666665,
     "months": 3
    }
   },

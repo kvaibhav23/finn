@@ -1,6 +1,6 @@
 {
  "symbol": "SUPREMEIND",
- "generated_at": "2026-12-31T11:28:33Z",
+ "generated_at": "2026-12-31T18:59:51Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-31",
@@ -11,21 +11,15 @@
   "low_52w": 2851.0,
   "range_position": 0.0370975649615951,
   "return_1y": -13.638261076987302,
-  "nifty_return_1y": null,
-  "delivery_20d": 53.8365,
-  "delivery_avg": 52.13457627118644,
-  "delivery_sessions": 59
+  "nifty_return_1y": -3.1370552936133667,
+  "delivery_20d": 54.116,
+  "delivery_avg": 52.154833333333336,
+  "delivery_sessions": 60
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
   "adjusted_for": [],
   "rows": [
-   [
-    "2025-12-24",
-    3320.3,
-    77105,
-    null
-   ],
    [
     "2025-12-26",
     3273.1,
@@ -1518,15 +1512,11 @@
     "2026-12-31",
     2896.4,
     118449,
-    null
+    53.35
    ]
   ]
  },
  "nifty": [
-  [
-   "2025-12-24",
-   26142.1
-  ],
   [
    "2025-12-26",
    26042.3
@@ -2518,6 +2508,10 @@
   [
    "2026-12-30",
    25078.65
+  ],
+  [
+   "2026-12-31",
+   25309.9
   ]
  ],
  "results": {
@@ -2775,7 +2769,7 @@
    "state": "low",
    "facts": {
     "return_1y": -13.638261076987302,
-    "nifty_return_1y": null,
+    "nifty_return_1y": -3.1370552936133667,
     "close": 2896.4,
     "low_52w": 2851.0,
     "high_52w": 4074.8
@@ -2785,8 +2779,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 53.8365,
-    "usual": 52.13457627118644,
+    "recent": 54.116,
+    "usual": 52.154833333333336,
     "months": 3
    }
   },
