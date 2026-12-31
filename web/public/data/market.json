@@ -3,21 +3,5 @@
  "close": 25078.65,
  "change_pct": -0.7762657345147361,
  "big": false,
- "movers": [
-  {
-   "symbol": "DIXON",
-   "name": "Dixon Technologies (India) Limited",
-   "change_pct": -5.940594059405946
-  },
-  {
-   "symbol": "TCS",
-   "name": "Tata Consultancy Services Limited",
-   "change_pct": -1.5501679685918868
-  },
-  {
-   "symbol": "KPITTECH",
-   "name": "KPIT Technologies Limited",
-   "change_pct": -1.4362490733876965
-  }
- ]
+ "movers": []
 }

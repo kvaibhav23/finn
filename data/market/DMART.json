@@ -1,17 +1,17 @@
 {
  "symbol": "DMART",
- "generated_at": "2026-12-31T00:36:36Z",
+ "generated_at": "2026-12-31T11:28:31Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-30",
-  "close": 3520.0,
-  "change": 110.5,
-  "change_pct": 3.2409444200029336,
+  "as_of": "2026-12-31",
+  "close": 3480.0,
+  "change": -40.0,
+  "change_pct": -1.1363636363636354,
   "high_52w": 4644.0,
   "low_52w": 3102.3,
-  "range_position": 0.2709346824933514,
-  "return_1y": -6.2208605301718345,
-  "nifty_return_1y": -3.316261129541198,
+  "range_position": 0.244989297528702,
+  "return_1y": -7.990058695997037,
+  "nifty_return_1y": null,
   "delivery_20d": 47.5185,
   "delivery_avg": 49.561694915254236,
   "delivery_sessions": 59
@@ -1513,6 +1513,12 @@
     3520.0,
     625373,
     38.18
+   ],
+   [
+    "2026-12-31",
+    3480.0,
+    172287,
+    null
    ]
   ]
  },
@@ -2525,9 +2531,9 @@
   "ttm_pat_cr": 3115.62,
   "ttm_margin_pct": 4.197631794229519,
   "ttm_eps": 47.82,
-  "pe": 73.60936846507737,
+  "pe": 72.77289836888332,
   "pe_note": null,
-  "market_cap_cr": 229592.0,
+  "market_cap_cr": 226983.0,
   "revenue_yoy_pct": 17.79597392707015,
   "pat_yoy_pct": 8.48799007081842,
   "net_npa_pct": null,
@@ -2813,43 +2819,8 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_04082026124725_ASLTranscriptIntimation04082026.pdf"
   }
  ],
- "move": {
-  "date": "2026-12-30",
-  "change_pct": 3.2409444200029336,
-  "typical_pct": 0.9403676240802294,
-  "times": 3.4464653365463223,
-  "volume_x": 1.4325804577326537,
-  "biggest_in_year": false,
-  "nifty_change_pct": -0.7762657345147361,
-  "filings": [
-   {
-    "date": "2026-12-30",
-    "tag": "Business update",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_30122026174915_ASLInitmationStoreOpening30122026.pdf"
-   }
-  ]
- },
+ "move": null,
  "signals": [
-  {
-   "key": "move",
-   "state": "up",
-   "facts": {
-    "date": "2026-12-30",
-    "change_pct": 3.2409444200029336,
-    "typical_pct": 0.9403676240802294,
-    "times": 3.4464653365463223,
-    "volume_x": 1.4325804577326537,
-    "biggest_in_year": false,
-    "nifty_change_pct": -0.7762657345147361
-   },
-   "items": [
-    {
-     "date": "2026-12-30",
-     "tag": "Business update",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/DMART_30122026174915_ASLInitmationStoreOpening30122026.pdf"
-    }
-   ]
-  },
   {
    "key": "track",
    "state": "none",
@@ -2859,9 +2830,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -6.2208605301718345,
-    "nifty_return_1y": -3.316261129541198,
-    "close": 3520.0,
+    "return_1y": -7.990058695997037,
+    "nifty_return_1y": null,
+    "close": 3480.0,
     "low_52w": 3102.3,
     "high_52w": 4644.0
    }

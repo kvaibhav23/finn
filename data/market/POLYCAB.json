@@ -1,17 +1,17 @@
 {
  "symbol": "POLYCAB",
- "generated_at": "2026-12-31T00:36:37Z",
+ "generated_at": "2026-12-31T11:28:32Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-30",
-  "close": 6749.5,
-  "change": -363.0,
-  "change_pct": -5.103690685413009,
+  "as_of": "2026-12-31",
+  "close": 7300.0,
+  "change": 550.5,
+  "change_pct": 8.156159715534494,
   "high_52w": 10126.0,
   "low_52w": 6663.0,
-  "range_position": 0.024978342477620562,
-  "return_1y": -9.970654928638123,
-  "nifty_return_1y": -3.316261129541198,
+  "range_position": 0.18394455674270863,
+  "return_1y": -4.186901168132295,
+  "nifty_return_1y": null,
   "delivery_20d": 50.028,
   "delivery_avg": 50.56084745762712,
   "delivery_sessions": 59
@@ -1513,6 +1513,12 @@
     6749.5,
     1172316,
     76.24
+   ],
+   [
+    "2026-12-31",
+    7300.0,
+    3194285,
+    null
    ]
   ]
  },
@@ -2525,9 +2531,9 @@
   "ttm_pat_cr": 3202.423,
   "ttm_margin_pct": 9.253087282649794,
   "ttm_eps": 209.91,
-  "pe": 32.154256586155974,
+  "pe": 34.77680910866562,
   "pe_note": null,
-  "market_cap_cr": 101709.5654,
+  "market_cap_cr": 110005.16,
   "revenue_yoy_pct": 52.82659465624941,
   "pat_yoy_pct": 42.86516229675925,
   "net_npa_pct": null,
@@ -2964,27 +2970,27 @@
   }
  ],
  "move": {
-  "date": "2026-12-30",
-  "change_pct": -5.103690685413009,
-  "typical_pct": 1.150715689026094,
-  "times": 4.435231685884554,
-  "volume_x": 3.072309967655619,
-  "biggest_in_year": false,
-  "nifty_change_pct": -0.7762657345147361,
+  "date": "2026-12-31",
+  "change_pct": 8.156159715534494,
+  "typical_pct": 1.1525488482946433,
+  "times": 7.0766282293394065,
+  "volume_x": 8.233722089811634,
+  "biggest_in_year": true,
+  "nifty_change_pct": null,
   "filings": []
  },
  "signals": [
   {
    "key": "move",
-   "state": "down",
+   "state": "up",
    "facts": {
-    "date": "2026-12-30",
-    "change_pct": -5.103690685413009,
-    "typical_pct": 1.150715689026094,
-    "times": 4.435231685884554,
-    "volume_x": 3.072309967655619,
-    "biggest_in_year": false,
-    "nifty_change_pct": -0.7762657345147361
+    "date": "2026-12-31",
+    "change_pct": 8.156159715534494,
+    "typical_pct": 1.1525488482946433,
+    "times": 7.0766282293394065,
+    "volume_x": 8.233722089811634,
+    "biggest_in_year": true,
+    "nifty_change_pct": null
    },
    "items": []
   },
@@ -2995,11 +3001,11 @@
   },
   {
    "key": "price",
-   "state": "low",
+   "state": "middle",
    "facts": {
-    "return_1y": -9.970654928638123,
-    "nifty_return_1y": -3.316261129541198,
-    "close": 6749.5,
+    "return_1y": -4.186901168132295,
+    "nifty_return_1y": null,
+    "close": 7300.0,
     "low_52w": 6663.0,
     "high_52w": 10126.0
    }
@@ -3055,5 +3061,17 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": []
+ "events": [
+  {
+   "id": "39e02122b34edb15",
+   "symbol": "POLYCAB",
+   "kind": "move",
+   "date": "2026-12-31",
+   "facts": {
+    "change_pct": 8.156159715534494,
+    "times": 7.0766282293394065,
+    "biggest_in_year": true
+   }
+  }
+ ]
 }

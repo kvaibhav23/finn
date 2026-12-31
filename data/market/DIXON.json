@@ -1,17 +1,17 @@
 {
  "symbol": "DIXON",
- "generated_at": "2026-12-31T00:36:35Z",
+ "generated_at": "2026-12-31T11:28:31Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-30",
-  "close": 11400.0,
-  "change": -720.0,
-  "change_pct": -5.940594059405946,
+  "as_of": "2026-12-31",
+  "close": 11699.0,
+  "change": 299.0,
+  "change_pct": 2.622807017543849,
   "high_52w": 15000.0,
   "low_52w": 9600.0,
-  "range_position": 0.3333333333333333,
-  "return_1y": -3.118891816095859,
-  "nifty_return_1y": -3.316261129541198,
+  "range_position": 0.3887037037037037,
+  "return_1y": -3.3300280945298244,
+  "nifty_return_1y": null,
   "delivery_20d": 32.669,
   "delivery_avg": 34.58661016949152,
   "delivery_sessions": 59
@@ -1513,6 +1513,12 @@
     11400.0,
     4172811,
     28.44
+   ],
+   [
+    "2026-12-31",
+    11699.0,
+    588841,
+    null
    ]
   ]
  },
@@ -2525,9 +2531,9 @@
   "ttm_pat_cr": 1747.23,
   "ttm_margin_pct": 2.98552373922226,
   "ttm_eps": 286.67,
-  "pe": 39.76697945372728,
+  "pe": 40.80999058150486,
   "pe_note": null,
-  "market_cap_cr": 69711.0,
+  "market_cap_cr": 71539.385,
   "revenue_yoy_pct": 46.70872646589979,
   "pat_yoy_pct": -44.90143489338876,
   "net_npa_pct": null,
@@ -2994,73 +3000,8 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_05112026163605_EarningCallTranscriptQ2Intimation.pdf"
   }
  ],
- "move": {
-  "date": "2026-12-30",
-  "change_pct": -5.940594059405946,
-  "typical_pct": 1.4191761855313234,
-  "times": 4.185945423810685,
-  "volume_x": 11.398637674080897,
-  "biggest_in_year": true,
-  "nifty_change_pct": -0.7762657345147361,
-  "filings": [
-   {
-    "date": "2026-12-30",
-    "tag": "Earnings call",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_30122026100016_InvestorMeetOutcome30122026.pdf"
-   },
-   {
-    "date": "2026-12-30",
-    "tag": "Earnings call",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_30122026091655_InvestorMeetIntimation301202026.pdf"
-   },
-   {
-    "date": "2026-12-30",
-    "tag": "Earnings call",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_30122026091350_InvestorMeetIntimation301202026.pdf"
-   },
-   {
-    "date": "2026-12-29",
-    "tag": "Resignation",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_29122026191520_HKCAnnouncement.pdf"
-   }
-  ]
- },
+ "move": null,
  "signals": [
-  {
-   "key": "move",
-   "state": "down",
-   "facts": {
-    "date": "2026-12-30",
-    "change_pct": -5.940594059405946,
-    "typical_pct": 1.4191761855313234,
-    "times": 4.185945423810685,
-    "volume_x": 11.398637674080897,
-    "biggest_in_year": true,
-    "nifty_change_pct": -0.7762657345147361
-   },
-   "items": [
-    {
-     "date": "2026-12-30",
-     "tag": "Earnings call",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_30122026100016_InvestorMeetOutcome30122026.pdf"
-    },
-    {
-     "date": "2026-12-30",
-     "tag": "Earnings call",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_30122026091655_InvestorMeetIntimation301202026.pdf"
-    },
-    {
-     "date": "2026-12-30",
-     "tag": "Earnings call",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_30122026091350_InvestorMeetIntimation301202026.pdf"
-    },
-    {
-     "date": "2026-12-29",
-     "tag": "Resignation",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/DIXON_29122026191520_HKCAnnouncement.pdf"
-    }
-   ]
-  },
   {
    "key": "track",
    "state": "enough",
@@ -3075,9 +3016,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -3.118891816095859,
-    "nifty_return_1y": -3.316261129541198,
-    "close": 11400.0,
+    "return_1y": -3.3300280945298244,
+    "nifty_return_1y": null,
+    "close": 11699.0,
     "low_52w": 9600.0,
     "high_52w": 15000.0
    }

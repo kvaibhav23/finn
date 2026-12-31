@@ -1,17 +1,17 @@
 {
  "symbol": "ETERNAL",
- "generated_at": "2026-12-31T00:36:36Z",
+ "generated_at": "2026-12-31T11:28:31Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-30",
-  "close": 413.5,
-  "change": 1.1499999999999773,
-  "change_pct": 0.27888929307626764,
-  "high_52w": 415.5,
+  "as_of": "2026-12-31",
+  "close": 417.0,
+  "change": 3.5,
+  "change_pct": 0.846432889963733,
+  "high_52w": 417.0,
   "low_52w": 212.6,
-  "range_position": 0.9901429275505175,
-  "return_1y": 49.224106820642355,
-  "nifty_return_1y": -3.316261129541198,
+  "range_position": 1.0,
+  "return_1y": 49.97302643409458,
+  "nifty_return_1y": null,
   "delivery_20d": 55.1995,
   "delivery_avg": 56.073389830508475,
   "delivery_sessions": 59
@@ -1513,6 +1513,12 @@
     413.5,
     30276079,
     64.08
+   ],
+   [
+    "2026-12-31",
+    417.0,
+    12776692,
+    null
    ]
   ]
  },
@@ -2525,9 +2531,9 @@
   "ttm_pat_cr": 493.0,
   "ttm_margin_pct": 0.632408025039766,
   "ttm_eps": 0.53,
-  "pe": 780.188679245283,
+  "pe": 786.7924528301886,
   "pe_note": null,
-  "market_cap_cr": 380833.5,
+  "market_cap_cr": 384057.0,
   "revenue_yoy_pct": 77.6158940397351,
   "pat_yoy_pct": 92.3076923076923,
   "net_npa_pct": null,
@@ -2803,11 +2809,11 @@
    "key": "price",
    "state": "high",
    "facts": {
-    "return_1y": 49.224106820642355,
-    "nifty_return_1y": -3.316261129541198,
-    "close": 413.5,
+    "return_1y": 49.97302643409458,
+    "nifty_return_1y": null,
+    "close": 417.0,
     "low_52w": 212.6,
-    "high_52w": 415.5
+    "high_52w": 417.0
    }
   },
   {

@@ -1,17 +1,17 @@
 {
  "symbol": "SUNPHARMA",
- "generated_at": "2026-12-31T00:36:38Z",
+ "generated_at": "2026-12-31T11:28:33Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-30",
-  "close": 2206.2,
-  "change": 38.69999999999982,
-  "change_pct": 1.7854671280276735,
+  "as_of": "2026-12-31",
+  "close": 2136.0,
+  "change": -70.19999999999982,
+  "change_pct": -3.1819418003807387,
   "high_52w": 2206.2,
   "low_52w": 1583.7,
-  "range_position": 1.0,
-  "return_1y": 28.25252877572373,
-  "nifty_return_1y": -3.316261129541198,
+  "range_position": 0.8872289156626508,
+  "return_1y": 24.207710647205904,
+  "nifty_return_1y": null,
   "delivery_20d": 58.904999999999994,
   "delivery_avg": 59.61796610169492,
   "delivery_sessions": 59
@@ -1513,6 +1513,12 @@
     2206.2,
     4270122,
     74.41
+   ],
+   [
+    "2026-12-31",
+    2136.0,
+    2508718,
+    null
    ]
   ]
  },
@@ -2525,9 +2531,9 @@
   "ttm_pat_cr": 10987.13,
   "ttm_margin_pct": 17.827301620680007,
   "ttm_eps": 45.7,
-  "pe": 48.27571115973741,
+  "pe": 46.73960612691466,
   "pe_note": null,
-  "market_cap_cr": 529333.566,
+  "market_cap_cr": 512490.48,
   "revenue_yoy_pct": 11.88260232029843,
   "pat_yoy_pct": -36.15673850781612,
   "net_npa_pct": null,
@@ -2921,8 +2927,31 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_04112026191520_IntimationSE20261104EarningsCallTranscriptQ2FY27_Signed.pdf"
   }
  ],
- "move": null,
+ "move": {
+  "date": "2026-12-31",
+  "change_pct": -3.1819418003807387,
+  "typical_pct": 0.6952093220975897,
+  "times": 4.576955025257954,
+  "volume_x": 1.0073028632459757,
+  "biggest_in_year": false,
+  "nifty_change_pct": null,
+  "filings": []
+ },
  "signals": [
+  {
+   "key": "move",
+   "state": "down",
+   "facts": {
+    "date": "2026-12-31",
+    "change_pct": -3.1819418003807387,
+    "typical_pct": 0.6952093220975897,
+    "times": 4.576955025257954,
+    "volume_x": 1.0073028632459757,
+    "biggest_in_year": false,
+    "nifty_change_pct": null
+   },
+   "items": []
+  },
   {
    "key": "track",
    "state": "none",
@@ -2932,9 +2961,9 @@
    "key": "price",
    "state": "high",
    "facts": {
-    "return_1y": 28.25252877572373,
-    "nifty_return_1y": -3.316261129541198,
-    "close": 2206.2,
+    "return_1y": 24.207710647205904,
+    "nifty_return_1y": null,
+    "close": 2136.0,
     "low_52w": 1583.7,
     "high_52w": 2206.2
    }
@@ -2993,5 +3022,17 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": []
+ "events": [
+  {
+   "id": "4e23383ad8f73aac",
+   "symbol": "SUNPHARMA",
+   "kind": "move",
+   "date": "2026-12-31",
+   "facts": {
+    "change_pct": -3.1819418003807387,
+    "times": 4.576955025257954,
+    "biggest_in_year": false
+   }
+  }
+ ]
 }
