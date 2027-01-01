@@ -1,20 +1,20 @@
 {
  "symbol": "HDFCBANK",
- "generated_at": "2027-01-01T00:53:42Z",
+ "generated_at": "2027-01-01T20:59:54Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-31",
-  "close": 847.9,
-  "change": 16.100000000000023,
-  "change_pct": 1.935561433036792,
+  "as_of": "2027-01-01",
+  "close": 842.5,
+  "change": -5.399999999999977,
+  "change_pct": -0.6368675551362113,
   "high_52w": 1006.4,
   "low_52w": 669.2,
-  "range_position": 0.5299525504151837,
-  "return_1y": -14.457223567393063,
-  "nifty_return_1y": -3.1370552936133667,
-  "delivery_20d": 54.065999999999995,
-  "delivery_avg": 57.26583333333333,
-  "delivery_sessions": 60
+  "range_position": 0.513938315539739,
+  "return_1y": -14.997729909700851,
+  "nifty_return_1y": -3.331414660825227,
+  "delivery_20d": 54.2375,
+  "delivery_avg": 57.078852459016396,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1513,6 +1513,12 @@
     847.9,
     15517410,
     55.09
+   ],
+   [
+    "2027-01-01",
+    842.5,
+    6435264,
+    45.86
    ]
   ]
  },
@@ -2512,6 +2518,10 @@
   [
    "2026-12-31",
    25309.9
+  ],
+  [
+   "2027-01-01",
+   25275.5
   ]
  ],
  "results": {
@@ -2525,9 +2535,9 @@
   "ttm_pat_cr": 82124.52,
   "ttm_margin_pct": 16.220004469143458,
   "ttm_eps": 51.879999999999995,
-  "pe": 16.34348496530455,
+  "pe": 16.239398612181958,
   "pe_note": null,
-  "market_cap_cr": 1307343.094,
+  "market_cap_cr": 1299017.05,
   "revenue_yoy_pct": 9.10762704280501,
   "pat_yoy_pct": 5.554935145000139,
   "net_npa_pct": null,
@@ -2986,16 +2996,6 @@
    "category": "Shareholders meeting",
    "subject": "HDFC Bank Limited has informed the Exchange regarding Notice of Postal Ballot",
    "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_07102026160736_SEIntimationPostalBallotNoticeOct2026.pdf"
-  },
-  {
-   "date": "2026-10-04",
-   "filed_at": "2026-10-04T22:03:00+05:30",
-   "tag": "Other",
-   "priority": 3,
-   "worth_a_look": false,
-   "category": "General Updates",
-   "subject": "HDFC Bank Limited has informed the Exchange regarding intimation under SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-   "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_04102026220033_initial_Final_disclosure_Sep2026.pdf"
   }
  ],
  "routine": [
@@ -3035,9 +3035,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -14.457223567393063,
-    "nifty_return_1y": -3.1370552936133667,
-    "close": 847.9,
+    "return_1y": -14.997729909700851,
+    "nifty_return_1y": -3.331414660825227,
+    "close": 842.5,
     "low_52w": 669.2,
     "high_52w": 1006.4
    }
@@ -3046,8 +3046,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 54.065999999999995,
-    "usual": 57.26583333333333,
+    "recent": 54.2375,
+    "usual": 57.078852459016396,
     "months": 3
    }
   },

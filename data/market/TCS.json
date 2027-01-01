@@ -1,20 +1,20 @@
 {
  "symbol": "TCS",
- "generated_at": "2027-01-01T00:53:44Z",
+ "generated_at": "2027-01-01T21:00:44Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-31",
-  "close": 2518.9,
-  "change": 86.5,
-  "change_pct": 3.5561585265581286,
+  "as_of": "2027-01-01",
+  "close": 2506.0,
+  "change": -12.900000000000091,
+  "change_pct": -0.5121283099765783,
   "high_52w": 3350.0,
   "low_52w": 1976.8,
-  "range_position": 0.39477133702301204,
-  "return_1y": -21.436591603767695,
-  "nifty_return_1y": -3.1370552936133667,
-  "delivery_20d": 46.2175,
-  "delivery_avg": 46.44383333333334,
-  "delivery_sessions": 60
+  "range_position": 0.3853772210894262,
+  "return_1y": -22.352357935180024,
+  "nifty_return_1y": -3.331414660825227,
+  "delivery_20d": 46.418,
+  "delivery_avg": 46.494590163934426,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1513,6 +1513,12 @@
     2518.9,
     1964676,
     38.13
+   ],
+   [
+    "2027-01-01",
+    2506.0,
+    1349642,
+    49.54
    ]
   ]
  },
@@ -2512,6 +2518,10 @@
   [
    "2026-12-31",
    25309.9
+  ],
+  [
+   "2027-01-01",
+   25275.5
   ]
  ],
  "results": {
@@ -2525,9 +2535,9 @@
   "ttm_pat_cr": 51858.0,
   "ttm_margin_pct": 18.308337569903408,
   "ttm_eps": 142.64000000000001,
-  "pe": 17.659141895681433,
+  "pe": 17.568704430734716,
   "pe_note": null,
-  "market_cap_cr": 911841.8,
+  "market_cap_cr": 907172.0,
   "revenue_yoy_pct": 11.229653946108598,
   "pat_yoy_pct": 14.86274833072294,
   "net_npa_pct": null,
@@ -2912,43 +2922,8 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_14102026155941_SEInt14102026_signed.pdf"
   }
  ],
- "move": {
-  "date": "2026-12-31",
-  "change_pct": 3.5561585265581286,
-  "typical_pct": 1.091405184174632,
-  "times": 3.258330249958864,
-  "volume_x": 0.5075106500784801,
-  "biggest_in_year": false,
-  "nifty_change_pct": 0.9220990763059378,
-  "filings": [
-   {
-    "date": "2026-12-30",
-    "tag": "Earnings call",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_30122026184453_SEIntimation12127.pdf"
-   }
-  ]
- },
+ "move": null,
  "signals": [
-  {
-   "key": "move",
-   "state": "up",
-   "facts": {
-    "date": "2026-12-31",
-    "change_pct": 3.5561585265581286,
-    "typical_pct": 1.091405184174632,
-    "times": 3.258330249958864,
-    "volume_x": 0.5075106500784801,
-    "biggest_in_year": false,
-    "nifty_change_pct": 0.9220990763059378
-   },
-   "items": [
-    {
-     "date": "2026-12-30",
-     "tag": "Earnings call",
-     "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_30122026184453_SEIntimation12127.pdf"
-    }
-   ]
-  },
   {
    "key": "track",
    "state": "enough",
@@ -2963,9 +2938,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -21.436591603767695,
-    "nifty_return_1y": -3.1370552936133667,
-    "close": 2518.9,
+    "return_1y": -22.352357935180024,
+    "nifty_return_1y": -3.331414660825227,
+    "close": 2506.0,
     "low_52w": 1976.8,
     "high_52w": 3350.0
    }
@@ -2974,8 +2949,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 46.2175,
-    "usual": 46.44383333333334,
+    "recent": 46.418,
+    "usual": 46.494590163934426,
     "months": 3
    }
   },

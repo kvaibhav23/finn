@@ -1,20 +1,20 @@
 {
  "symbol": "ETERNAL",
- "generated_at": "2027-01-01T00:53:42Z",
+ "generated_at": "2027-01-01T20:59:50Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-31",
-  "close": 417.0,
-  "change": 3.5,
-  "change_pct": 0.846432889963733,
-  "high_52w": 417.0,
+  "as_of": "2027-01-01",
+  "close": 417.95,
+  "change": 0.9499999999999886,
+  "change_pct": 0.22781774580336034,
+  "high_52w": 419.5,
   "low_52w": 212.6,
-  "range_position": 1.0,
-  "return_1y": 49.97302643409458,
-  "nifty_return_1y": -3.1370552936133667,
-  "delivery_20d": 55.133500000000005,
-  "delivery_avg": 56.041500000000006,
-  "delivery_sessions": 60
+  "range_position": 0.9925084581923634,
+  "return_1y": 47.26920366455249,
+  "nifty_return_1y": -3.331414660825227,
+  "delivery_20d": 55.5025,
+  "delivery_avg": 55.94377049180328,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1513,6 +1513,12 @@
     417.0,
     12776692,
     54.16
+   ],
+   [
+    "2027-01-01",
+    417.95,
+    13831718,
+    50.08
    ]
   ]
  },
@@ -2512,6 +2518,10 @@
   [
    "2026-12-31",
    25309.9
+  ],
+  [
+   "2027-01-01",
+   25275.5
   ]
  ],
  "results": {
@@ -2525,9 +2535,9 @@
   "ttm_pat_cr": 493.0,
   "ttm_margin_pct": 0.632408025039766,
   "ttm_eps": 0.53,
-  "pe": 786.7924528301886,
+  "pe": 788.5849056603773,
   "pe_note": null,
-  "market_cap_cr": 384057.0,
+  "market_cap_cr": 384931.95,
   "revenue_yoy_pct": 77.6158940397351,
   "pat_yoy_pct": 92.3076923076923,
   "net_npa_pct": null,
@@ -2626,6 +2636,16 @@
   ]
  },
  "filings": [
+  {
+   "date": "2027-01-01",
+   "filed_at": "2027-01-01T19:01:00+05:30",
+   "tag": "Other",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "ESOP/ESOS/ESPS",
+   "subject": "Eternal Limited has informed the exchange regarding grant of stock options pursuant to approval of nomination and remuneration committee.",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_01012027185810_EternalESOPGrantssigned.pdf"
+  },
   {
    "date": "2026-12-31",
    "filed_at": "2026-12-31T20:20:00+05:30",
@@ -2823,19 +2843,19 @@
    "key": "price",
    "state": "high",
    "facts": {
-    "return_1y": 49.97302643409458,
-    "nifty_return_1y": -3.1370552936133667,
-    "close": 417.0,
+    "return_1y": 47.26920366455249,
+    "nifty_return_1y": -3.331414660825227,
+    "close": 417.95,
     "low_52w": 212.6,
-    "high_52w": 417.0
+    "high_52w": 419.5
    }
   },
   {
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 55.133500000000005,
-    "usual": 56.041500000000006,
+    "recent": 55.5025,
+    "usual": 55.94377049180328,
     "months": 3
    }
   },

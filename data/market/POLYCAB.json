@@ -1,20 +1,20 @@
 {
  "symbol": "POLYCAB",
- "generated_at": "2027-01-01T00:53:44Z",
+ "generated_at": "2027-01-01T21:00:26Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-31",
-  "close": 7300.0,
-  "change": 550.5,
-  "change_pct": 8.156159715534494,
+  "as_of": "2027-01-01",
+  "close": 7195.0,
+  "change": -105.0,
+  "change_pct": -1.4383561643835585,
   "high_52w": 10126.0,
   "low_52w": 6663.0,
-  "range_position": 0.18394455674270863,
-  "return_1y": -4.186901168132295,
-  "nifty_return_1y": -3.1370552936133667,
-  "delivery_20d": 48.525,
-  "delivery_avg": 50.16116666666667,
-  "delivery_sessions": 60
+  "range_position": 0.15362402541149292,
+  "return_1y": -6.229636387332205,
+  "nifty_return_1y": -3.331414660825227,
+  "delivery_20d": 47.5845,
+  "delivery_avg": 49.76426229508196,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1513,6 +1513,12 @@
     7300.0,
     3194285,
     26.58
+   ],
+   [
+    "2027-01-01",
+    7195.0,
+    236986,
+    25.95
    ]
   ]
  },
@@ -2512,6 +2518,10 @@
   [
    "2026-12-31",
    25309.9
+  ],
+  [
+   "2027-01-01",
+   25275.5
   ]
  ],
  "results": {
@@ -2525,9 +2535,9 @@
   "ttm_pat_cr": 3202.423,
   "ttm_margin_pct": 9.253087282649794,
   "ttm_eps": 209.91,
-  "pe": 34.77680910866562,
+  "pe": 34.27659473107522,
   "pe_note": null,
-  "market_cap_cr": 110005.16,
+  "market_cap_cr": 108422.894,
   "revenue_yoy_pct": 52.82659465624941,
   "pat_yoy_pct": 42.86516229675925,
   "net_npa_pct": null,
@@ -2962,31 +2972,8 @@
    "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_19102026163912_Intimation_of_Earnings_Call_Transcript.pdf"
   }
  ],
- "move": {
-  "date": "2026-12-31",
-  "change_pct": 8.156159715534494,
-  "typical_pct": 1.1543820075631928,
-  "times": 7.0653905397845636,
-  "volume_x": 8.233722089811634,
-  "biggest_in_year": true,
-  "nifty_change_pct": 0.9220990763059378,
-  "filings": []
- },
+ "move": null,
  "signals": [
-  {
-   "key": "move",
-   "state": "up",
-   "facts": {
-    "date": "2026-12-31",
-    "change_pct": 8.156159715534494,
-    "typical_pct": 1.1543820075631928,
-    "times": 7.0653905397845636,
-    "volume_x": 8.233722089811634,
-    "biggest_in_year": true,
-    "nifty_change_pct": 0.9220990763059378
-   },
-   "items": []
-  },
   {
    "key": "track",
    "state": "none",
@@ -2996,9 +2983,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -4.186901168132295,
-    "nifty_return_1y": -3.1370552936133667,
-    "close": 7300.0,
+    "return_1y": -6.229636387332205,
+    "nifty_return_1y": -3.331414660825227,
+    "close": 7195.0,
     "low_52w": 6663.0,
     "high_52w": 10126.0
    }
@@ -3007,8 +2994,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 48.525,
-    "usual": 50.16116666666667,
+    "recent": 47.5845,
+    "usual": 49.76426229508196,
     "months": 3
    }
   },

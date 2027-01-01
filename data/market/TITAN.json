@@ -1,20 +1,20 @@
 {
  "symbol": "TITAN",
- "generated_at": "2027-01-01T00:53:44Z",
+ "generated_at": "2027-01-01T21:00:48Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-31",
-  "close": 4721.0,
-  "change": -74.19999999999982,
-  "change_pct": -1.547380714047375,
+  "as_of": "2027-01-01",
+  "close": 4750.0,
+  "change": 29.0,
+  "change_pct": 0.614276636305866,
   "high_52w": 5186.7,
   "low_52w": 3825.0,
-  "range_position": 0.6580010281266065,
-  "return_1y": 16.524743922004205,
-  "nifty_return_1y": -3.1370552936133667,
-  "delivery_20d": 53.7745,
-  "delivery_avg": 53.634,
-  "delivery_sessions": 60
+  "range_position": 0.6792979364030257,
+  "return_1y": 17.30422542167782,
+  "nifty_return_1y": -3.331414660825227,
+  "delivery_20d": 53.128499999999995,
+  "delivery_avg": 53.465409836065575,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1513,6 +1513,12 @@
     4721.0,
     521102,
     37.88
+   ],
+   [
+    "2027-01-01",
+    4750.0,
+    272640,
+    43.35
    ]
   ]
  },
@@ -2512,6 +2518,10 @@
   [
    "2026-12-31",
    25309.9
+  ],
+  [
+   "2027-01-01",
+   25275.5
   ]
  ],
  "results": {
@@ -2525,9 +2535,9 @@
   "ttm_pat_cr": 7032.73,
   "ttm_margin_pct": 7.457351600110279,
   "ttm_eps": 78.94999999999999,
-  "pe": 59.79734008866372,
+  "pe": 60.164661177960745,
   "pe_note": null,
-  "market_cap_cr": 419130.38,
+  "market_cap_cr": 421705.0,
   "revenue_yoy_pct": 10.088117489986658,
   "pat_yoy_pct": 113.63660714285713,
   "net_npa_pct": null,
@@ -2626,6 +2636,24 @@
   ]
  },
  "filings": [
+  {
+   "date": "2027-01-01",
+   "filed_at": "2027-01-01T11:19:00+05:30",
+   "tag": "Appointment",
+   "priority": 1,
+   "worth_a_look": false,
+   "category": "Change in Management",
+   "subject": "Titan Company Limited has informed the Exchange about change in Management",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/Titan002_01012027111917_NESretiresd.pdf",
+   "profile": {
+    "page": 2,
+    "excerpt": null,
+    "name": "Mr. N E Sridhar",
+    "role": "Chief Sustainability Officer",
+    "effective": "1st January 2027",
+    "previous": []
+   }
+  },
   {
    "date": "2026-12-21",
    "filed_at": "2026-12-21T15:13:00+05:30",
@@ -2860,8 +2888,7 @@
  "routine": [
   "2026-12-23T19:04:00+05:30",
   "2026-12-11T00:00:00+05:30",
-  "2026-12-07T17:51:00+05:30",
-  "2026-12-03T16:59:00+05:30"
+  "2026-12-07T17:51:00+05:30"
  ],
  "calls": [
   {
@@ -2896,9 +2923,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": 16.524743922004205,
-    "nifty_return_1y": -3.1370552936133667,
-    "close": 4721.0,
+    "return_1y": 17.30422542167782,
+    "nifty_return_1y": -3.331414660825227,
+    "close": 4750.0,
     "low_52w": 3825.0,
     "high_52w": 5186.7
    }
@@ -2907,8 +2934,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 53.7745,
-    "usual": 53.634,
+    "recent": 53.128499999999995,
+    "usual": 53.465409836065575,
     "months": 3
    }
   },

@@ -1,20 +1,20 @@
 {
  "symbol": "MARUTI",
- "generated_at": "2027-01-01T00:53:44Z",
+ "generated_at": "2027-01-01T21:00:22Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-31",
-  "close": 12878.0,
-  "change": 76.0,
-  "change_pct": 0.5936572410560892,
+  "as_of": "2027-01-01",
+  "close": 13000.0,
+  "change": 122.0,
+  "change_pct": 0.9473520733032981,
   "high_52w": 17370.0,
   "low_52w": 10985.0,
-  "range_position": 0.29647611589663275,
-  "return_1y": -22.87237228244595,
-  "nifty_return_1y": -3.1370552936133667,
-  "delivery_20d": 45.6755,
-  "delivery_avg": 50.599000000000004,
-  "delivery_sessions": 60
+  "range_position": 0.3155833985904464,
+  "return_1y": -22.192961455590133,
+  "nifty_return_1y": -3.331414660825227,
+  "delivery_20d": 44.9265,
+  "delivery_avg": 50.26131147540984,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1513,6 +1513,12 @@
     12878.0,
     181493,
     34.47
+   ],
+   [
+    "2027-01-01",
+    13000.0,
+    438777,
+    30.0
    ]
   ]
  },
@@ -2512,6 +2518,10 @@
   [
    "2026-12-31",
    25309.9
+  ],
+  [
+   "2027-01-01",
+   25275.5
   ]
  ],
  "results": {
@@ -2525,9 +2535,9 @@
   "ttm_pat_cr": 13451.1,
   "ttm_margin_pct": 6.460914185422199,
   "ttm_eps": 427.83,
-  "pe": 30.100740948507585,
+  "pe": 30.38590094196293,
   "pe_note": null,
-  "market_cap_cr": 404884.32,
+  "market_cap_cr": 408720.0,
   "revenue_yoy_pct": 26.004269770122,
   "pat_yoy_pct": -26.363093460734543,
   "net_npa_pct": null,
@@ -2626,6 +2636,26 @@
   ]
  },
  "filings": [
+  {
+   "date": "2027-01-01",
+   "filed_at": "2027-01-01T16:32:00+05:30",
+   "tag": "Business update",
+   "priority": 2,
+   "worth_a_look": false,
+   "category": "General Updates",
+   "subject": "Maruti Suzuki India Limited has informed the Exchange about Maruti Suzuki Production Volume: December 2026",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_01012027162922_STxIntimation_Prod_Dec2026.pdf"
+  },
+  {
+   "date": "2027-01-01",
+   "filed_at": "2027-01-01T13:34:00+05:30",
+   "tag": "Press release",
+   "priority": 3,
+   "worth_a_look": false,
+   "category": "Press Release",
+   "subject": "Maruti Suzuki India Limited has informed the Exchange regarding a press release dated January 01, 2027, titled \"Maruti Suzuki sales in December 2026\".",
+   "pdf_url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_01012027132528_STxIntimation_Sales_Dec_2026.pdf"
+  },
   {
    "date": "2026-12-22",
    "filed_at": "2026-12-22T17:49:00+05:30",
@@ -2934,19 +2964,19 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -22.87237228244595,
-    "nifty_return_1y": -3.1370552936133667,
-    "close": 12878.0,
+    "return_1y": -22.192961455590133,
+    "nifty_return_1y": -3.331414660825227,
+    "close": 13000.0,
     "low_52w": 10985.0,
     "high_52w": 17370.0
    }
   },
   {
    "key": "delivery",
-   "state": "usual",
+   "state": "lower",
    "facts": {
-    "recent": 45.6755,
-    "usual": 50.599000000000004,
+    "recent": 44.9265,
+    "usual": 50.26131147540984,
     "months": 3
    }
   },

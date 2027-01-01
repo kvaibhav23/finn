@@ -1,20 +1,20 @@
 {
  "symbol": "DMART",
- "generated_at": "2027-01-01T00:53:42Z",
+ "generated_at": "2027-01-01T20:59:45Z",
  "errors": {},
  "price": {
-  "as_of": "2026-12-31",
-  "close": 3480.0,
-  "change": -40.0,
-  "change_pct": -1.1363636363636354,
+  "as_of": "2027-01-01",
+  "close": 3486.5,
+  "change": 6.5,
+  "change_pct": 0.18678160919540776,
   "high_52w": 4644.0,
   "low_52w": 3102.3,
-  "range_position": 0.244989297528702,
-  "return_1y": -7.990058695997037,
-  "nifty_return_1y": -3.1370552936133667,
-  "delivery_20d": 47.731,
-  "delivery_avg": 49.549499999999995,
-  "delivery_sessions": 60
+  "range_position": 0.24920542258545753,
+  "return_1y": -6.178520491913564,
+  "nifty_return_1y": -3.331414660825227,
+  "delivery_20d": 47.1275,
+  "delivery_avg": 49.288032786885246,
+  "delivery_sessions": 61
  },
  "prices": {
   "source": "NSE end-of-day bhavcopy",
@@ -1513,6 +1513,12 @@
     3480.0,
     172287,
     48.83
+   ],
+   [
+    "2027-01-01",
+    3486.5,
+    964223,
+    33.6
    ]
   ]
  },
@@ -2512,6 +2518,10 @@
   [
    "2026-12-31",
    25309.9
+  ],
+  [
+   "2027-01-01",
+   25275.5
   ]
  ],
  "results": {
@@ -2525,9 +2535,9 @@
   "ttm_pat_cr": 3115.62,
   "ttm_margin_pct": 4.197631794229519,
   "ttm_eps": 47.82,
-  "pe": 72.77289836888332,
+  "pe": 72.90882475951484,
   "pe_note": null,
-  "market_cap_cr": 226983.0,
+  "market_cap_cr": 227406.9625,
   "revenue_yoy_pct": 17.79597392707015,
   "pat_yoy_pct": 8.48799007081842,
   "net_npa_pct": null,
@@ -2823,9 +2833,9 @@
    "key": "price",
    "state": "middle",
    "facts": {
-    "return_1y": -7.990058695997037,
-    "nifty_return_1y": -3.1370552936133667,
-    "close": 3480.0,
+    "return_1y": -6.178520491913564,
+    "nifty_return_1y": -3.331414660825227,
+    "close": 3486.5,
     "low_52w": 3102.3,
     "high_52w": 4644.0
    }
@@ -2834,8 +2844,8 @@
    "key": "delivery",
    "state": "usual",
    "facts": {
-    "recent": 47.731,
-    "usual": 49.549499999999995,
+    "recent": 47.1275,
+    "usual": 49.288032786885246,
     "months": 3
    }
   },
