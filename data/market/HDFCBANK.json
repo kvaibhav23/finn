@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "generated_at": "2026-12-31T18:59:04Z",
+ "generated_at": "2027-01-01T00:53:42Z",
  "errors": {},
  "price": {
   "as_of": "2026-12-31",
@@ -3073,16 +3073,5 @@
  "rerun": null,
  "ledger_generated_at": null,
  "ledger_counts": null,
- "events": [
-  {
-   "id": "4a4147a54732dbd4",
-   "symbol": "HDFCBANK",
-   "kind": "flag",
-   "date": "2026-12-31",
-   "facts": {
-    "tag": "Resignation",
-    "pdf_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_31122026202447_SE_Intimation_-_KB.pdf"
-   }
-  }
- ]
+ "events": []
 }
